@@ -33,7 +33,7 @@ laptop, desktop) and every change has a history in git.
 ## Inspiration
 
 Much of how I train comes from **Tyler Path** on YouTube. He's really, really good, so if you like this setup, go watch him:
-[youtube.com/@tyler-path](https://www.youtube.com/@tyler-path)
+[YouTube: @tyler-path](https://www.youtube.com/@tyler-path) · [Instagram: @pathradecha](https://www.instagram.com/pathradecha/)
 
 ## Repo layout
 
