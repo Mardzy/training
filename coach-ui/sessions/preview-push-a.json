@@ -4,7 +4,7 @@
   "rows": [
     {"ex": "Incline Hammer Strength Press", "kit": "kg per side", "side": "", "prev": ["40 × 5", "35 × 6", "30 × 4"], "when": "6 Dec",
      "sets": [[35, "7+", "40 × 5 was under 6, so back to 35"], [27.5, "10", "20–25% lighter than set 1"], [27.5, "max", "30 s rest. Clean reps only, so this resets the baseline"]], "got": null},
-    {"ex": "Cable Lateral Raise", "kit": "", "side": "", "prev": ["10.2 × 8", "7.9 × 13"], "when": "6 Dec",
+    {"ex": "Iso Cable Lateral Raise", "kit": "", "side": "", "prev": ["10.2 × 8", "7.9 × 13"], "when": "6 Dec",
      "sets": [[10.2, "9"], [7.9, "10+", "Stays a step under set 1"]], "got": null},
     {"ex": "High-to-Low Cable Fly", "kit": "", "side": "", "prev": ["19.2 × 8", "16.9 × 10"], "when": "6 Dec",
      "sets": [[19.2, "9"], [16.9, "10+", "Stays a step under set 1"]], "got": null},

@@ -114,7 +114,7 @@ const cell=(s,i,got)=>{
  const g=got&&got[i]?`<span class="got">Did ${esc(got[i])}</span>`:"";
  return `<td class="cell" data-l="${heads[i]}"><div><div class="set"><span class="kg">${esc(kg)}<i>kg</i></span><span class="reps">× ${esc(reps)}</span></div>${note?`<span class="note">${esc(note)}</span>`:""}${g}</div></td>`;
 };
-document.title=S.title+" session";document.getElementById("title").textContent=S.title;
+const AC={red:"#d7262d",blue:"#1f5fd1",green:"#1d7a46"};const acc=AC[S.accent]||AC[/^push/i.test(S.title)?"blue":/^legs/i.test(S.title)?"green":"red"];document.documentElement.style.setProperty("--red",acc);document.title=S.title+" session";document.getElementById("title").textContent=S.title;
 document.getElementById("date").textContent=S.date;
 document.getElementById("rows").innerHTML=S.rows.map(r=>`<tr class="${r.got?"is-done":""}">
  <td><span class="ex">${esc(r.ex)}</span>${(r.kit||r.side)?`<span class="tag">${r.kit?`<span>${esc(r.kit)}</span>`:""}${r.side?`<span class="side">${esc(r.side)}</span>`:""}</span>`:""}</td>

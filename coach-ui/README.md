@@ -54,6 +54,7 @@ Every exercise uses the same parts: the name (the movement), then a grey equipme
 
 - Columns: Exercise, Previous, Set 1, Set 2, Set 3. No exercise numbers.
 - Name the movement the way you'd say it in the gym, and put the attachment or machine in the tag: "Seated Cable Row" with "Wide horseshoe grip", not "Wide Horseshoe-Bar Cable Row". Drop words that are the default: Pull A's curl is just "Bayesian Curl" (hand height is implied); only the variant says so ("High-to-Low Bayesian Curl" in Pull B). The log keeps its own exercise name, so history still links.
+- Header colour by session type: Push days blue, Pull days red, Legs green. Picked from the title automatically; set `"accent": "red" | "blue" | "green"` in the JSON to override.
 - Empty cells stay blank. Never write "none" or a dash.
 - Weights in kg: cables as the stack value, Hammer Strength per side, leg press total.
 - On a phone (under 640px) each exercise becomes its own card.
@@ -62,5 +63,5 @@ Every exercise uses the same parts: the name (the movement), then a grey equipme
 ## Make it yours
 
 Change colours in the `:root` block at the top of `template.html` (`--red` is the
-header) and the rule cards near the bottom. Keep the `/*SESSION*/` marker line
+default header; the per-session colours are in the `AC` map in the script) and the rule cards near the bottom. Keep the `/*SESSION*/` marker line
 intact so `render.mjs` can find it.
