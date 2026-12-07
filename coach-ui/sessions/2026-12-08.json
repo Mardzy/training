@@ -8,7 +8,7 @@
      "sets": [[10.2, "10"], [7.9, "10"]], "got": null},
     {"ex": "Seated Cable Row", "tag": "Wide horseshoe grip", "prev": ["75 × 8", "65 × 9"], "when": "21 Nov",
      "sets": [[75, "9+"], [65, "10"]], "got": null},
-    {"ex": "Hand-Height Bayesian Curl", "tag": "Per arm, report L and R", "prev": ["14.7 × 6", "12.5 × 8"], "when": "21 Nov",
+    {"ex": "Bayesian Curl", "tag": "Per arm, report L and R", "prev": ["14.7 × 6", "12.5 × 8"], "when": "21 Nov",
      "sets": [[14.7, "7+"], [12.5, "9"]], "got": null},
     {"ex": "Rope Cable Hammer Curl", "tag": "Per side", "prev": ["12.5 × 8", "10.2 × 9"], "when": "28 Nov",
      "sets": [[12.5, "9"], [10.2, "10"]], "got": null},

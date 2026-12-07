@@ -48,7 +48,7 @@ node coach-ui/render.mjs coach-ui/sessions/2026-12-08.json
 ## Display rules
 
 - Columns: Exercise, Previous, Set 1, Set 2, Set 3. No exercise numbers.
-- Name the movement the way you'd say it in the gym, and put the attachment or machine in the tag: "Seated Cable Row" with "Wide horseshoe grip", not "Wide Horseshoe-Bar Cable Row". The log keeps its own exercise name, so history still links.
+- Name the movement the way you'd say it in the gym, and put the attachment or machine in the tag: "Seated Cable Row" with "Wide horseshoe grip", not "Wide Horseshoe-Bar Cable Row". Drop words that are the default: Pull A's curl is just "Bayesian Curl" (hand height is implied); only the variant says so ("High-to-Low Bayesian Curl" in Pull B). The log keeps its own exercise name, so history still links.
 - Empty cells stay blank. Never write "none" or a dash.
 - Weights in kg: cables as the stack value, Hammer Strength per side, leg press total.
 - On a phone (under 640px) each exercise becomes its own card.
