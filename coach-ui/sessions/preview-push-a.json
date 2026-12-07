@@ -10,7 +10,7 @@
      "sets": [[19.2, "9"], [16.9, "10+", "Stays a step under set 1"]], "got": null},
     {"ex": "Katana Overhead Triceps Extension", "kit": "", "side": "L/R", "prev": ["10.2 × 8", "7.9 × 9"], "when": "6 Dec",
      "sets": [[10.2, "9"], [7.9, "10"]], "got": null},
-    {"ex": "Supinated Cable Pressdown", "kit": "", "side": "", "prev": ["12.5 × 12", "14.7 × 15"], "when": "6 Dec",
+    {"ex": "Iso Supinated Cable Pressdown", "kit": "", "side": "", "prev": ["12.5 × 12", "14.7 × 15"], "when": "6 Dec",
      "sets": [[19.2, "8+", "Last time was exploratory and too light"], [14.7, "10"]], "got": null},
     {"ex": "V-Bar Pressdown", "kit": "V-bar", "side": "", "prev": ["32.9 × 9", "30.6 × 7"], "when": "6 Dec",
      "sets": [[32.9, "10"], [26.1, "10", "Back to 20–25% lighter than set 1"]], "got": null}
