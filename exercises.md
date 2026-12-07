@@ -78,7 +78,7 @@
 | Chest-Supported Row | chest-supported row; incline bench row; Тяга в тренажёре с упором в грудь; тяга с упором в грудь; тяга лёжа на скамье | machine:chest-supported-row; dumbbell; bench | back-lats; back-upper; biceps; shoulders-rear | no |
 | Seated Cable Row | seated cable row; low cable row; Тяга горизонтального блока; тяга гориз; тяга нижнего блока сидя; горизонтальная тяга | cable | back-lats; back-upper; biceps; shoulders-rear | no |
 | Single-Arm Dumbbell Row | one-arm DB row; dumbbell row; Тяга гантели в наклоне одной рукой; тяга гантели одной рукой; тяга гантели в наклоне | dumbbell; bench | back-lats; back-upper; biceps; shoulders-rear | no |
-| Single-Arm Cable Row | single-arm cable row; Тяга блока одной рукой; тяга одной рукой на блоке; isolateral cable row; unilateral cable row; single-arm row | cable | back-lats; back-upper; biceps; shoulders-rear | no |
+| Single-Arm Cable Row | single-arm cable row; Тяга блока одной рукой; тяга одной рукой на блоке | cable | back-lats; back-upper; biceps; shoulders-rear | no |
 | Inverted Row | inverted row; bodyweight row; Australian pull-up; Австралийские подтягивания; австралийские подтягивания; горизонтальные подтягивания | bodyweight; rack | back-lats; back-upper; biceps; shoulders-rear | no |
 | Machine Row | machine row; seated row machine; Тяга в тренажёре сидя; тяга в тренажёре; машинная тяга | machine:seated-row | back-lats; back-upper; biceps; shoulders-rear | no |
 | Face Pull | face pull; Тяга к лицу; тяга к лицу; фейс-пул | cable | shoulders-rear; back-upper; biceps | no |
@@ -185,3 +185,4 @@
 | Leaning Cable Kickback | leaning kickback; leaning cable triceps kickback | cable | triceps | no |
 | Wide Horseshoe-Bar Cable Row | wide row; horseshoe row; wide horseshoe row; seated wide row | cable | back-upper; back-lats; biceps | no |
 | New-Grip Lat Pulldown | new-grip pulldown; new grip pulldown | cable | back-lats; back-upper; biceps | no |
+| Iso-Lateral Cable Pull | isolateral cable pull; iso-lateral cable row; isolateral cable row; unilateral cable row; single-arm cable pull; janicki pull | cable | back-lats; back-upper; biceps | no |

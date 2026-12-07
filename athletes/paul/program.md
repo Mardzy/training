@@ -68,7 +68,7 @@
 |---|---|---|---|
 | New-Grip Lat Pulldown | 3 sets: top x 6–10; back-off (20–25% lighter) x 6–10; set 3 x AMRAP (30 s rest, back-off weight) | 10 (technical failure) | Last (2026-11-28): 75x8, 65x8, 65x4. Verify full ROM at 75. |
 | Single-Arm Cable Y-Raise | 2 sets: top x 6–10; back-off x 6–10 | 10 (technical failure) | Per arm, record L/R. Last (2026-11-28): 7.9x10 (L10/R12), 5.6x7. Next top set 10.2 (both arms hit 10 at 7.9); if under 6, back to 7.9. Unilateral only. |
-| Single-Arm Cable Row | 2 sets: top x 6–10; back-off x 6–10 (no set 3) | 10 (technical failure) | Per side. Last (2026-11-28): 35.2x10, 30.6x10 (back-off L10/R12). |
+| Iso-Lateral Cable Pull | 2 sets: top x 6–10; back-off x 6–10 (no set 3) | 10 (technical failure) | Per side. Last (2026-11-28): 35.2x10, 30.6x10 (back-off L10/R12). |
 | High-to-Low Bayesian Curl | 2 sets: top x 6–10; back-off x 6–10 | 10 (technical failure) | Per arm, record L/R. Last (2026-11-28): 14.7x8 (L9/R8), 12.5x9 (L10/R9). |
 | Rope Cable Hammer Curl | 2 sets: top x 6–10; back-off x 6–10 | 10 (technical failure) | Per side. Shared history with Pull A. Last (2026-11-28): 12.5x8, 10.2x9. |
 
@@ -82,3 +82,4 @@
 
 ## Changelog
 - 2026-12-07 init: program created from Paul's existing split (ChatGPT handover); exercises kept exactly; progression rules agreed at setup. Progression philosophy: load/reps-first (double progression per set), no set additions. Modifiers applied: age 40+ (conservative reactive deload; his 5-rep warm-up kept), cardio in schedule (Legs placement around hockey, lift before same-day spin), caloric deficit (volume held flat, top-set stall treated as a signal, bodyweight-trend check before deloading) — none of them changed exercises or set counts.
+- 2026-12-07 renamed Single-Arm Cable Row → Iso-Lateral Cable Pull (Eric Janicki's version: horizontal cable pull, wrist wrap/straps if grip fails first, full lat stretch, slow eccentric). Same exercise, history kept.
