@@ -29,7 +29,8 @@ node coach-ui/render.mjs coach-ui/sessions/2026-12-08.json
   "rows": [
     {
       "ex": "Underhand Lat Pulldown",
-      "tag": "Technogym",
+      "kit": "Technogym",
+      "side": "",
       "prev": ["85 × 8", "70 × 9"],
       "when": "21 Nov",
       "sets": [[85, "9+"], [70, "10"], [70, "max", "30 s rest"]],
@@ -40,12 +41,16 @@ node coach-ui/render.mjs coach-ui/sessions/2026-12-08.json
 ```
 
 - `ex`: exercise name, as in `exercises.md`.
-- `tag`: small line under the name (machine, "Per side", "Per arm, report L and R"). Empty string for none.
+- `kit`: the equipment line under the name: machine, attachment or grip ("Technogym", "Rope", "Wide horseshoe grip", "Flat bar"). Empty string for none.
+- `side`: "per side", "per arm" or "per arm · L/R" (report each arm). Shown as a red badge so it never looks like equipment. Empty string for bilateral work.
 - `prev`: last session's sets as shown; `when`: its date.
 - `sets`: up to three `[kg, reps goal, optional note]`. Leave a set out and its cell stays blank.
 - `got`: `null` until done, then what was actually done per set, e.g. `["85 × 9", "70 × 10", "70 × 6"]`. A done row gets a green edge and "Did …" under each set.
 
 ## Display rules
+
+Every exercise uses the same three parts: the name (the movement), a grey equipment line, and a red side badge when it's unilateral. For example: **Iso Cable Hammer Curl**, then "Rope" with a "per side" badge.
+
 
 - Columns: Exercise, Previous, Set 1, Set 2, Set 3. No exercise numbers.
 - Name the movement the way you'd say it in the gym, and put the attachment or machine in the tag: "Seated Cable Row" with "Wide horseshoe grip", not "Wide Horseshoe-Bar Cable Row". Drop words that are the default: Pull A's curl is just "Bayesian Curl" (hand height is implied); only the variant says so ("High-to-Low Bayesian Curl" in Pull B). The log keeps its own exercise name, so history still links.
