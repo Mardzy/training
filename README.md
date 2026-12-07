@@ -4,6 +4,10 @@ My strength-training log and programme, coached by Claude with the **coach** plu
 Everything is plain markdown kept in this repo, so it works from any device (phone,
 laptop, desktop) and every change has a history in git.
 
+![Session page for Pull A: each exercise with its previous result and today's goal for every set](docs/session-page.png)
+
+*Before each workout Claude builds a page like this from the logs ([how](coach-ui/README.md)).*
+
 ## How it works
 
 1. **Before the gym:** in a Claude chat, ask "Pull A today, what's the plan?" (or run
@@ -46,6 +50,7 @@ Much of how I train comes from **Tyler Path** on YouTube. He's really, really go
 | `athletes/paul/program.md` | The five sessions, progression and deload rules, changelog |
 | `athletes/paul/log/YYYY-MM-DD.md` | One file per training day |
 | `coach-ui/` | The session page: built straight from the log files (template, exercise display names, renderer) (see `coach-ui/README.md`) |
+| `docs/` | Images for this README |
 | `CLAUDE.md` | Instructions Claude follows when working in this repo |
 
 ## Set it up yourself
