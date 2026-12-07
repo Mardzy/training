@@ -26,7 +26,7 @@ body{background:var(--bg);color:var(--ink);font:16px/1.5 Barlow,system-ui,sans-s
 h1{font:800 clamp(44px,7vw,72px)/1 "Barlow Condensed",sans-serif;letter-spacing:-.01em;margin:0}
 .date{font:600 20px/1.2 "Barlow Condensed",sans-serif;opacity:.92;margin-top:6px}
 .chips{display:flex;flex-wrap:wrap;gap:8px}
-.chip{background:rgba(0,0,0,.18);border-radius:999px;padding:6px 14px;font-size:14px;font-weight:500;white-space:nowrap}
+.chip{background:rgba(0,0,0,.14);border-radius:999px;padding:6px 14px;font-size:14px;font-weight:500;white-space:nowrap}
 main{padding:0 max(5vw,16px) 48px;margin-top:clamp(-72px,-6vw,-48px)}
 .sheet{background:var(--sheet);border-radius:14px;box-shadow:0 1px 2px rgba(0,0,0,.08),0 8px 24px rgba(0,0,0,.06);overflow:hidden}
 .scroll{overflow-x:auto}
@@ -114,7 +114,7 @@ const cell=(s,i,got)=>{
  const g=got&&got[i]?`<span class="got">Did ${esc(got[i])}</span>`:"";
  return `<td class="cell" data-l="${heads[i]}"><div><div class="set"><span class="kg">${esc(kg)}<i>kg</i></span><span class="reps">× ${esc(reps)}</span></div>${note?`<span class="note">${esc(note)}</span>`:""}${g}</div></td>`;
 };
-const AC={red:"#d7262d",blue:"#1f5fd1",green:"#1d7a46"};const acc=AC[S.accent]||AC[/^push/i.test(S.title)?"blue":/^legs/i.test(S.title)?"green":"red"];document.documentElement.style.setProperty("--red",acc);document.title=S.title+" session";document.getElementById("title").textContent=S.title;
+const AC={red:["#d7262d","#fff"],blue:["#1f5fd1","#fff"],green:["#1d7a46","#fff"],yellow:["#f2c21b","#141516"],orange:["#ea6a12","#fff"]};const BY={"push a":"blue","pull a":"red","push b":"green","pull b":"yellow","legs":"orange"};const acc=AC[S.accent]||AC[BY[String(S.title).toLowerCase()]]||AC.red;document.documentElement.style.setProperty("--red",acc[0]);document.documentElement.style.setProperty("--redink",acc[1]);document.title=S.title+" session";document.getElementById("title").textContent=S.title;
 document.getElementById("date").textContent=S.date;
 document.getElementById("rows").innerHTML=S.rows.map(r=>`<tr class="${r.got?"is-done":""}">
  <td><span class="ex">${esc(r.ex)}</span>${(r.kit||r.side)?`<span class="tag">${r.kit?`<span>${esc(r.kit)}</span>`:""}${r.side?`<span class="side">${esc(r.side)}</span>`:""}</span>`:""}</td>
