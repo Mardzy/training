@@ -1,0 +1,60 @@
+# Session page
+
+A polished, website-style page for one workout: what to lift today, set by set,
+next to what you did last time. Claude builds one before each session and marks
+each exercise done as you report it.
+
+## Files
+
+| Path | What it is |
+|---|---|
+| `template.html` | The page design. Data goes in at the `/*SESSION*/` marker; nothing else changes per session. |
+| `render.mjs` | Builds a standalone page from a session JSON file (Node 18+, no dependencies). |
+| `sessions/YYYY-MM-DD.json` | One file per planned session. |
+| `sessions/YYYY-MM-DD.html` | The rendered page. Open it in any browser, or publish it as a Claude artifact. |
+
+## Use it
+
+```sh
+node coach-ui/render.mjs coach-ui/sessions/2026-12-08.json
+# wrote coach-ui/sessions/2026-12-08.html
+```
+
+## Session JSON
+
+```json
+{
+  "title": "Pull A",
+  "date": "Tuesday 8 December",
+  "rows": [
+    {
+      "ex": "Underhand Lat Pulldown",
+      "tag": "Technogym",
+      "prev": ["85 × 8", "70 × 9"],
+      "when": "21 Nov",
+      "sets": [[85, "9+"], [70, "10"], [70, "max", "30 s rest"]],
+      "got": null
+    }
+  ]
+}
+```
+
+- `ex`: exercise name, as in `exercises.md`.
+- `tag`: small line under the name (machine, "Per side", "Per arm, report L and R"). Empty string for none.
+- `prev`: last session's sets as shown; `when`: its date.
+- `sets`: up to three `[kg, reps goal, optional note]`. Leave a set out and its cell stays blank.
+- `got`: `null` until done, then what was actually done per set, e.g. `["85 × 9", "70 × 10", "70 × 6"]`. A done row gets a green edge and "Did …" under each set.
+
+## Display rules
+
+- Columns: Exercise, Previous, Set 1, Set 2, Set 3. No exercise numbers.
+- Empty cells stay blank. Never write "none" or a dash.
+- Weights in kg: cables as the stack value, Hammer Strength per side, leg press total.
+- On a phone (under 640px) each exercise becomes its own card.
+- Light and dark themes both work; the header stays red.
+
+## Make it yours
+
+Change colours in the `:root` block at the top of `template.html` (`--red` is the
+header) and the rule cards near the bottom. Keep the `/*SESSION*/` marker line
+intact so `render.mjs` can find it.

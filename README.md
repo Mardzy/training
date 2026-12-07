@@ -8,9 +8,9 @@ laptop, desktop) and every change has a history in git.
 
 1. **Before the gym:** in a Claude chat, ask "Pull A today, what's the plan?" (or run
    `/coach:plan`). Claude reads the programme and my latest logs and gives targets
-   for every set.
+   for every set, shown as a polished session page (`coach-ui/`).
 2. **During the workout:** Claude coaches one exercise at a time. I report what I
-   did ("85 × 9, then 70 × 10"), it evaluates and gives the next exercise.
+   did ("85 × 9, then 70 × 10"), it evaluates, marks the exercise done on the session page, and gives the next one with last time's results and today's goals.
 3. **After:** Claude logs the session (`/coach:log`), flags new records, and commits
    and pushes to this repo.
 4. **Every few weeks:** `/coach:review` analyses what grew and what stalled, and
@@ -40,6 +40,7 @@ laptop, desktop) and every change has a history in git.
 | `athletes/paul/profile.md` | Background, goals, schedule, rules and why the programme looks the way it does |
 | `athletes/paul/program.md` | The five sessions, progression and deload rules, changelog |
 | `athletes/paul/log/YYYY-MM-DD.md` | One file per training day |
+| `coach-ui/` | The session page: template, renderer and one JSON + HTML per planned session (see `coach-ui/README.md`) |
 | `CLAUDE.md` | Instructions Claude follows when working in this repo |
 
 ## Set it up yourself

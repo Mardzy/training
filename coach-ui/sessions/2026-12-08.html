@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Pull A session</title>
-<meta name="claude:search" content="A workout session sheet for a Pull A day of a hypertrophy split. Each exercise shows the previous session's results and today's weight and rep goal for every set. Styled like a printed gym training board with a bold red header and large set weights. Also called a workout card, training log or session plan.">
+<title>Workout session</title>
+<meta name="claude:search" content="A workout session sheet for one day of a hypertrophy split. Each exercise shows the previous session's results and today's weight and rep goal for every set. Styled like a printed gym training board with a bold red header and large set weights. Also called a workout card, training log or session plan.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
@@ -74,8 +74,8 @@ tr.is-done td:first-child{box-shadow:inset 4px 0 0 var(--done)}
 <header class="top">
  <div class="wrap row">
   <div>
-   <h1 id="title">Pull A</h1>
-   <div class="date" id="date">Tuesday 8 December</div>
+   <h1 id="title">Session</h1>
+   <div class="date" id="date"></div>
   </div>
   <div class="chips">
    <span class="chip">5 easy warm-up reps first</span>
@@ -96,7 +96,7 @@ tr.is-done td:first-child{box-shadow:inset 4px 0 0 var(--done)}
   <div class="rules">
    <div class="rule"><b>Set 1</b><span>Top set, max effort, 6–10 clean full-range reps.</span></div>
    <div class="rule"><b>Set 2</b><span>Walk the gym first, then 6–10 clean reps to technical failure.</span></div>
-   <div class="rule"><b>Set 3</b><span>Pulldown only: 30 s rest, set 2 weight, beat last time's count.</span></div>
+   <div class="rule"><b>Set 3</b><span>Presses and pulldowns only: 30&nbsp;s rest, set 2 weight, beat last time's count.</span></div>
    <div class="rule"><b>Progress</b><span>10 clean reps on a set moves that set up next time. Under 6 goes back down.</span></div>
   </div>
   <p class="foot">Weights in kg. Cables use the stack value; per-side and per-arm work is marked under the exercise.</p>
@@ -104,18 +104,7 @@ tr.is-done td:first-child{box-shadow:inset 4px 0 0 var(--done)}
 </main>
 <script>
 {
-const S={
- title:"Pull A",
- date:"Tuesday 8 December",
- rows:[
-  {ex:"Underhand Lat Pulldown",tag:"Technogym",prev:["85 × 8","70 × 9"],when:"21 Nov",sets:[[85,"9+"],[70,"10"],[70,"max","30 s rest. First set 3, so this sets the baseline"]],got:null},
-  {ex:"Cable Rear Delt Fly",tag:"Per side",prev:["10.2 × 10","10.2 × 8"],when:"9 Oct",sets:[[10.2,"10"],[7.9,"10"]],got:null},
-  {ex:"Wide Horseshoe-Bar Cable Row",tag:"",prev:["75 × 8","65 × 9"],when:"21 Nov",sets:[[75,"9+"],[65,"10"]],got:null},
-  {ex:"Hand-Height Bayesian Curl",tag:"Per arm, report L and R",prev:["14.7 × 6","12.5 × 8"],when:"21 Nov",sets:[[14.7,"7+"],[12.5,"9"]],got:null},
-  {ex:"Rope Cable Hammer Curl",tag:"Per side",prev:["12.5 × 8","10.2 × 9"],when:"28 Nov",sets:[[12.5,"9"],[10.2,"10"]],got:null},
-  {ex:"Cable Curl",tag:"Flat bar",prev:["23.8 × 6","19.2 × 7"],when:"not in logs yet",sets:[[23.8,"7"],[19.2,"8"]],got:null}
- ]
-};
+const S=/*SESSION*/{"title":"Pull A","date":"Tuesday 8 December","rows":[{"ex":"Underhand Lat Pulldown","tag":"Technogym","prev":["85 × 8","70 × 9"],"when":"21 Nov","sets":[[85,"9+"],[70,"10"],[70,"max","30 s rest. First set 3, so this sets the baseline"]],"got":null},{"ex":"Cable Rear Delt Fly","tag":"Per side","prev":["10.2 × 10","10.2 × 8"],"when":"9 Oct","sets":[[10.2,"10"],[7.9,"10"]],"got":null},{"ex":"Wide Horseshoe-Bar Cable Row","tag":"","prev":["75 × 8","65 × 9"],"when":"21 Nov","sets":[[75,"9+"],[65,"10"]],"got":null},{"ex":"Hand-Height Bayesian Curl","tag":"Per arm, report L and R","prev":["14.7 × 6","12.5 × 8"],"when":"21 Nov","sets":[[14.7,"7+"],[12.5,"9"]],"got":null},{"ex":"Rope Cable Hammer Curl","tag":"Per side","prev":["12.5 × 8","10.2 × 9"],"when":"28 Nov","sets":[[12.5,"9"],[10.2,"10"]],"got":null},{"ex":"Cable Curl","tag":"Flat bar","prev":["23.8 × 6","19.2 × 7"],"when":"not in logs yet","sets":[[23.8,"7"],[19.2,"8"]],"got":null}]};
 const esc=v=>String(v).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const heads=["Set 1","Set 2","Set 3"];
 const cell=(s,i,got)=>{
@@ -124,7 +113,7 @@ const cell=(s,i,got)=>{
  const g=got&&got[i]?`<span class="got">Did ${esc(got[i])}</span>`:"";
  return `<td class="cell" data-l="${heads[i]}"><div><div class="set"><span class="kg">${esc(kg)}<i>kg</i></span><span class="reps">× ${esc(reps)}</span></div>${note?`<span class="note">${esc(note)}</span>`:""}${g}</div></td>`;
 };
-document.getElementById("title").textContent=S.title;
+document.title=S.title+" session";document.getElementById("title").textContent=S.title;
 document.getElementById("date").textContent=S.date;
 document.getElementById("rows").innerHTML=S.rows.map(r=>`<tr class="${r.got?"is-done":""}">
  <td><span class="ex">${esc(r.ex)}</span>${r.tag?`<span class="tag">${esc(r.tag)}</span>`:""}</td>
