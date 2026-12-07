@@ -4,8 +4,6 @@
   "rows": [
     {
       "ex": "Decline Hammer Strength Press",
-      "kit": "kg per side",
-      "side": "",
       "prev": [
         "40 × 6",
         "35 × 8"
@@ -30,9 +28,7 @@
       "got": null
     },
     {
-      "ex": "Iso Cable Lateral Raise",
-      "kit": "Wrist cuff",
-      "side": "",
+      "ex": "Cable Lateral Raise",
       "prev": [
         "10.2 × 8",
         "7.9 × 13"
@@ -52,9 +48,7 @@
       "got": null
     },
     {
-      "ex": "Chest Fly",
-      "kit": "Technogym",
-      "side": "",
+      "ex": "Technogym Chest Fly",
       "prev": [
         "35 × 8",
         "30 × 9"
@@ -73,9 +67,7 @@
       "got": null
     },
     {
-      "ex": "Iso Cross-Body Triceps Extension",
-      "kit": "Wrist cuff",
-      "side": "L/R",
+      "ex": "Face-Away Cross-Body Triceps Extension",
       "prev": [
         "14.7 × 6",
         "12.5 × 12"
@@ -95,9 +87,7 @@
       "got": null
     },
     {
-      "ex": "Iso Leaning Cable Kickback",
-      "kit": "Wrist cuff",
-      "side": "",
+      "ex": "Leaning Cable Kickback",
       "prev": [
         "12.5 × 9",
         "10.2 × 10"
@@ -117,9 +107,7 @@
       "got": null
     },
     {
-      "ex": "Iso Cable Pressdown",
-      "kit": "Wrist cuff",
-      "side": "",
+      "ex": "Unilateral Cuff Pressdown",
       "prev": [
         "14.7 × 9",
         "12.5 × 10"

@@ -4,8 +4,6 @@
   "rows": [
     {
       "ex": "New-Grip Lat Pulldown",
-      "kit": "Technogym",
-      "side": "",
       "prev": [
         "75 × 8",
         "65 × 8",
@@ -32,9 +30,7 @@
       "got": null
     },
     {
-      "ex": "Iso Cable Y‑Raise",
-      "kit": "D handle",
-      "side": "L/R",
+      "ex": "Single-Arm Cable Y-Raise",
       "prev": [
         "7.9 × 10",
         "5.6 × 7"
@@ -54,9 +50,7 @@
       "got": null
     },
     {
-      "ex": "Iso Cable Row",
-      "kit": "Incline bench · D handle",
-      "side": "",
+      "ex": "Single-Arm Cable Row",
       "prev": [
         "35.2 × 10",
         "30.6 × 10"
@@ -77,8 +71,6 @@
     },
     {
       "ex": "High-to-Low Bayesian Curl",
-      "kit": "D handle",
-      "side": "L/R",
       "prev": [
         "14.7 × 8",
         "12.5 × 9"
@@ -97,9 +89,7 @@
       "got": null
     },
     {
-      "ex": "Iso Cable Hammer Curl",
-      "kit": "Rope",
-      "side": "",
+      "ex": "Rope Cable Hammer Curl",
       "prev": [
         "12.5 × 8",
         "10.2 × 9"

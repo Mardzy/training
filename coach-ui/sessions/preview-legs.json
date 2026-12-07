@@ -4,8 +4,6 @@
   "rows": [
     {
       "ex": "Leg Press",
-      "kit": "45° · total plate weight",
-      "side": "",
       "prev": [
         "200 × 8",
         "160 × 9"
@@ -25,8 +23,6 @@
     },
     {
       "ex": "Seated Leg Curl",
-      "kit": "",
-      "side": "",
       "prev": [
         "52 × 8",
         "45 × 8"
@@ -46,8 +42,6 @@
     },
     {
       "ex": "Leg Extension",
-      "kit": "",
-      "side": "",
       "prev": [
         "70 × 10",
         "65 × 10"
@@ -69,8 +63,6 @@
     },
     {
       "ex": "Seated Calf Raise",
-      "kit": "",
-      "side": "",
       "prev": [
         "100 × 8",
         "90 × 9"

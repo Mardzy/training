@@ -4,8 +4,6 @@
   "rows": [
     {
       "ex": "Incline Hammer Strength Press",
-      "kit": "kg per side",
-      "side": "",
       "prev": [
         "40 × 5",
         "35 × 6",
@@ -32,9 +30,7 @@
       "got": null
     },
     {
-      "ex": "Iso Cable Lateral Raise",
-      "kit": "Wrist cuff",
-      "side": "",
+      "ex": "Cable Lateral Raise",
       "prev": [
         "10.2 × 8",
         "7.9 × 13"
@@ -55,8 +51,6 @@
     },
     {
       "ex": "High-to-Low Cable Fly",
-      "kit": "D handle",
-      "side": "",
       "prev": [
         "19.2 × 8",
         "16.9 × 10"
@@ -76,9 +70,7 @@
       "got": null
     },
     {
-      "ex": "Iso Katana Overhead Triceps Extension",
-      "kit": "",
-      "side": "L/R",
+      "ex": "Katana Overhead Triceps Extension",
       "prev": [
         "10.2 × 8",
         "7.9 × 9"
@@ -97,9 +89,7 @@
       "got": null
     },
     {
-      "ex": "Iso Supinated Cable Pressdown",
-      "kit": "Wrist cuff",
-      "side": "",
+      "ex": "Supinated Cable Pressdown",
       "prev": [
         "12.5 × 12",
         "14.7 × 15"
@@ -120,8 +110,6 @@
     },
     {
       "ex": "V-Bar Pressdown",
-      "kit": "V-bar",
-      "side": "",
       "prev": [
         "32.9 × 9",
         "30.6 × 7"

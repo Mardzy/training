@@ -4,8 +4,6 @@
   "rows": [
     {
       "ex": "Underhand Lat Pulldown",
-      "kit": "Technogym",
-      "side": "",
       "prev": [
         "85 × 8",
         "70 × 9"
@@ -29,9 +27,7 @@
       "got": null
     },
     {
-      "ex": "Iso Cable Rear Delt Fly",
-      "kit": "Cable cross",
-      "side": "",
+      "ex": "Cable Rear Delt Fly",
       "prev": [
         "10.2 × 10",
         "10.2 × 8"
@@ -50,9 +46,7 @@
       "got": null
     },
     {
-      "ex": "Seated Cable Row",
-      "kit": "Wide horseshoe grip",
-      "side": "",
+      "ex": "Wide Horseshoe-Bar Cable Row",
       "prev": [
         "75 × 8",
         "65 × 9"
@@ -71,9 +65,7 @@
       "got": null
     },
     {
-      "ex": "Bayesian Curl",
-      "kit": "D handle",
-      "side": "L/R",
+      "ex": "Hand-Height Bayesian Curl",
       "prev": [
         "14.7 × 6",
         "12.5 × 8"
@@ -92,9 +84,7 @@
       "got": null
     },
     {
-      "ex": "Iso Cable Hammer Curl",
-      "kit": "Rope",
-      "side": "",
+      "ex": "Rope Cable Hammer Curl",
       "prev": [
         "12.5 × 8",
         "10.2 × 9"
@@ -114,8 +104,6 @@
     },
     {
       "ex": "Cable Curl",
-      "kit": "Flat bar",
-      "side": "",
       "prev": [
         "23.8 × 6",
         "19.2 × 7"
