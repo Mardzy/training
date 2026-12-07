@@ -61,7 +61,7 @@
 | Technogym Chest Fly | 2 sets: top x 6–10; back-off x 6–10 | 10 (technical failure) | Last (2026-12-01): 35x8, 30x9. Matrix Pec Deck is a separate, easier exercise if substituted. |
 | Face-Away Cross-Body Triceps Extension | 2 sets: top x 6–10; back-off x 6–10 | 10 (technical failure) | Per arm, record L/R. Last (2026-12-01): 14.7x6 (L7/R6), 12.5x12. |
 | Leaning Cable Kickback | 2 sets: top x 6–10; back-off x 6–10 | 10 (technical failure) | Per arm. Last (2026-12-01): 12.5x9, 10.2x10. |
-| Unilateral Cuff Pressdown | 2 sets: top x 6–10; back-off x 6–10 | 10 (technical failure) | Per arm. Last (2026-11-23): 14.7x9, 12.5x10 (not done 2026-12-01). |
+| Unilateral Cuff Pressdown | 2 sets: top x 6–10; back-off x 6–10 | 10 (technical failure) | Per arm, one arm at a time: hand INSIDE the cuff, pushing down (Push A supinated version has the cuff on the wrist, palm up — separate exercise). Last (2026-11-23): 14.7x9, 12.5x10 (not done 2026-12-01). |
 
 ### Pull B
 | Exercise | Sets x Reps | Target RPE | Notes |
