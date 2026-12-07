@@ -30,6 +30,11 @@ laptop, desktop) and every change has a history in git.
 - **Logging:** left and right are tracked separately on single-arm work, and every
   exercise variation (different handle, different machine) has its own history.
 
+## Inspiration
+
+Much of how I train comes from **Tyler Path** on YouTube. He's really, really good, so if you like this setup, go watch him:
+[youtube.com/@tyler-path](https://www.youtube.com/@tyler-path)
+
 ## Repo layout
 
 | Path | What it is |
