@@ -63,5 +63,6 @@ Every exercise uses the same parts: the name (the movement), then a grey equipme
 ## Make it yours
 
 Change colours in the `:root` block at the top of `template.html` (`--red` is the
-default header; the per-session colours are in the `AC` and `BY` maps in the script) and the rule cards near the bottom. Keep the `/*SESSION*/` marker line
+default header; the per-session colours are in the `AC` and `BY` maps in the script) and the rule cards near the bottom. The credit line at the bottom links Tyler Path's Instagram, whose
+training inspired this setup; change or remove the `.credit` paragraph if you fork it. Keep the `/*SESSION*/` marker line
 intact so `render.mjs` can find it.
