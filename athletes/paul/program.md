@@ -1,0 +1,84 @@
+# Program: Paul's hypertrophy split
+
+## Meta
+- methodology: Athlete's own hypertrophy split (machines and cables), double progression per set, 6–10 clean reps — load/reps-first; sets and exercises are fixed and are never added as a progression lever
+- started: 2026-12-07
+- block: open-ended (no fixed week range), current week: 1
+- rotation: Push A → Pull A → Push B → Pull B, with Legs fitted in flexibly: once every 1–2 weeks, at least 48 h before a hockey game and at least a day after one; skipped in two-game weeks (hockey counts as the leg work; no substitute session). Last session done: Push A on 2026-12-06, so next is **Pull A**.
+- test week: none
+
+## Progression rules
+- **Warm-up:** 5 easy reps before the working sets of each exercise.
+- **Set 1 = top set:** max effort, 6–10 clean, full-ROM reps to technical failure (form or full ROM breaks — never forced or unsafe failure).
+- **Set 2 = back-off:** 20–25% lighter than the top set, taken after walking the length of the gym; 6–10 clean, full-ROM reps to technical failure.
+- **Set 3 (presses and pulldowns only — Incline and Decline Hammer Strength Press, Underhand and New-Grip Lat Pulldown):** 30 s rest after set 2, same weight as set 2, max-effort reps. Progress = beat last time's rep count. Set 3 has no weight progression of its own. Never on rows or leg press.
+- **Each set progresses independently:**
+  - 10+ clean reps on a set → that set's weight goes up next session by the smallest step: +2.5 kg/side on Hammer Strength; +5 kg total on leg press; the next stack value on cables (≈2.3 kg: … 7.9, 10.2, 12.5, 14.7, 16.9, 19.2, 21.6, 23.8 … — see gym.md).
+  - 6–9 clean reps → same weight next time, beat the reps.
+  - Under 6 clean reps → that set returns to its previous weight.
+- **Clean reps only:** partials, swinging and rest-pause reps never count as clean reps; log them in the note.
+- **The day decides:** Paul may change the weight on the day. Always plan the next session from what he actually did, not from the plan.
+- **Unilateral work:** record per side; the set line carries the weaker side's reps, the note carries L/R.
+- **Variations are separate exercises** with separate histories (e.g. Rope vs Ball-Handle Cable Hammer Curl; Technogym Chest Fly vs Matrix Pec Deck). Exception: Leg Extension on Technogym or Matrix is the same exercise.
+- **Units:** Hammer Strength presses are logged per side (40 = 40 kg each side); leg press is logged as total plate weight (200 = 10 x 20 kg); cables as the stack value.
+- **Same-day cardio:** if a spin class falls on a lifting day, lift first, or leave at least 3 h if spin must come first.
+
+## Deload rules
+- Reactive, never scheduled. Trigger either of:
+  - back-off (set 2) reps fall on several exercises across two consecutive sessions while top sets stall; or
+  - a heavy hockey stretch (e.g. a two-game week on top of normal lifting) leaves him clearly flat going into sessions.
+- Deload week: same exercises, same sets 1 and 2 at the same weights; set 1 as normal or slightly short of failure, set 2 stopped ~2 reps short of failure, **no set 3**. Legs only if it fits the hockey rule above. Never add volume, sets or exercises.
+- After the week, resume normal progression from the last pre-deload numbers.
+- Recomp/deficit check: weekly sets staying flat is the goal and is not a stall. A top-set stall across the presses and pulldowns is a real signal, not an expected cost of dieting — before deloading for it, ask about bodyweight trend; a loss faster than ~1% of bodyweight a week is the first suspect. Hold calories at maintenance during a deload week rather than dieting through it.
+
+## Sessions
+
+### Push A
+| Exercise | Sets x Reps | Target RPE | Notes |
+|---|---|---|---|
+| Incline Hammer Strength Press | 3 sets: top x 6–10; back-off (20–25% lighter) x 6–10; set 3 x AMRAP (30 s rest, back-off weight) | 10 (technical failure) | Per side. Last (2026-12-06): 40x5, 35x6, 30x4 (set 3 was rest-pause). 40x5 was under the 6 floor → next top set 35/side. Set 3 needs a clean re-baseline. |
+| Cable Lateral Raise | 2 sets: top x 6–10; back-off x 6–10 | 10 (technical failure) | Per side. Shared history with Push B. Last (2026-12-06): 10.2x8, 7.9x13. |
+| High-to-Low Cable Fly | 2 sets: top x 6–10; back-off x 6–10 | 10 (technical failure) | Per side. Last (2026-12-06): 19.2x8, 17x10. |
+| Katana Overhead Triceps Extension | 2 sets: top x 6–10; back-off x 6–10 | 10 (technical failure) | Per arm, record L/R. Last (2026-12-06): 10.2x8 (L8/R9), 7.9x9 (L10/R9); ROM improved, cable brought further down towards the neck. |
+| Supinated Cable Pressdown | 2 sets: top x 6–10; back-off x 6–10 | 10 (technical failure) | Last (2026-12-06, exploratory): 12.5x12, 14.7x15. |
+| V-Bar Pressdown | 2 sets: top x 6–10; back-off x 6–10 | 10 (technical failure) | Last (2026-12-06, new V-bar handle): 32.9x9, 30.6x7. |
+
+### Pull A
+| Exercise | Sets x Reps | Target RPE | Notes |
+|---|---|---|---|
+| Underhand Lat Pulldown | 3 sets: top x 6–10; back-off (20–25% lighter) x 6–10; set 3 x AMRAP (30 s rest, back-off weight) | 10 (technical failure) | Technogym pulldown. Last (2026-11-21): 85x8, 70x9; no set 3 logged yet — first one is the baseline. |
+| Cable Rear Delt Fly | 2 sets: top x 6–10; back-off x 6–10 | 10 (technical failure) | "Rear-delt cable cross". Per side. Last logged 2026-10-09 with 3 sets (10.2x10, 10.2x8, 10.2x6); now 2 sets — re-baseline at 10.2. |
+| Wide Horseshoe-Bar Cable Row | 2 sets: top x 6–10; back-off x 6–10 (no set 3) | 10 (technical failure) | Last (2026-11-21): 75x8, 65x9. |
+| Hand-Height Bayesian Curl | 2 sets: top x 6–10; back-off x 6–10 | 10 (technical failure) | Per arm, record L/R. Last (2026-11-21): 14.7x6, 12.5x8 (L/R not recorded). |
+| Rope Cable Hammer Curl | 2 sets: top x 6–10; back-off x 6–10 | 10 (technical failure) | Per side. Shared history with Pull B. Older reference 10.2x9; latest logged (Pull B, 2026-11-28): 12.5x8, 10.2x9. Ball-Handle Cable Hammer Curl is a separate exercise if the rope isn't available. |
+| Cable Curl | 2 sets: top x 6–10; back-off x 6–10 | 10 (technical failure) | "Flat-bar cable curl". Reference: latest known 23.8x6, 19.3x7 (19.3 = the 19.2 stack step; date unconfirmed, not in logs). |
+
+### Push B
+| Exercise | Sets x Reps | Target RPE | Notes |
+|---|---|---|---|
+| Decline Hammer Strength Press | 3 sets: top x 6–10; back-off (20–25% lighter) x 6–10; set 3 x AMRAP (30 s rest, back-off weight) | 10 (technical failure) | Per side. Last (2026-12-01): 40x6, 35x8 (+2 rest-pause reps, not counted). No clean set 3 logged yet — first one is the baseline. |
+| Cable Lateral Raise | 2 sets: top x 6–10; back-off x 6–10 | 10 (technical failure) | Per side. Shared history with Push A — plan from the latest session of either. |
+| Technogym Chest Fly | 2 sets: top x 6–10; back-off x 6–10 | 10 (technical failure) | Last (2026-12-01): 35x8, 30x9. Matrix Pec Deck is a separate, easier exercise if substituted. |
+| Face-Away Cross-Body Triceps Extension | 2 sets: top x 6–10; back-off x 6–10 | 10 (technical failure) | Per arm, record L/R. Last (2026-12-01): 14.7x6 (L7/R6), 12.5x12. |
+| Leaning Cable Kickback | 2 sets: top x 6–10; back-off x 6–10 | 10 (technical failure) | Per arm. Last (2026-12-01): 12.5x9, 10.2x10. |
+| Unilateral Cuff Pressdown | 2 sets: top x 6–10; back-off x 6–10 | 10 (technical failure) | Per arm. Last (2026-11-23): 14.7x9, 12.5x10 (not done 2026-12-01). |
+
+### Pull B
+| Exercise | Sets x Reps | Target RPE | Notes |
+|---|---|---|---|
+| New-Grip Lat Pulldown | 3 sets: top x 6–10; back-off (20–25% lighter) x 6–10; set 3 x AMRAP (30 s rest, back-off weight) | 10 (technical failure) | Last (2026-11-28): 75x8, 65x8, 65x4. Verify full ROM at 75. |
+| Single-Arm Cable Y-Raise | 2 sets: top x 6–10; back-off x 6–10 | 10 (technical failure) | Per arm, record L/R. Last (2026-11-28): 7.9x10 (L10/R12), 5.6x7. Next top set 10.2 (both arms hit 10 at 7.9); if under 6, back to 7.9. Unilateral only. |
+| Single-Arm Cable Row | 2 sets: top x 6–10; back-off x 6–10 (no set 3) | 10 (technical failure) | Per side. Last (2026-11-28): 35.2x10, 30.6x10 (back-off L10/R12). |
+| High-to-Low Bayesian Curl | 2 sets: top x 6–10; back-off x 6–10 | 10 (technical failure) | Per arm, record L/R. Last (2026-11-28): 14.7x8 (L9/R8), 12.5x9 (L10/R9). |
+| Rope Cable Hammer Curl | 2 sets: top x 6–10; back-off x 6–10 | 10 (technical failure) | Per side. Shared history with Pull A. Last (2026-11-28): 12.5x8, 10.2x9. |
+
+### Legs
+| Exercise | Sets x Reps | Target RPE | Notes |
+|---|---|---|---|
+| Leg Press | 2 sets: top x 6–10; back-off x 6–10 (no set 3) | technical failure | TOTAL plate weight (200 = 10 x 20 kg); step +5 total. Stop at technical failure — depth/control — never grind. Last (2026-11-29): 200x8, 160x9. |
+| Seated Leg Curl | 2 sets: top x 6–10; back-off x 6–10 | 10 (technical failure) | Last (2026-11-29): 52x8, 45x8. |
+| Leg Extension | 2 sets: top x 6–10; back-off x 6–10 | 10 (technical failure) | Technogym and Matrix are interchangeable here (same exercise). Last (2026-11-29): 70x10, 65x10. |
+| Seated Calf Raise | 2 sets: top x 6–10; back-off x 6–10 | 10 (technical failure) | Last (2026-11-29): 100x8, 90x9. |
+
+## Changelog
+- 2026-12-07 init: program created from Paul's existing split (ChatGPT handover); exercises kept exactly; progression rules agreed at setup. Progression philosophy: load/reps-first (double progression per set), no set additions. Modifiers applied: age 40+ (conservative reactive deload; his 5-rep warm-up kept), cardio in schedule (Legs placement around hockey, lift before same-day spin), caloric deficit (volume held flat, top-set stall treated as a signal, bodyweight-trend check before deloading) — none of them changed exercises or set counts.
