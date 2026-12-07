@@ -43,6 +43,7 @@ See the imported logs (9 Oct – 6 Dec 2026, from the ChatGPT handover). Latest 
 - Thinks the classic 8–12 range is overrated: "6 difficult reps to me is much more effective than 10 relatively easy reps".
 - Decides on the day: "sometimes I'll see I did 9 the last time and think oh i'll try bumping it and just do it... some days I'll feel like He-Man, other days not so much." Targets are suggestions; log what he actually did and plan from that.
 - Wants to be coached one exercise at a time during workouts: load, target reps and back-off before each exercise, then an evaluation of what he reports.
+- Workout display format (asked 2026-12-07): show the session as a clean table (exercise, last session's results, today's per-set goals). After each exercise he reports: evaluate it, add it to a running session log, then show the next exercise with its last results and today's goals. Share the full session log at the end.
 - Does not use RPE; every working set goes to technical failure (form or full ROM breaks), never unsafe or forced failure.
 - No motivational lines needed.
 
