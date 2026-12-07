@@ -35,7 +35,7 @@ Not used in the current programme.
   Stack steps are about 2.3 kg: 5.6, 7.9, 10.2, 12.5, 14.7, 16.9, 19.2, 21.6, 23.8, 26.1, 28.3, 30.6, 32.9, 35.2, 37.5 …
   The next cable step is always the next stack value, not a plate jump.
 - Seated cable row station (wide horseshoe bar)
-- Attachments: single rope, ball handle, V-bar, flat bar, horseshoe bar, ankle/wrist cuffs
+- Attachments: single rope, ball handle, D handle, V-bar, flat bar, horseshoe bar, ankle/wrist cuffs
 
 ## Accessories
 Not recorded.
