@@ -183,7 +183,7 @@
 | Rope Cable Hammer Curl | cable hammer curl; rope hammer curl; rope hammer | cable | biceps; forearms | no |
 | Ball-Handle Cable Hammer Curl | ball handle hammer curl; ball hammer curl | cable | biceps; forearms | no |
 | Leaning Cable Kickback | leaning kickback; leaning cable triceps kickback | cable | triceps | no |
-| Wide Horseshoe-Bar Cable Row | wide row; horseshoe row; wide horseshoe row; seated wide row; seated cable row (wide horseshoe) | cable | back-upper; back-lats; biceps | no |
+| Wide Horseshoe-Bar Cable Row | wide row; horseshoe row; wide horseshoe row; seated wide row; seated cable row (wide horseshoe); seated cable row wide horseshoe grip | cable | back-upper; back-lats; biceps | no |
 | New-Grip Lat Pulldown | new-grip pulldown; new grip pulldown | cable | back-lats; back-upper; biceps | no |
 | Iso-Lateral Cable Pull | isolateral cable pull; iso-lateral cable row; isolateral cable row; unilateral cable row; single-arm cable pull; janicki pull | cable | back-lats; back-upper; biceps | no |
 | Supinated Cuff Pressdown | palm-up cuff pressdown; supinated single-arm cuff pressdown; reverse-grip cuff pressdown | cable | triceps | no |
