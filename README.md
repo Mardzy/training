@@ -45,7 +45,7 @@ Much of how I train comes from **Tyler Path** on YouTube. He's really, really go
 | `athletes/paul/profile.md` | Background, goals, schedule, rules and why the programme looks the way it does |
 | `athletes/paul/program.md` | The five sessions, progression and deload rules, changelog |
 | `athletes/paul/log/YYYY-MM-DD.md` | One file per training day |
-| `coach-ui/` | The session page: template, renderer and one JSON + HTML per planned session (see `coach-ui/README.md`) |
+| `coach-ui/` | The session page: template, renderer and one small JSON data file per planned session (see `coach-ui/README.md`) |
 | `CLAUDE.md` | Instructions Claude follows when working in this repo |
 
 ## Set it up yourself

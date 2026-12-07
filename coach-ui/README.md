@@ -11,7 +11,7 @@ each exercise done as you report it.
 | `template.html` | The page design. Data goes in at the `/*SESSION*/` marker; nothing else changes per session. |
 | `render.mjs` | Builds a standalone page from a session JSON file (Node 18+, no dependencies). |
 | `sessions/YYYY-MM-DD.json` | One file per planned session. |
-| `sessions/YYYY-MM-DD.html` | The rendered page. Open it in any browser, or publish it as a Claude artifact. |
+| `sessions/*.html` | Built pages. Not committed (they're generated from the template + JSON); run `render.mjs` to make one. |
 
 ## Use it
 
