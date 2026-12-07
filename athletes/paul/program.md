@@ -40,7 +40,7 @@
 | Cable Lateral Raise | 2 sets: top x 6–10; back-off x 6–10 | 10 (technical failure) | Per side. Shared history with Push B. Last (2026-12-06): 10.2x8, 7.9x13. |
 | High-to-Low Cable Fly | 2 sets: top x 6–10; back-off x 6–10 | 10 (technical failure) | Per side. Last (2026-12-06): 19.2x8, 17x10. |
 | Katana Overhead Triceps Extension | 2 sets: top x 6–10; back-off x 6–10 | 10 (technical failure) | Per arm, record L/R. Last (2026-12-06): 10.2x8 (L8/R9), 7.9x9 (L10/R9); ROM improved, cable brought further down towards the neck. |
-| Unilateral Cuff Pressdown | 2 sets: top x 6–10; back-off x 6–10 | 10 (technical failure) | Per arm, wrist cuff, one arm at a time (same exercise as on Push B, shared history). Last (2026-12-06): 12.5x12, 14.7x15 → next set 1 16.9. Secure the Velcro (tape or strap over it) or bring a buckle cuff. |
+| Supinated Cuff Pressdown | 2 sets: top x 6–10; back-off x 6–10 | 10 (technical failure) | Per arm, one arm at a time, wrist cuff, palm facing UP on purpose (Push B cuff pressdown uses a different hand position, separate history). Last (2026-12-06): 12.5x12, 14.7x15 → next set 1 16.9. Secure the Velcro (tape or strap over it) or bring a buckle cuff. |
 | V-Bar Pressdown | 2 sets: top x 6–10; back-off x 6–10 | 10 (technical failure) | Last (2026-12-06, new V-bar handle): 32.9x9, 30.6x7. Always the V-bar, never the straight bar (much more comfortable on the wrists). |
 
 ### Pull A
@@ -84,4 +84,4 @@
 - 2026-12-07 init: program created from Paul's existing split (ChatGPT handover); exercises kept exactly; progression rules agreed at setup. Progression philosophy: load/reps-first (double progression per set), no set additions. Modifiers applied: age 40+ (conservative reactive deload; his 5-rep warm-up kept), cardio in schedule (Legs placement around hockey, lift before same-day spin), caloric deficit (volume held flat, top-set stall treated as a signal, bodyweight-trend check before deloading) — none of them changed exercises or set counts.
 - 2026-12-07 renamed Single-Arm Cable Row → Iso-Lateral Cable Pull (Eric Janicki's version: horizontal cable pull, wrist wrap/straps if grip fails first, full lat stretch, slow eccentric). Same exercise, history kept.
 - 2026-12-07 V-Bar Pressdown: V-bar attachment is permanent (wrist comfort); straight bar not used.
-- 2026-12-07 Push A: Supinated Cable Pressdown replaced by Unilateral Cuff Pressdown (one arm, wrist cuff; better isolation and load). Same exercise as on Push B; 2026-12-06 log corrected.
+- 2026-12-07 Push A: Supinated Cable Pressdown is a single-arm cuff pressdown with the palm up → renamed Supinated Cuff Pressdown. Kept separate from Push B's Unilateral Cuff Pressdown: Paul deliberately trains triceps with different hand positions.

@@ -186,3 +186,4 @@
 | Wide Horseshoe-Bar Cable Row | wide row; horseshoe row; wide horseshoe row; seated wide row | cable | back-upper; back-lats; biceps | no |
 | New-Grip Lat Pulldown | new-grip pulldown; new grip pulldown | cable | back-lats; back-upper; biceps | no |
 | Iso-Lateral Cable Pull | isolateral cable pull; iso-lateral cable row; isolateral cable row; unilateral cable row; single-arm cable pull; janicki pull | cable | back-lats; back-upper; biceps | no |
+| Supinated Cuff Pressdown | palm-up cuff pressdown; supinated single-arm cuff pressdown; reverse-grip cuff pressdown | cable | triceps | no |
