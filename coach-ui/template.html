@@ -118,7 +118,7 @@ const cell=(s,i,got)=>{
  const g=got&&got[i]?`<span class="got">Did ${esc(got[i])}</span>`:"";
  return `<td class="cell" data-l="${heads[i]}"><div><div class="set"><span class="kg">${esc(kg)}<i>kg</i></span><span class="reps">× ${esc(reps)}</span></div>${note?`<span class="note">${esc(note)}</span>`:""}${g}</div></td>`;
 };
-const AC={red:["#d7262d","#fff"],blue:["#1f5fd1","#fff"],green:["#1d7a46","#fff"],yellow:["#f2c21b","#141516"],orange:["#ea6a12","#fff"]};const BY={"push a":"blue","pull a":"red","push b":"green","pull b":"yellow","legs":"orange"};const acc=AC[S.accent]||AC[BY[String(S.title).toLowerCase()]]||AC.red;document.documentElement.style.setProperty("--red",acc[0]);document.documentElement.style.setProperty("--redink",acc[1]);document.title=S.title+" session";document.getElementById("title").textContent=S.title;
+const AC={red:["#d7262d","#fff"],blue:["#1f5fd1","#fff"],green:["#1d7a46","#fff"],yellow:["#f2c21b","#141516"],orange:["#ea6a12","#fff"]};const BY={"push a":"blue","pull a":"red","push b":"green","pull b":"yellow","legs":"orange"};const acc=AC[BY[String(S.title).toLowerCase()]]||AC.red;document.documentElement.style.setProperty("--red",acc[0]);document.documentElement.style.setProperty("--redink",acc[1]);document.title=S.title+" session";document.getElementById("title").textContent=S.title;
 document.getElementById("date").textContent=S.date;
 document.getElementById("rows").innerHTML=S.rows.map(r=>`<tr class="${r.got?"is-done":""}">
  <td><span class="ex">${esc(r.ex)}</span>${(r.kit||r.side)?`<span class="tag">${r.kit?`<span>${esc(r.kit)}</span>`:""}${r.side?`<span class="side">${esc(r.side)}</span>`:""}</span>`:""}</td>
