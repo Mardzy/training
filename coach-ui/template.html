@@ -35,8 +35,7 @@ th{font:600 14px/1.2 Barlow,sans-serif;color:var(--mute);text-align:left;padding
 td{padding:18px;border-bottom:1px solid var(--rule);vertical-align:top}
 tr:last-child td{border-bottom:0}
 .ex{font:700 22px/1.15 "Barlow Condensed",sans-serif}
-.tag{display:flex;flex-wrap:wrap;align-items:center;gap:6px;font-size:14px;color:var(--mute);margin-top:6px}
-.side{font-size:12px;font-weight:600;color:var(--red);border:1px solid color-mix(in srgb,var(--red) 45%,transparent);border-radius:999px;padding:1px 8px;white-space:nowrap}
+.tag{display:block;font-size:14px;color:var(--mute);margin-top:4px}
 .prev{font-size:15px;color:var(--mute);white-space:nowrap}
 .prev b{color:var(--ink);font-weight:600}
 .prev small{display:block;font-size:13px}
@@ -100,7 +99,7 @@ tr.is-done td:first-child{box-shadow:inset 4px 0 0 var(--done)}
    <div class="rule"><b>Set 3</b><span>Presses and pulldowns only: 30&nbsp;s rest, set 2 weight, beat last time's count.</span></div>
    <div class="rule"><b>Progress</b><span>10 clean reps on a set moves that set up next time. Under 6 goes back down.</span></div>
   </div>
-  <p class="foot">Weights in kg. Cables use the stack value; the red badge marks per-side and per-arm work.</p>
+  <p class="foot">Weights in kg. Cables use the stack value; per-side and per-arm work is marked in brackets under the exercise.</p>
  </div>
 </main>
 <script>
@@ -117,7 +116,7 @@ const cell=(s,i,got)=>{
 document.title=S.title+" session";document.getElementById("title").textContent=S.title;
 document.getElementById("date").textContent=S.date;
 document.getElementById("rows").innerHTML=S.rows.map(r=>`<tr class="${r.got?"is-done":""}">
- <td><span class="ex">${esc(r.ex)}</span>${(r.kit||r.side)?`<span class="tag">${r.kit?`<span>${esc(r.kit)}</span>`:""}${r.side?`<span class="side">${esc(r.side)}</span>`:""}</span>`:""}</td>
+ <td><span class="ex">${esc(r.ex)}</span>${(r.kit||r.side)?`<span class="tag">${esc(r.kit&&r.side?`${r.kit} (${r.side})`:r.kit||r.side.charAt(0).toUpperCase()+r.side.slice(1))}</span>`:""}</td>
  <td class="prev" data-l="Previous"><div><b>${r.prev.map(esc).join(", ")}</b><small>${esc(r.when)}</small></div></td>
  ${[0,1,2].map(i=>cell(r.sets[i],i,r.got)).join("")}
 </tr>`).join("");

@@ -42,14 +42,14 @@ node coach-ui/render.mjs coach-ui/sessions/2026-12-08.json
 
 - `ex`: exercise name, as in `exercises.md`.
 - `kit`: the equipment line under the name: machine, attachment or grip ("Technogym", "Rope", "Wide horseshoe grip", "Flat bar"). Empty string for none.
-- `side`: "per side", "per arm" or "per arm · L/R" (report each arm). Shown as a red badge so it never looks like equipment. Empty string for bilateral work.
+- `side`: "per side", "per arm" or "per arm · L/R" (report each arm). Shown in brackets after the equipment, same grey. Empty string for bilateral work.
 - `prev`: last session's sets as shown; `when`: its date.
 - `sets`: up to three `[kg, reps goal, optional note]`. Leave a set out and its cell stays blank.
 - `got`: `null` until done, then what was actually done per set, e.g. `["85 × 9", "70 × 10", "70 × 6"]`. A done row gets a green edge and "Did …" under each set.
 
 ## Display rules
 
-Every exercise uses the same three parts: the name (the movement), a grey equipment line, and a red side badge when it's unilateral. For example: **Iso Cable Hammer Curl**, then "Rope" with a "per side" badge.
+Every exercise uses the same three parts: the name (the movement), then one grey line with the equipment and, for one-arm work, the side in brackets. For example: **Iso Cable Hammer Curl**, then "Rope (per side)". With no equipment the line is just the side ("Per arm · L/R").
 
 
 - Columns: Exercise, Previous, Set 1, Set 2, Set 3. No exercise numbers.
