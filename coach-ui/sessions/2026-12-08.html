@@ -35,7 +35,8 @@ th{font:600 14px/1.2 Barlow,sans-serif;color:var(--mute);text-align:left;padding
 td{padding:18px;border-bottom:1px solid var(--rule);vertical-align:top}
 tr:last-child td{border-bottom:0}
 .ex{font:700 22px/1.15 "Barlow Condensed",sans-serif}
-.tag{display:block;font-size:14px;color:var(--mute);margin-top:4px}
+.tag{display:flex;flex-wrap:wrap;align-items:center;gap:6px;font-size:14px;color:var(--mute);margin-top:6px}
+.side{font-size:12px;font-weight:600;color:var(--mute);background:var(--steel);border-radius:999px;padding:1px 9px;white-space:nowrap}
 .prev{font-size:15px;color:var(--mute);white-space:nowrap}
 .prev b{color:var(--ink);font-weight:600}
 .prev small{display:block;font-size:13px}
@@ -99,12 +100,12 @@ tr.is-done td:first-child{box-shadow:inset 4px 0 0 var(--done)}
    <div class="rule"><b>Set 3</b><span>Presses and pulldowns only: 30&nbsp;s rest, set 2 weight, beat last time's count.</span></div>
    <div class="rule"><b>Progress</b><span>10 clean reps on a set moves that set up next time. Under 6 goes back down.</span></div>
   </div>
-  <p class="foot">Weights in kg. Cables use the stack value; per-side and per-arm work is marked in brackets under the exercise.</p>
+  <p class="foot">Weights in kg. Cables use the stack value; "Iso" means one arm at a time; an L/R pill means report each arm.</p>
  </div>
 </main>
 <script>
 {
-const S=/*SESSION*/{"title":"Pull A","date":"Tuesday 8 December","rows":[{"ex":"Underhand Lat Pulldown","kit":"Technogym","side":"","prev":["85 × 8","70 × 9"],"when":"21 Nov","sets":[[85,"9+"],[70,"10"],[70,"max","30 s rest. First set 3, so this sets the baseline"]],"got":null},{"ex":"Cable Rear Delt Fly","kit":"Cable cross","side":"per side","prev":["10.2 × 10","10.2 × 8"],"when":"9 Oct","sets":[[10.2,"10"],[7.9,"10"]],"got":null},{"ex":"Seated Cable Row","kit":"Wide horseshoe grip","side":"","prev":["75 × 8","65 × 9"],"when":"21 Nov","sets":[[75,"9+"],[65,"10"]],"got":null},{"ex":"Bayesian Curl","kit":"","side":"per arm · L/R","prev":["14.7 × 6","12.5 × 8"],"when":"21 Nov","sets":[[14.7,"7+"],[12.5,"9"]],"got":null},{"ex":"Iso Cable Hammer Curl","kit":"Rope","side":"per side","prev":["12.5 × 8","10.2 × 9"],"when":"28 Nov","sets":[[12.5,"9"],[10.2,"10"]],"got":null},{"ex":"Cable Curl","kit":"Flat bar","side":"","prev":["23.8 × 6","19.2 × 7"],"when":"not in logs yet","sets":[[23.8,"7"],[19.2,"8"]],"got":null}]};
+const S=/*SESSION*/{"title":"Pull A","date":"Tuesday 8 December","rows":[{"ex":"Underhand Lat Pulldown","kit":"Technogym","side":"","prev":["85 × 8","70 × 9"],"when":"21 Nov","sets":[[85,"9+"],[70,"10"],[70,"max","30 s rest. First set 3, so this sets the baseline"]],"got":null},{"ex":"Iso Cable Rear Delt Fly","kit":"Cable cross","side":"","prev":["10.2 × 10","10.2 × 8"],"when":"9 Oct","sets":[[10.2,"10"],[7.9,"10"]],"got":null},{"ex":"Seated Cable Row","kit":"Wide horseshoe grip","side":"","prev":["75 × 8","65 × 9"],"when":"21 Nov","sets":[[75,"9+"],[65,"10"]],"got":null},{"ex":"Bayesian Curl","kit":"","side":"L/R","prev":["14.7 × 6","12.5 × 8"],"when":"21 Nov","sets":[[14.7,"7+"],[12.5,"9"]],"got":null},{"ex":"Iso Cable Hammer Curl","kit":"Rope","side":"","prev":["12.5 × 8","10.2 × 9"],"when":"28 Nov","sets":[[12.5,"9"],[10.2,"10"]],"got":null},{"ex":"Cable Curl","kit":"Flat bar","side":"","prev":["23.8 × 6","19.2 × 7"],"when":"not in logs yet","sets":[[23.8,"7"],[19.2,"8"]],"got":null}]};
 const esc=v=>String(v).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const heads=["Set 1","Set 2","Set 3"];
 const cell=(s,i,got)=>{
@@ -116,7 +117,7 @@ const cell=(s,i,got)=>{
 document.title=S.title+" session";document.getElementById("title").textContent=S.title;
 document.getElementById("date").textContent=S.date;
 document.getElementById("rows").innerHTML=S.rows.map(r=>`<tr class="${r.got?"is-done":""}">
- <td><span class="ex">${esc(r.ex)}</span>${(r.kit||r.side)?`<span class="tag">${esc(r.kit&&r.side?`${r.kit} (${r.side})`:r.kit||r.side.charAt(0).toUpperCase()+r.side.slice(1))}</span>`:""}</td>
+ <td><span class="ex">${esc(r.ex)}</span>${(r.kit||r.side)?`<span class="tag">${r.kit?`<span>${esc(r.kit)}</span>`:""}${r.side?`<span class="side">${esc(r.side)}</span>`:""}</span>`:""}</td>
  <td class="prev" data-l="Previous"><div><b>${r.prev.map(esc).join(", ")}</b><small>${esc(r.when)}</small></div></td>
  ${[0,1,2].map(i=>cell(r.sets[i],i,r.got)).join("")}
 </tr>`).join("");

@@ -29,9 +29,9 @@
       "got": null
     },
     {
-      "ex": "Cable Rear Delt Fly",
+      "ex": "Iso Cable Rear Delt Fly",
       "kit": "Cable cross",
-      "side": "per side",
+      "side": "",
       "prev": [
         "10.2 × 10",
         "10.2 × 8"
@@ -73,7 +73,7 @@
     {
       "ex": "Bayesian Curl",
       "kit": "",
-      "side": "per arm · L/R",
+      "side": "L/R",
       "prev": [
         "14.7 × 6",
         "12.5 × 8"
@@ -94,7 +94,7 @@
     {
       "ex": "Iso Cable Hammer Curl",
       "kit": "Rope",
-      "side": "per side",
+      "side": "",
       "prev": [
         "12.5 × 8",
         "10.2 × 9"
