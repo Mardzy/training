@@ -1,1 +1,57 @@
 # training
+
+My strength-training log and programme, coached by Claude with the **coach** plugin.
+Everything is plain markdown kept in this repo, so it works from any device (phone,
+laptop, desktop) and every change has a history in git.
+
+## How it works
+
+1. **Before the gym:** in a Claude chat, ask "Pull A today, what's the plan?" (or run
+   `/coach:plan`). Claude reads the programme and my latest logs and gives targets
+   for every set.
+2. **During the workout:** Claude coaches one exercise at a time. I report what I
+   did ("85 × 9, then 70 × 10"), it evaluates and gives the next exercise.
+3. **After:** Claude logs the session (`/coach:log`), flags new records, and commits
+   and pushes to this repo.
+4. **Every few weeks:** `/coach:review` analyses what grew and what stalled, and
+   proposes programme changes for me to approve.
+
+## The training method
+
+- **Split:** Push A → Pull A → Push B → Pull B, with Legs every 1–2 weeks around hockey.
+- **Equipment:** machines and cables (Hammer Strength, Technogym, Matrix, dual cable stack).
+- **Sets per exercise:**
+  - **Set 1:** top set, max effort, 6–10 clean, full-range reps.
+  - **Set 2:** 20–25% lighter after a short walk, 6–10 clean reps to technical failure.
+  - **Set 3:** presses and pulldowns only. 30 s rest, same weight as set 2, as many reps as possible.
+- **Progression:** each set moves up on its own. At 10 clean reps, that set's weight goes
+  up next session by the smallest step. Under 6, it goes back down. Partials, swinging
+  and rest-pause reps don't count.
+- **Logging:** left and right are tracked separately on single-arm work, and every
+  exercise variation (different handle, different machine) has its own history.
+
+## Repo layout
+
+| Path | What it is |
+|---|---|
+| `.coach.json` | Coach settings (units, language, athlete) |
+| `exercises.md` | Exercise database, including my custom exercises and their aliases |
+| `gym.md` | Gym equipment: plates, cable stack steps, machines |
+| `athletes/paul/profile.md` | Background, goals, schedule, rules and why the programme looks the way it does |
+| `athletes/paul/program.md` | The five sessions, progression and deload rules, changelog |
+| `athletes/paul/log/YYYY-MM-DD.md` | One file per training day |
+| `CLAUDE.md` | Instructions Claude follows when working in this repo |
+
+## Set it up yourself
+
+1. Use a paid Claude plan and add the **coach** plugin (Customize → Plugins).
+2. Create a private GitHub repo, connect GitHub to Claude via
+   [claude.ai/code](https://claude.ai/code), and install the Claude GitHub app on
+   that repo only.
+3. In a Claude chat, connect the repo and run `/coach:init`. It interviews you
+   (goal, experience, schedule, health screen, gym) and writes your programme. If
+   you already have a programme, say so and ask it to keep your exercises.
+4. Optional: put the chats in a Claude Project with instructions to connect the repo
+   and push after every change.
+
+Old logs from a notebook or another app can be imported with `/coach:import`.
