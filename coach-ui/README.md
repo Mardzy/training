@@ -45,7 +45,7 @@ Every exercise uses the same parts: the name (the movement), then a grey equipme
 Hammer Curl, Iso Cable Rear Delt Fly), so it never needs a "per side" label. A small grey
 **L/R** pill after the equipment means: report each arm separately.
 
-- Columns: Exercise, Previous, Set 1, Set 2, Set 3. No exercise numbers.
+- Columns: Exercise, Previous, Set 1, Set 2, Set 3. No exercise numbers. The Set 3 column and rule card only show when an exercise has a set 3 (presses and pulldowns).
 - **Naming:** name the movement the way you'd say it in the gym, and put the attachment or
   machine in `kit`. For example, "Seated Cable Row" with "Wide horseshoe grip", not
   "Wide Horseshoe-Bar Cable Row".

@@ -52,6 +52,9 @@ export default function App() {
     if (session) document.title = `${session.title} session`;
   }, [session, background]);
 
+  // Set 3 is only for presses and pulldowns: drop its column and rule card when no exercise has one.
+  const setCount = session?.rows.some((r) => r.goals.length > 2) ? 3 : 2;
+
   const problem =
     index.error?.message ??
     error?.message ??
@@ -64,8 +67,8 @@ export default function App() {
           <Header title={session.title} date={session.longDate} />
           <main className={s.main}>
             <div className={s.wrap}>
-              <SessionSheet rows={session.rows} />
-              <Rules />
+              <SessionSheet rows={session.rows} setCount={setCount} />
+              <Rules setCount={setCount} />
               <p className={s.foot}>Weights in kg. Cables use the stack value; "Iso" means one arm at a time; an L/R pill means report each arm.</p>
               <Credit />
               {import.meta.env.DEV && <DevDates dates={dates} current={date} />}

@@ -1,7 +1,7 @@
 import { makeStyles, shorthands, tokens } from "@fluentui/react-components";
 import { displayFont } from "../theme";
 
-/** Column headings for the three sets. */
+/** Column headings for the sets (set 3 only shows when the session has one). */
 export const SET_LABELS = ["Set 1", "Set 2", "Set 3"] as const;
 
 /** Under this width each exercise becomes its own card. */
