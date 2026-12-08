@@ -44,6 +44,7 @@ See the imported logs (9 Oct – 6 Dec 2026, from the ChatGPT handover). Latest 
 - Decides on the day: "sometimes I'll see I did 9 the last time and think oh i'll try bumping it and just do it... some days I'll feel like He-Man, other days not so much." Targets are suggestions; log what he actually did and plan from that.
 - Wants to be coached one exercise at a time during workouts: load, target reps and back-off before each exercise, then an evaluation of what he reports.
 - Workout display format (asked 2026-12-07): show the session as a polished web page (spec and template in `coach-ui/`), not a plain chat table. Columns: Exercise | Previous | Set 1 | Set 2 | Set 3. No exercise-number column; empty cells stay blank (never write "none"). After each exercise he reports: evaluate it, add it to a running session log (and mark it done on the page), then show the next exercise with its previous results and today's goals. Share the full session log at the end.
+- At the start of a workout, post the FULL session at once (every exercise: previous, set 1/2/3 goals) in the chat, immediately and without delay (asked 2026-12-08: "I expected to see the full session all at once"). Then log each exercise quickly as he reports it; keep replies short.
 - Does not use RPE; every working set goes to technical failure (form or full ROM breaks), never unsafe or forced failure.
 - No motivational lines needed.
 
