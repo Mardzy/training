@@ -8,8 +8,8 @@ import { createFileStore } from "./lib/store/file-store.ts";
 
 const here = (p: string): string => fileURLToPath(new URL(p, import.meta.url));
 
-// render.mjs sets COACH_DATE (and optionally COACH_ATHLETE) to build one day's page.
-// Without COACH_DATE, `npm run dev` serves every planned day.
+// render.mjs sets COACH_DATE or COACH_REVIEW (and optionally COACH_ATHLETE) to build one page.
+// Without them, `npm run dev` serves every planned day and review.
 export default defineConfig({
   plugins: [
     react(),
@@ -18,6 +18,7 @@ export default defineConfig({
       store: createFileStore({ root: here(".."), exercises: here("./exercises.json") }),
       athlete: process.env.COACH_ATHLETE,
       date: process.env.COACH_DATE,
+      review: process.env.COACH_REVIEW,
     }),
     viteSingleFile(),
   ],

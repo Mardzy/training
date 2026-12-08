@@ -8,6 +8,7 @@
   "scripts": {
     "dev": "npm run dev -w coach-ui",
     "session": "node coach-ui/render.mjs",
+    "review": "node coach-ui/render.mjs review",
     "typecheck": "npm run typecheck -w coach-ui",
     "test": "npm test -w coach-ui",
     "check": "npm run check -w coach-ui"

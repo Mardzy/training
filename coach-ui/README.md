@@ -63,3 +63,43 @@ Hammer Curl, Iso Cable Rear Delt Fly), so it never needs a "per side" label. A s
 - On a phone (under 640px), each exercise becomes its own card.
 - Light and dark themes both work, following the device. The header keeps its session colour.
 - A reported exercise gets a green edge and "Did 85 × 9" under each set.
+
+# Review page
+
+The result of `/coach:review` as a page in the same design: what the coach saw, every lift
+in the period (set 1 the first and the latest time, with a trend), and each proposed change
+with its decision.
+
+```sh
+node coach-ui/render.mjs review 2026-W50   # → coach-ui/build/review-2026-W50.html
+```
+
+After a review, Claude writes `athletes/<id>/reviews/<week>.md` in this shape and builds the page:
+
+```md
+---
+from: 2026-11-10
+to: 2026-12-08
+mock: true                      # optional: a dry run, nothing asked or applied
+---
+## Analysis
+Paragraphs, or "- " bullets (Grew / Flat / Watch / Fatigue).
+
+## Proposals
+1. [point] Supinated Cuff Pressdown: set 1 at 16.9, set 2 at 14.7
+   - Why: set 2 was heavier than set 1.
+   - Decision: applied 2026-12-08
+2. [structural] ...
+
+## Report
+(the stats report, verbatim, in a fenced text block)
+```
+
+- The numbers come from the logs (finished days between `from` and `to`); the words come from
+  the review file. Names use `exercises.json`; a missing name shows as logged.
+- **Trend:** set 1's estimated 1RM (Epley) the latest time against the first; more than 2%
+  either way is Up or Down, otherwise Flat. Done once in the period: the trend cell stays blank.
+- **Decision badge:** applied or accepted is green, declined or rejected red, undecided grey,
+  anything else amber.
+- Header: slate. A mock review is titled "Mock review" and says "Dry run: nothing applied".
+- No proposals shows "No changes proposed: the programme stays as it is."

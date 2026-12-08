@@ -9,7 +9,7 @@ import type { BrandVariants, Theme } from "@fluentui/react-components";
 /** Headline font (session name, exercise names, weights). Body text uses Barlow. */
 export const displayFont = '"Barlow Condensed", sans-serif';
 
-/** Header colour by session. Change a colour here, or add a session (lower-case key). */
+/** Header colour by session (and for review pages). Change a colour here, or add a session (lower-case key). */
 export interface SessionColour {
   /** Header background. */
   bg: string;
@@ -23,10 +23,11 @@ export const COLOURS = {
   green: { bg: "#1d7a46", ink: "#ffffff" },
   yellow: { bg: "#f2c21b", ink: "#141516" },
   orange: { bg: "#ea6a12", ink: "#ffffff" },
+  slate: { bg: "#33404f", ink: "#ffffff" },
 } satisfies Record<string, SessionColour>;
 
 export type ColourName = keyof typeof COLOURS;
-export const SESSION_COLOUR: Record<string, ColourName> = { "push a": "blue", "pull a": "red", "push b": "green", "pull b": "yellow", legs: "orange" };
+export const SESSION_COLOUR: Record<string, ColourName> = { "push a": "blue", "pull a": "red", "push b": "green", "pull b": "yellow", legs: "orange", review: "slate", "mock review": "slate" };
 
 /** The header colours for a session name; unknown sessions get red. */
 export function sessionColour(title: string | undefined): SessionColour {

@@ -15,7 +15,8 @@ has a history in git.
 2. **During the workout:** Claude coaches one exercise at a time. I report what I did
    ("85 × 9, then 70 × 10"), it marks the exercise done and gives the next one.
 3. **After:** Claude logs the session (`/coach:log`), flags new records, and pushes to this repo.
-4. **Every few weeks:** `/coach:review` shows what grew and what stalled, and proposes changes.
+4. **Every few weeks:** `/coach:review` shows what grew and what stalled, and proposes changes,
+   on a review page in the same design.
 
 ## The training method
 

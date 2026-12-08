@@ -9,8 +9,9 @@ You need [Node 26 LTS](https://nodejs.org) (`nvm use` reads `.nvmrc`) and git. I
 
 ```sh
 npm install
-npm run dev                     # http://localhost:5173; ?date=YYYY-MM-DD picks a day
+npm run dev                     # http://localhost:5173; ?date=YYYY-MM-DD picks a day, ?review=<id> a review
 npm run session -- 2026-12-08   # → coach-ui/build/2026-12-08.html, one shareable file
+npm run review -- 2026-W50      # → coach-ui/build/review-2026-W50.html
 npm run check                   # strict typecheck + tests, including a real page build (CI runs this on every PR)
 ```
 
@@ -49,8 +50,8 @@ logs ──► TrainingStore ──► lib/session.ts ──┬─► embedded i
 
 Each layer only knows its neighbour.
 
-- **Components** read data only through `useSessionIndex()` and `useSession(date)`.
-- **A built page** embeds its day's data, so it renders at once and works offline.
+- **Components** read data only through `useSessionIndex()`, `useSession(date)` and `useReview(id)`.
+- **A built page** embeds its day's (or review's) data, so it renders at once and works offline.
 - **The dev server** fetches from the JSON API, as a page would from a real backend, and
   refetches when a log changes.
 
@@ -63,18 +64,20 @@ All of these are in `coach-ui/`:
 |---|---|
 | `lib/types.ts` | The data model. Start here. |
 | `lib/store/` | `TrainingStore` interface and the markdown `createFileStore`. |
-| `lib/parse-log.ts`, `lib/session.ts` | Logs → page data. Pure functions. |
-| `lib/api.ts` | JSON API (`/__coach/api/sessions`, `…/sessions/:date`): the contract for a future backend. |
+| `lib/parse-log.ts`, `lib/session.ts` | Logs → session page data. Pure functions. |
+| `lib/parse-review.ts`, `lib/review.ts` | Review file + logs → review page data. Pure functions. |
+| `lib/api.ts` | JSON API (`/__coach/api/sessions`, `…/sessions/:date`, `…/reviews/:id`): the contract for a future backend. |
 | `lib/vite-plugin-session.ts` | Embeds a day's data in the build; serves the API in dev. |
 | `src/data/` | `source.ts` (embedded or HTTP) and `hooks.tsx`. |
 | `src/theme.ts` | The theme: Fluent's light/dark theme with Barlow fonts and a header colour per session. |
-| `src/components/` | `Header`, `SessionSheet` → `ExerciseRow` → `SetCell`, `Rules`, `Credit`. |
-| `render.mjs` | Builds one day's page. Plain JS because it runs before `npm install`. |
+| `src/pages/` | `SessionPage` and `ReviewPage`; `App.tsx` picks one. |
+| `src/components/` | `Header`, `SessionSheet` → `ExerciseRow` → `SetCell`, `Rules`, `Credit`; for reviews `Analysis`, `ReviewLifts`, `Proposals`. |
+| `render.mjs` | Builds one day's page, or a review page. Plain JS because it runs before `npm install`. |
 
 ## Storage
 
 Data access goes through `TrainingStore` (`lib/store/types.ts`): `defaultAthlete()`,
-`readLogs(athlete)`, `readExerciseNames()`, and optionally `subscribe(onChange)`. Today it reads
+`readLogs(athlete)`, `readReviews(athlete)`, `readExerciseNames()`, and optionally `subscribe(onChange)`. Today it reads
 markdown, so the coach plugin and people can still edit the data.
 
 To use a database, write another store and pass it in `vite.config.ts`. The in-memory store in

@@ -23,7 +23,7 @@ const SET =
 const NOTE = /\s+(?:—|–|--?)\s+/;
 
 /** A front-matter field, e.g. `session: Pull A`. */
-function field(markdown: string, name: string): string | undefined {
+export function field(markdown: string, name: string): string | undefined {
   return markdown.match(new RegExp(`^${name}:\\s*(.+)$`, "m"))?.[1]?.trim();
 }
 
