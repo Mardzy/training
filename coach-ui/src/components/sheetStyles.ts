@@ -81,7 +81,7 @@ export const useSheetStyles = makeStyles({
     fontSize: "12px",
     fontWeight: 600,
     color: tokens.colorNeutralForeground3,
-    backgroundColor: tokens.colorNeutralBackground4,
+    backgroundColor: tokens.colorNeutralBackground6,
     borderRadius: "999px",
     padding: "1px 9px",
     whiteSpace: "nowrap",
@@ -99,7 +99,7 @@ export const useSheetStyles = makeStyles({
   unit: { font: "600 15px Barlow, sans-serif", fontStyle: "normal", color: tokens.colorNeutralForeground3, marginLeft: "2px" },
   reps: {
     font: "600 16px Barlow, sans-serif",
-    backgroundColor: tokens.colorNeutralBackground4,
+    backgroundColor: tokens.colorNeutralBackground6,
     borderRadius: "6px",
     padding: "2px 8px",
   },

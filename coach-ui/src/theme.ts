@@ -1,8 +1,8 @@
 // The look of the page as a Fluent UI theme.
 //
 // Fluent UI components read every colour and font from the theme, so this file is
-// the one place to restyle the page: the sheet palette (light and dark), the fonts,
-// and the header colour for each session.
+// the one place to restyle the page: the fonts and the header colour for each session.
+// Everything else uses Fluent's own light and dark colours.
 import { createDarkTheme, createLightTheme } from "@fluentui/react-components";
 import type { BrandVariants, Theme } from "@fluentui/react-components";
 
@@ -34,22 +34,6 @@ export function sessionColour(title: string | undefined): SessionColour {
   return name ? COLOURS[name] : COLOURS.red;
 }
 
-/** The printed-sheet palette: page, sheet, ink, muted text, rules, pills, done green. */
-interface Palette {
-  page: string;
-  sheet: string;
-  ink: string;
-  mute: string;
-  rule: string;
-  pill: string;
-  done: string;
-}
-
-const PALETTE: Record<"light" | "dark", Palette> = {
-  light: { page: "#f1f0ed", sheet: "#ffffff", ink: "#141516", mute: "#5f646a", rule: "#e2e1dd", pill: "#eef0f2", done: "#1d7a46" },
-  dark: { page: "#121314", sheet: "#1b1d1f", ink: "#eeeeec", mute: "#a3a8ad", rule: "#2c2f32", pill: "#24272a", done: "#4fc98a" },
-};
-
 /** Fluent needs a 16-step brand ramp; mix the session colour with black and white. */
 function brandRamp(hex: string): BrandVariants {
   const rgb = [1, 3, 5].map((i) => parseInt(hex.slice(i, i + 2), 16));
@@ -60,26 +44,16 @@ function brandRamp(hex: string): BrandVariants {
 }
 
 /**
- * The Fluent theme for one session.
- * Token map: colorNeutralBackground3 = page, Background1 = sheet, Background4 = pills,
- * Foreground1 = ink, Foreground3 = muted text, Stroke2 = rules, colorBrandBackground =
- * header band, colorNeutralForegroundOnBrand = header text, colorPaletteGreenForeground1 = done.
+ * The Fluent theme for one session: Fluent's own light or dark theme, built from the
+ * session colour, with Barlow as the font. The header band uses colorBrandBackground
+ * and colorNeutralForegroundOnBrand (dark text on yellow).
  */
 export function sessionTheme(title: string | undefined, dark: boolean): Theme {
   const accent = sessionColour(title);
-  const p = dark ? PALETTE.dark : PALETTE.light;
-  const base = (dark ? createDarkTheme : createLightTheme)(brandRamp(accent.bg));
   return {
-    ...base,
+    ...(dark ? createDarkTheme : createLightTheme)(brandRamp(accent.bg)),
     fontFamilyBase: "Barlow, system-ui, sans-serif",
-    colorNeutralBackground1: p.sheet,
-    colorNeutralBackground3: p.page,
-    colorNeutralBackground4: p.pill,
-    colorNeutralForeground1: p.ink,
-    colorNeutralForeground3: p.mute,
-    colorNeutralStroke2: p.rule,
     colorBrandBackground: accent.bg,
     colorNeutralForegroundOnBrand: accent.ink,
-    colorPaletteGreenForeground1: p.done,
   };
 }

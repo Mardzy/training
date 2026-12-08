@@ -65,7 +65,7 @@ All of these are in `coach-ui/`:
 | `lib/api.ts` | JSON API (`/__coach/api/sessions`, `…/sessions/:date`): the contract for a future backend. |
 | `lib/vite-plugin-session.ts` | Embeds a day's data in the build; serves the API in dev. |
 | `src/data/` | `source.ts` (embedded or HTTP) and `hooks.tsx`. |
-| `src/theme.ts` | The look, as a Fluent UI theme: palette, fonts, session colours. |
+| `src/theme.ts` | The theme: Fluent's light/dark theme with Barlow fonts and a header colour per session. |
 | `src/components/` | `Header`, `SessionSheet` → `ExerciseRow` → `SetCell`, `Rules`, `Credit`. |
 | `render.mjs` | Builds one day's page. Plain JS because it runs before `npm install`. |
 
