@@ -1,0 +1,15 @@
+{
+  "name": "training",
+  "private": true,
+  "description": "Training log and programme for the coach plugin, with a session page app in coach-ui/.",
+  "type": "module",
+  "engines": { "node": ">=26" },
+  "workspaces": ["coach-ui"],
+  "scripts": {
+    "dev": "npm run dev -w coach-ui",
+    "session": "node coach-ui/render.mjs",
+    "typecheck": "npm run typecheck -w coach-ui",
+    "test": "npm test -w coach-ui",
+    "check": "npm run check -w coach-ui"
+  }
+}
