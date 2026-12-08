@@ -21,9 +21,13 @@ was lifted.
 ## Log format
 
 - `## Plan` in a day's log gives today's goals: `- Underhand Lat Pulldown: 85 x 9+, 70 x 10, 70 x AMRAP`.
-- `## Actual` gives what was done: `- Underhand Lat Pulldown: 85x9, 70x10, 70x6`.
-- "Previous" is the last earlier `## Actual` line for that exercise.
-- Text after " — " is a note and is ignored on the page.
+- `## Actual` gives what was done: `- Underhand Lat Pulldown: 85x9, 70x10, 70x6`. An exercise can
+  span several lines (for example when the weight changes); all its sets count.
+- Sets can be written `80x8`, `80 × 8`, `80х8` or `80*8`; `80x10x3` is three sets; `BW+10x8` is
+  bodyweight plus 10 kg.
+- Text after " — ", " – ", " -- " or " - " is a note and is ignored.
+- "Previous" is the last earlier day with `status: done` (or no status) that has that exercise
+  in `## Actual`. Names are matched through the aliases in the repo's `exercises.md`.
 - An AMRAP set shows as "max". As set 3, it also gets "30 s rest".
 
 ## exercises.json

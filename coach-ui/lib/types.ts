@@ -1,8 +1,9 @@
 // The data model shared by the build side (lib/) and the page (src/).
 
-/** One logged or planned set: "85 x 9+" → { kg: 85, reps: "9+" }. */
+/** One logged or planned set: "85 x 9+" → { load: "85", reps: "9+" }. */
 export interface LogSet {
-  kg: number;
+  /** Weight in kg ("85", "12.5") or bodyweight ("BW", "BW+10"). */
+  load: string;
   /** A number, a number with "+" (beat it), or "AMRAP" / "max". */
   reps: string;
 }
@@ -16,6 +17,8 @@ export interface ExerciseLine {
 /** Everything the page reads from one log file. */
 export interface ParsedLog {
   session: string;
+  /** Front-matter `status:` ("planned", "done", ...); null when missing. */
+  status: string | null;
   plan: ExerciseLine[];
   actual: ExerciseLine[];
 }
@@ -38,7 +41,7 @@ export type ExerciseNames = Record<string, ExerciseDisplay>;
 
 /** Today's goal for one set. */
 export interface SetGoal {
-  kg: number;
+  load: string;
   reps: string;
   /** Small grey line under the set, e.g. "30 s rest". */
   note?: string;
@@ -67,6 +70,8 @@ export interface SessionData {
   title: string;
   longDate: string;
   rows: SessionRow[];
+  /** 3 when any exercise has a set 3 (presses and pulldowns), otherwise 2. */
+  setCount: 2 | 3;
 }
 
 /** Which days can be shown. */

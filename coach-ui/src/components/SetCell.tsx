@@ -19,7 +19,7 @@ export default function SetCell({ label, goal, did }: SetCellProps) {
     <TableCell className={mergeClasses(s.td, s.setCell)} data-l={label}>
       <div>
         <div className={s.set}>
-          <span className={s.kg}>{goal.kg}<i className={s.unit}>kg</i></span>
+          <span className={s.kg}>{goal.load}<i className={s.unit}>kg</i></span>
           <span className={s.reps}>× {goal.reps}</span>
         </div>
         {goal.note && <span className={s.note}>{goal.note}</span>}

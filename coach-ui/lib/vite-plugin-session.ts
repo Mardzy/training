@@ -6,9 +6,9 @@
 // Dev server: `embedded` is null; the page fetches from the API in lib/api.ts and
 // refetches when the store reports a change.
 import type { Plugin } from "vite";
-import { API_BASE, DATA_CHANGED, handleApiRequest, readData, type SessionDataOptions } from "./api";
-import { buildSession } from "./session";
-import type { EmbeddedData } from "./types";
+import { API_BASE, DATA_CHANGED, handleApiRequest, readData, type SessionDataOptions } from "./api.ts";
+import { buildSession } from "./session.ts";
+import type { EmbeddedData } from "./types.ts";
 
 const ID = "virtual:session";
 const RESOLVED = "\0" + ID;
@@ -35,7 +35,15 @@ export default function sessionData(options: SessionDataOptions): Plugin {
           res.end(JSON.stringify(body));
         });
       });
-      options.store.subscribe?.(() => server.ws.send({ type: "custom", event: DATA_CHANGED }));
+      const stop = options.store.subscribe?.(() => server.ws.send({ type: "custom", event: DATA_CHANGED }));
+      if (stop) {
+        // Stop watching when the server closes (dev restart, or Vitest finishing).
+        const close = server.close.bind(server);
+        server.close = () => {
+          stop();
+          return close();
+        };
+      }
     },
   };
 }

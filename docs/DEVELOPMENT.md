@@ -11,7 +11,7 @@ You need [Node 26 LTS](https://nodejs.org) (`nvm use` reads `.nvmrc`) and git. I
 npm install
 npm run dev                     # http://localhost:5173; ?date=YYYY-MM-DD picks a day
 npm run session -- 2026-12-08   # → coach-ui/build/2026-12-08.html, one shareable file
-npm run check                   # strict typecheck + tests (CI runs this on every PR)
+npm run check                   # strict typecheck + tests, including a real page build (CI runs this on every PR)
 ```
 
 The stack is React 19, Vite, strict TypeScript, Fluent UI React v9 and Vitest. The repo root
@@ -28,7 +28,9 @@ is an npm workspace, so every command runs from there.
      `athletes/sam/log/2026-12-10.md`:
      ```md
      ---
+     date: 2026-12-10
      session: Push A
+     status: planned
      ---
      ## Plan
      - Incline Hammer Strength Press: 40 x 8, 30 x 10, 30 x AMRAP

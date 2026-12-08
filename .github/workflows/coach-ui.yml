@@ -21,7 +21,4 @@ jobs:
           cache: npm
       - run: npm ci
       - run: npm run check
-      - name: Build the newest planned session page
-        run: |
-          date=$(grep -l '^## Plan' athletes/*/log/*.md | sort | tail -1 | xargs basename -s .md)
-          npm run session -- "$date"
+      # The tests include a real render.mjs build of the newest planned day.

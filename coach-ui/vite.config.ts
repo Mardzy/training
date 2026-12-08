@@ -3,8 +3,8 @@ import { fileURLToPath } from "node:url";
 import { defineConfig } from "vite";
 import react from "@vitejs/plugin-react";
 import { viteSingleFile } from "vite-plugin-singlefile";
-import sessionData from "./lib/vite-plugin-session";
-import { createFileStore } from "./lib/store/file-store";
+import sessionData from "./lib/vite-plugin-session.ts";
+import { createFileStore } from "./lib/store/file-store.ts";
 
 const here = (p: string): string => fileURLToPath(new URL(p, import.meta.url));
 
@@ -21,6 +21,8 @@ export default defineConfig({
     }),
     viteSingleFile(),
   ],
+  // Serve only the app and its dependencies, not the rest of the repo (logs, profile).
+  server: { fs: { allow: [here("."), here("../node_modules")] } },
   build: { emptyOutDir: true, reportCompressedSize: false, chunkSizeWarningLimit: 2048 },
   test: { include: ["test/**/*.test.ts"] },
 });

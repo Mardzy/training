@@ -5,9 +5,9 @@
 //   GET /__coach/api/sessions/:date   → SessionData, or { error } with 404
 //
 // Framework-free so it can be tested directly and moved into any server.
-import { buildSession, plannedDates } from "./session";
-import type { TrainingStore } from "./store/types";
-import type { ExerciseNames, Logs, SessionIndex } from "./types";
+import { buildSession, plannedDates } from "./session.ts";
+import type { TrainingStore } from "./store/types.ts";
+import type { ExerciseNames, Logs, SessionIndex } from "./types.ts";
 
 export const API_BASE = "/__coach/api";
 /** Dev-server event: the data changed, refetch. */
@@ -31,7 +31,7 @@ export async function readData({ store, athlete }: SessionDataOptions): Promise<
 
 /** Which planned days build, and why the others don't. */
 export function sessionIndex(logs: Logs, names: ExerciseNames): SessionIndex {
-  const index: SessionIndex = { dates: [], initialDate: plannedDates(logs).at(-1) ?? null, errors: {} };
+  const index: SessionIndex = { dates: [], initialDate: null, errors: {} };
   for (const d of plannedDates(logs)) {
     try {
       buildSession(logs, names, d);
@@ -40,6 +40,8 @@ export function sessionIndex(logs: Logs, names: ExerciseNames): SessionIndex {
       index.errors[d] = message(e);
     }
   }
+  // Open on the newest day that builds.
+  index.initialDate = index.dates.at(-1) ?? null;
   return index;
 }
 
