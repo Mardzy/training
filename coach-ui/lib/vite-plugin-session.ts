@@ -2,72 +2,67 @@
 //
 //   import { sessions, initialDate, errors } from "virtual:session";
 //
+// Data comes from a TrainingStore, so the plugin doesn't know or care where it's kept.
 // Build (render.mjs): only the one day being built, so the page is self-contained.
-// Dev server: every planned day, so you can switch with ?date=YYYY-MM-DD; editing a
-// log file or exercises.json reloads the page.
-import { join, resolve } from "node:path";
+// Dev server: every planned day (switch with ?date=YYYY-MM-DD); the page reloads
+// when the store reports a change.
 import type { Plugin } from "vite";
-import { buildSession, defaultAthlete, plannedDates, readExercises, readLogs } from "./session";
+import { buildSession, plannedDates } from "./session";
+import type { TrainingStore } from "./store/types";
 import type { SessionData, SessionModule } from "./types";
 
 const ID = "virtual:session";
 const RESOLVED = "\0" + ID;
 
 export interface SessionDataOptions {
-  /** The data folder (holds .coach.json and athletes/). */
-  root: string;
-  /** Path to exercises.json. */
-  exercises: string;
-  /** Defaults to .coach.json's default_athlete. */
+  store: TrainingStore;
+  /** Defaults to the store's default athlete. */
   athlete?: string | undefined;
   /** Build only this day (YYYY-MM-DD). */
   date?: string | undefined;
 }
 
-export default function sessionData(options: SessionDataOptions): Plugin {
-  const root = resolve(options.root);
-  const exercises = resolve(options.exercises);
-  const athlete = options.athlete || defaultAthlete(root);
-  const logDir = join(root, "athletes", athlete, "log");
-  const { date } = options;
-
-  const load = (): SessionModule => {
-    const logs = readLogs(root, athlete);
-    const names = readExercises(exercises);
-    if (date) return { sessions: { [date]: buildSession(logs, names, date) }, initialDate: date, errors: {} };
-    // Dev: build every planned day; a broken day shows its error instead of stopping the server.
-    const sessions: Record<string, SessionData> = {};
-    const errors: Record<string, string> = {};
-    const dates = plannedDates(logs);
-    for (const d of dates) {
-      try {
-        sessions[d] = buildSession(logs, names, d);
-      } catch (e) {
-        errors[d] = e instanceof Error ? e.message : String(e);
-      }
+export async function loadSessions({ store, athlete, date }: SessionDataOptions): Promise<SessionModule> {
+  const who = athlete || (await store.defaultAthlete());
+  const [logs, names] = await Promise.all([store.readLogs(who), store.readExerciseNames()]);
+  if (date) return { sessions: { [date]: buildSession(logs, names, date) }, initialDate: date, errors: {} };
+  // Dev: build every planned day; a broken day shows its error instead of stopping the server.
+  const sessions: Record<string, SessionData> = {};
+  const errors: Record<string, string> = {};
+  const dates = plannedDates(logs);
+  for (const d of dates) {
+    try {
+      sessions[d] = buildSession(logs, names, d);
+    } catch (e) {
+      errors[d] = e instanceof Error ? e.message : String(e);
     }
-    return { sessions, initialDate: dates.at(-1) ?? null, errors };
-  };
+  }
+  return { sessions, initialDate: dates.at(-1) ?? null, errors };
+}
 
+export default function sessionData(options: SessionDataOptions): Plugin {
   return {
     name: "coach-session-data",
     resolveId: (id) => (id === ID ? RESOLVED : null),
-    load(id) {
+    async load(id) {
       if (id !== RESOLVED) return null;
-      return Object.entries(load())
+      return Object.entries(await loadSessions(options))
         .map(([key, value]) => `export const ${key} = ${JSON.stringify(value)};`)
         .join("\n");
     },
     configureServer(server) {
-      server.watcher.add([logDir, exercises]);
-      const reload = (file: string) => {
-        const path = resolve(file);
-        if (!path.startsWith(logDir) && path !== exercises) return;
+      const stop = options.store.subscribe?.(() => {
         const mod = server.moduleGraph.getModuleById(RESOLVED);
         if (mod) server.moduleGraph.invalidateModule(mod);
         server.ws.send({ type: "full-reload" });
-      };
-      for (const event of ["add", "change", "unlink"] as const) server.watcher.on(event, reload);
+      });
+      if (stop) {
+        const close = server.close.bind(server);
+        server.close = async () => {
+          stop();
+          await close();
+        };
+      }
     },
   };
 }

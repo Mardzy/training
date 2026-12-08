@@ -4,6 +4,7 @@ import { defineConfig } from "vite";
 import react from "@vitejs/plugin-react";
 import { viteSingleFile } from "vite-plugin-singlefile";
 import sessionData from "./lib/vite-plugin-session";
+import { createFileStore } from "./lib/store/file-store";
 
 const here = (p: string): string => fileURLToPath(new URL(p, import.meta.url));
 
@@ -13,8 +14,8 @@ export default defineConfig({
   plugins: [
     react(),
     sessionData({
-      root: here(".."),
-      exercises: here("./exercises.json"),
+      // Swap this for another TrainingStore (lib/store/types.ts) to read from a database or API.
+      store: createFileStore({ root: here(".."), exercises: here("./exercises.json") }),
       athlete: process.env.COACH_ATHLETE,
       date: process.env.COACH_DATE,
     }),

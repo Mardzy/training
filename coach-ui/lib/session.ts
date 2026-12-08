@@ -1,35 +1,6 @@
-// Turn the log files into the data one session page shows.
-// Runs in Node (at build time, or inside the Vite dev server), never in the browser.
-import { readFileSync, readdirSync, existsSync } from "node:fs";
-import { join } from "node:path";
-import { parseLog } from "./parse-log";
+// Turn parsed logs into the data one session page shows.
+// Pure functions: no file or network access. Data comes from a TrainingStore (lib/store/).
 import type { ExerciseNames, LogSet, Logs, SessionData, SessionRow, SetGoal } from "./types";
-
-const DATE = /^\d{4}-\d{2}-\d{2}$/;
-
-/** The default athlete from the data folder's .coach.json. */
-export function defaultAthlete(root: string): string {
-  const config = JSON.parse(readFileSync(join(root, ".coach.json"), "utf8")) as { default_athlete?: string };
-  if (!config.default_athlete) throw new Error(".coach.json has no default_athlete");
-  return config.default_athlete;
-}
-
-/** Every log file of one athlete, parsed, keyed by date. */
-export function readLogs(root: string, athlete: string): Logs {
-  const dir = join(root, "athletes", athlete, "log");
-  if (!existsSync(dir)) throw new Error(`no log folder for athlete "${athlete}" (looked in ${dir})`);
-  const logs: Logs = {};
-  for (const file of readdirSync(dir).sort()) {
-    const date = file.replace(/\.md$/, "");
-    if (DATE.test(date)) logs[date] = parseLog(readFileSync(join(dir, file), "utf8"));
-  }
-  return logs;
-}
-
-/** Display names from exercises.json, keyed by the name used in the logs. */
-export function readExercises(file: string): ExerciseNames {
-  return JSON.parse(readFileSync(file, "utf8")) as ExerciseNames;
-}
 
 const fmt = ({ kg, reps }: LogSet): string => `${kg} × ${reps}`;
 const noon = (d: string): Date => new Date(`${d}T12:00:00`);
@@ -54,8 +25,8 @@ function previous(logs: Logs, date: string, exercise: string): { date: string; s
 
 /**
  * The session page's data for one day.
- * @param logs       from readLogs
- * @param exercises  from readExercises
+ * @param logs       from TrainingStore.readLogs
+ * @param exercises  from TrainingStore.readExerciseNames
  * @param date       YYYY-MM-DD; that day's log must have a "## Plan"
  */
 export function buildSession(logs: Logs, exercises: ExerciseNames, date: string): SessionData {

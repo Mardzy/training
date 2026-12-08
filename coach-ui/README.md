@@ -45,17 +45,22 @@ exercise has an `exercises.json` entry.
 
 ```
 athletes/<id>/log/*.md ─┐
-exercises.json ─────────┼─► lib/session.ts ─► virtual:session ─► src/ (React + Fluent UI) ─► build/<date>.html
-                        │   (Node, build time)  (Vite plugin)
+exercises.json ─────────┴─► TrainingStore ─► lib/session.ts ─► virtual:session ─► src/ (React + Fluent UI) ─► build/<date>.html
+                            (lib/store/)      (pure logic)       (Vite plugin)       (display only)
 ```
+
+Each layer only knows the one next to it: components never read data, the session logic never
+touches files, and only the store knows where data is kept.
 
 | File | Job |
 |---|---|
 | `athletes/<id>/log/<date>.md` | The data. `## Plan` gives today's goals, `## Actual` what was done (filled in exercise by exercise during the workout). Earlier logs' `## Actual` give "Previous". |
 | `exercises.json` | How each exercise is named on the page: display name, equipment, L/R. One entry per exercise, keyed by its log name. |
 | `lib/types.ts` | **The data model**: parsed logs, `exercises.json` entries, and the `SessionData` the page renders. Start here. |
+| `lib/store/types.ts` | **The storage interface** (`TrainingStore`): default athlete, logs, exercise names, change notifications. |
+| `lib/store/file-store.ts` | The store used today: reads the markdown data folder. |
 | `lib/parse-log.ts` | Reads one log file: session name, plan lines, actual lines. Pure functions. |
-| `lib/session.ts` | Turns the logs into one page's data (rows, previous, goals, done). |
+| `lib/session.ts` | Turns the logs into one page's data (rows, previous, goals, done). Pure functions. |
 | `lib/vite-plugin-session.ts` | Hands that data to the app as `import … from "virtual:session"`. |
 | `src/theme.ts` | **The look**: sheet palette (light and dark), fonts, header colour per session, as a Fluent UI theme. |
 | `src/App.tsx` | Page layout. |
@@ -92,6 +97,24 @@ Every exercise uses the same parts: the name (the movement), then a grey equipme
 - On a phone (under 640px) each exercise becomes its own card (`PHONE` in `sheetStyles.ts`).
 - Light and dark themes both work (follows the device); the header keeps its session colour.
 - A reported exercise gets a green edge and "Did 85 × 9" under each set.
+
+## Storage
+
+All data goes through one small interface, `TrainingStore` in `lib/store/types.ts`:
+
+```ts
+interface TrainingStore {
+  defaultAthlete(): Promise<string>;
+  readLogs(athlete: string): Promise<Logs>;
+  readExerciseNames(): Promise<ExerciseNames>;
+  subscribe?(onChange: () => void): () => void; // optional live reload
+}
+```
+
+Today `createFileStore` reads the markdown files, which keeps the data editable by hand
+and by the coach plugin. To keep data in a database or behind an API, write another store
+that returns the same types and pass it in `vite.config.ts`; nothing in `src/` or
+`lib/session.ts` changes. The tests include an in-memory store as a template.
 
 ## Make it yours
 

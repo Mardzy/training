@@ -1,6 +1,10 @@
 import { describe, expect, test } from "vitest";
 import { parseLog } from "../lib/parse-log";
 import { buildSession } from "../lib/session";
+import { fileURLToPath } from "node:url";
+import { createFileStore } from "../lib/store/file-store";
+import type { TrainingStore } from "../lib/store/types";
+import { loadSessions } from "../lib/vite-plugin-session";
 import type { ExerciseNames, ParsedLog } from "../lib/types";
 
 const log = (session: string, body: string): ParsedLog => parseLog(`---\nsession: ${session}\n---\n\n${body}`);
@@ -78,22 +82,42 @@ describe("buildSession", () => {
   });
 });
 
-describe("the real data", () => {
+describe("file store (the real data)", () => {
+  const here = (p: string) => fileURLToPath(new URL(p, import.meta.url));
+  const store = createFileStore({ root: here("../.."), exercises: here("../exercises.json") });
+
   // Catches a typo in exercises.json or a planned exercise with no display name
   // before it breaks a session page.
   test("exercises.json entries are well-formed and cover every planned exercise", async () => {
-    const { fileURLToPath } = await import("node:url");
-    const { readExercises, readLogs, defaultAthlete } = await import("../lib/session");
-    const here = (p: string) => fileURLToPath(new URL(p, import.meta.url));
-    const names = readExercises(here("../exercises.json"));
+    const names = await store.readExerciseNames();
     for (const [key, d] of Object.entries(names)) {
       expect(typeof d.name, key).toBe("string");
       expect(typeof d.kit, key).toBe("string");
       expect(["", "L/R"], key).toContain(d.side);
     }
-    const root = here("../..");
-    const logs = readLogs(root, defaultAthlete(root));
+    const logs = await store.readLogs(await store.defaultAthlete());
     const planned = Object.values(logs).flatMap((l) => l.plan.map((p) => p.exercise));
     expect(planned.filter((e) => !(e in names))).toEqual([]);
+  });
+
+  test("every planned day builds", async () => {
+    const { sessions, errors } = await loadSessions({ store });
+    expect(errors).toEqual({});
+    expect(Object.keys(sessions).length).toBeGreaterThan(0);
+  });
+});
+
+describe("any TrainingStore works", () => {
+  test("an in-memory store feeds the same session builder", async () => {
+    const memory: TrainingStore = {
+      defaultAthlete: async () => "sam",
+      readLogs: async () => ({
+        "2026-12-10": log("Push A", "## Plan\n- Underhand Lat Pulldown: 80 x 8\n"),
+      }),
+      readExerciseNames: async () => exercises,
+    };
+    const { sessions, initialDate } = await loadSessions({ store: memory });
+    expect(initialDate).toBe("2026-12-10");
+    expect(sessions["2026-12-10"]?.rows[0]?.name).toBe("Underhand Lat Pulldown");
   });
 });
