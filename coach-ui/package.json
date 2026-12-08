@@ -1,0 +1,26 @@
+{
+  "name": "coach-ui",
+  "private": true,
+  "version": "2.0.0",
+  "description": "The session page: one workout, set by set, built from the coach log files.",
+  "type": "module",
+  "engines": {
+    "node": ">=20.19"
+  },
+  "scripts": {
+    "dev": "vite",
+    "session": "node render.mjs",
+    "test": "node --test test/*.test.js",
+    "build": "node render.mjs"
+  },
+  "dependencies": {
+    "@fluentui/react-components": "^9.75.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^6.3.1",
+    "vite": "^8.4.2",
+    "vite-plugin-singlefile": "^2.3.4"
+  }
+}

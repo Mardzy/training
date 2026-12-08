@@ -49,7 +49,7 @@ Much of how I train comes from **Tyler Path** on YouTube. He's really, really go
 | `athletes/paul/profile.md` | Background, goals, schedule, rules and why the programme looks the way it does |
 | `athletes/paul/program.md` | The five sessions, progression and deload rules, changelog |
 | `athletes/paul/log/YYYY-MM-DD.md` | One file per training day |
-| `coach-ui/` | The session page: built straight from the log files (template, exercise display names, renderer) (see `coach-ui/README.md`) |
+| `coach-ui/` | The session page: a React 19 + Vite + Fluent UI app that builds one self-contained page per day straight from the log files (see `coach-ui/README.md`) |
 | `docs/` | Images for this README |
 | `CLAUDE.md` | Instructions Claude follows when working in this repo |
 
@@ -66,3 +66,14 @@ Much of how I train comes from **Tyler Path** on YouTube. He's really, really go
    and push after every change.
 
 Old logs from a notebook or another app can be imported with `/coach:import`.
+
+### Build a session page yourself
+
+With Node 20.19+:
+
+```sh
+node coach-ui/render.mjs 2026-12-08    # → coach-ui/build/2026-12-08.html
+```
+
+To change how the page looks or add to it, `cd coach-ui && npm install && npm run dev`.
+Details in [coach-ui/README.md](coach-ui/README.md).
