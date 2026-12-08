@@ -69,10 +69,18 @@ export interface SessionData {
   rows: SessionRow[];
 }
 
-/** What the Vite plugin hands to the page as `virtual:session`. */
-export interface SessionModule {
-  sessions: Record<string, SessionData>;
+/** Which days can be shown. */
+export interface SessionIndex {
+  /** Every planned day that built, oldest first. */
+  dates: string[];
+  /** The day shown when none is asked for (the newest). */
   initialDate: string | null;
-  /** Dev server only: planned days that failed to build, with the reason. */
+  /** Planned days that failed to build, with the reason. */
   errors: Record<string, string>;
+}
+
+/** Everything a built page needs, embedded in the HTML so it works offline. */
+export interface EmbeddedData {
+  index: SessionIndex;
+  sessions: Record<string, SessionData>;
 }

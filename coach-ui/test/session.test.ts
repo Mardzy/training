@@ -4,7 +4,7 @@ import { buildSession } from "../lib/session";
 import { fileURLToPath } from "node:url";
 import { createFileStore } from "../lib/store/file-store";
 import type { TrainingStore } from "../lib/store/types";
-import { loadSessions } from "../lib/vite-plugin-session";
+import { handleApiRequest, loadIndex } from "../lib/api";
 import type { ExerciseNames, ParsedLog } from "../lib/types";
 
 const log = (session: string, body: string): ParsedLog => parseLog(`---\nsession: ${session}\n---\n\n${body}`);
@@ -101,23 +101,40 @@ describe("file store (the real data)", () => {
   });
 
   test("every planned day builds", async () => {
-    const { sessions, errors } = await loadSessions({ store });
-    expect(errors).toEqual({});
-    expect(Object.keys(sessions).length).toBeGreaterThan(0);
+    const { index } = await loadIndex({ store });
+    expect(index.errors).toEqual({});
+    expect(index.dates.length).toBeGreaterThan(0);
   });
 });
 
-describe("any TrainingStore works", () => {
-  test("an in-memory store feeds the same session builder", async () => {
-    const memory: TrainingStore = {
-      defaultAthlete: async () => "sam",
-      readLogs: async () => ({
-        "2026-12-10": log("Push A", "## Plan\n- Underhand Lat Pulldown: 80 x 8\n"),
-      }),
-      readExerciseNames: async () => exercises,
-    };
-    const { sessions, initialDate } = await loadSessions({ store: memory });
-    expect(initialDate).toBe("2026-12-10");
-    expect(sessions["2026-12-10"]?.rows[0]?.name).toBe("Underhand Lat Pulldown");
+describe("API over any TrainingStore", () => {
+  // An in-memory store: the template for a database- or API-backed one.
+  const memory: TrainingStore = {
+    defaultAthlete: async () => "sam",
+    readLogs: async () => ({
+      "2026-12-09": log("Push A", "## Plan\n- Mystery Press: 40 x 8\n"),
+      "2026-12-10": log("Push A", "## Plan\n- Underhand Lat Pulldown: 80 x 8\n"),
+    }),
+    readExerciseNames: async () => exercises,
+  };
+
+  test("GET /sessions lists the days that build and why the others don't", async () => {
+    const res = await handleApiRequest({ store: memory }, "/sessions");
+    expect(res).toEqual({
+      status: 200,
+      body: {
+        dates: ["2026-12-10"],
+        initialDate: "2026-12-10",
+        errors: { "2026-12-09": '"Mystery Press" is not in coach-ui/exercises.json' },
+      },
+    });
+  });
+
+  test("GET /sessions/:date returns the page data, or 404 with the reason", async () => {
+    const ok = await handleApiRequest({ store: memory }, "/sessions/2026-12-10?x=1");
+    expect(ok.status).toBe(200);
+    expect((ok.body as { rows: { name: string }[] }).rows[0]?.name).toBe("Underhand Lat Pulldown");
+    const missing = await handleApiRequest({ store: memory }, "/sessions/2026-12-11");
+    expect(missing).toEqual({ status: 404, body: { error: "no log file for 2026-12-11; plan the session first" } });
   });
 });

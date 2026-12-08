@@ -1,5 +1,5 @@
 import { useEffect, useMemo } from "react";
-import { FluentProvider, makeStaticStyles, makeStyles, tokens } from "@fluentui/react-components";
+import { FluentProvider, Spinner, makeStaticStyles, makeStyles, tokens } from "@fluentui/react-components";
 import { sessionTheme } from "./theme";
 import useDarkMode from "./useDarkMode";
 import Header from "./components/Header";
@@ -7,7 +7,7 @@ import SessionSheet from "./components/SessionSheet";
 import Rules from "./components/Rules";
 import Credit from "./components/Credit";
 import DevDates from "./components/DevDates";
-import type { SessionData } from "../lib/types";
+import { useSession, useSessionIndex } from "./data/queries";
 
 const useGlobalStyles = makeStaticStyles({
   "*": { boxSizing: "border-box", minWidth: 0 },
@@ -31,20 +31,19 @@ const useStyles = makeStyles({
   empty: { padding: "48px max(5vw,16px)" },
 });
 
-export interface AppProps {
-  /** The day to show; undefined when the day has no plan or failed to build. */
-  session: SessionData | undefined;
-  /** Dev server only: why the day failed to build. */
-  error: string | undefined;
-  date: string | null;
-  /** Every day available (just one in a built page). */
-  dates: string[];
-}
+/** ?date=YYYY-MM-DD picks a day in the dev server; a built page holds just one day. */
+const requestedDate = new URLSearchParams(location.search).get("date");
 
-export default function App({ session, error, date, dates }: AppProps) {
+export default function App() {
   useGlobalStyles();
   const s = useStyles();
   const dark = useDarkMode();
+
+  const index = useSessionIndex();
+  const date = requestedDate ?? index.data?.initialDate ?? null;
+  const { data: session, error, isPending } = useSession(date);
+  const dates = index.data?.dates ?? [];
+
   const theme = useMemo(() => sessionTheme(session?.title, dark), [session?.title, dark]);
   const background = theme.colorNeutralBackground3;
 
@@ -52,6 +51,11 @@ export default function App({ session, error, date, dates }: AppProps) {
     document.documentElement.style.background = background;
     if (session) document.title = `${session.title} session`;
   }, [session, background]);
+
+  const problem =
+    index.error?.message ??
+    error?.message ??
+    (index.isSuccess && !date ? "No planned sessions yet." : null);
 
   return (
     <FluentProvider theme={theme} className={s.page}>
@@ -70,7 +74,7 @@ export default function App({ session, error, date, dates }: AppProps) {
         </>
       ) : (
         <main className={s.empty}>
-          <p>{error || (date ? `No planned session for ${date}.` : "No planned sessions yet.")}</p>
+          {problem ? <p>{problem}</p> : isPending && <Spinner size="small" label="Loading session" />}
           {import.meta.env.DEV && <DevDates dates={dates} current={date} />}
         </main>
       )}

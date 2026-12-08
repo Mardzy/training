@@ -44,13 +44,25 @@ exercise has an `exercises.json` entry.
 ## How it fits together
 
 ```
-athletes/<id>/log/*.md ─┐
-exercises.json ─────────┴─► TrainingStore ─► lib/session.ts ─► virtual:session ─► src/ (React + Fluent UI) ─► build/<date>.html
-                            (lib/store/)      (pure logic)       (Vite plugin)       (display only)
+                     server side (Node)                          │  browser
+athletes/<id>/log/*.md ─┐                                         │
+exercises.json ─────────┴─► TrainingStore ─► lib/session.ts ─┬─► embedded in build/<date>.html ─┐
+                            (lib/store/)      (pure logic)    └─► JSON API (lib/api.ts, dev) ───┴─► SessionSource ─► hooks ─► components
+                                                                                                   (src/data/)     useSession()
 ```
 
-Each layer only knows the one next to it: components never read data, the session logic never
-touches files, and only the store knows where data is kept.
+Each layer only knows the one next to it: components get data from hooks
+(`useSessionIndex()`, `useSession(date)`), the hooks get it from a `SessionSource`, the session
+logic never touches files, and only the store knows where data is kept.
+
+- **Built page:** the day's data is embedded, so the hooks have it on the first render (no
+  loading, works offline).
+- **Dev server:** the page fetches from the JSON API, as it would from a real backend, and
+  refetches without a reload when a log changes.
+
+The hooks return the same shape as TanStack Query's `useQuery` (`data`, `error`, `isPending`,
+`isSuccess`). It's not needed at this size, but if caching, retries or background refetching
+become useful, swapping it in only changes `src/data/queries.ts`.
 
 | File | Job |
 |---|---|
@@ -61,7 +73,9 @@ touches files, and only the store knows where data is kept.
 | `lib/store/file-store.ts` | The store used today: reads the markdown data folder. |
 | `lib/parse-log.ts` | Reads one log file: session name, plan lines, actual lines. Pure functions. |
 | `lib/session.ts` | Turns the logs into one page's data (rows, previous, goals, done). Pure functions. |
-| `lib/vite-plugin-session.ts` | Hands that data to the app as `import … from "virtual:session"`. |
+| `lib/api.ts` | The JSON API (`GET /__coach/api/sessions`, `…/sessions/:date`): the contract a real backend would implement. Framework-free and tested. |
+| `lib/vite-plugin-session.ts` | Embeds a day's data in the built page; serves the API and change events in dev. |
+| `src/data/` | `source.ts` (embedded or HTTP), `queries.ts` (the hooks), `DataProvider.tsx`. |
 | `src/theme.ts` | **The look**: sheet palette (light and dark), fonts, header colour per session, as a Fluent UI theme. |
 | `src/App.tsx` | Page layout. |
 | `src/components/` | `Header`, `SessionSheet` → `ExerciseRow` → `SetCell`, `Rules`, `Credit`; table styles in `sheetStyles.ts`. |
@@ -116,6 +130,9 @@ and by the coach plugin. To keep data in a database or behind an API, write anot
 that returns the same types and pass it in `vite.config.ts`; nothing in `src/` or
 `lib/session.ts` changes. The tests include an in-memory store as a template.
 
+A hosted backend would serve the same API from `lib/api.ts` over its store, and the page would
+point `httpSource()` at it.
+
 ## Make it yours
 
 - **Colours and fonts:** `src/theme.ts`. The palette maps onto Fluent UI tokens (listed in
@@ -125,6 +142,7 @@ that returns the same types and pass it in `vite.config.ts`; nothing in `src/` o
 - **Credit line** ("Inspired by TylerPath" + Instagram icon) links Tyler Path's Instagram,
   whose training inspired this setup: change or remove `src/components/Credit.tsx` if you fork it.
 - **New things on the page:** add the field to `SessionRow` or `SessionData` in `lib/types.ts`,
-  fill it in `lib/session.ts` (test it in `test/`), then show it from a component; `npm run check`
+  fill it in `lib/session.ts` (test it in `test/`), then show it from a component (data comes
+  from `useSession()`); `npm run check`
   tells you everywhere that needs updating. Fluent UI v9 components (`@fluentui/react-components`) are available;
   style them with `makeStyles` and `tokens` like the existing ones.

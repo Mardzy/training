@@ -1,43 +1,27 @@
-// Vite plugin: hands the session data to the React app as `virtual:session`.
+// Vite plugin: connects the TrainingStore to the page.
 //
-//   import { sessions, initialDate, errors } from "virtual:session";
+// Built page (render.mjs sets `date`): that day's data is embedded in the bundle as
+//   import { embedded } from "virtual:session";
+// so the single HTML file works offline with no server.
 //
-// Data comes from a TrainingStore, so the plugin doesn't know or care where it's kept.
-// Build (render.mjs): only the one day being built, so the page is self-contained.
-// Dev server: every planned day (switch with ?date=YYYY-MM-DD); the page reloads
-// when the store reports a change.
+// Dev server: `embedded` is null and the page fetches from a small JSON API served
+// here (see lib/api.ts), the same way it would talk to a real backend. When the store
+// reports a change, the page refetches without a reload.
 import type { Plugin } from "vite";
-import { buildSession, plannedDates } from "./session";
-import type { TrainingStore } from "./store/types";
-import type { SessionData, SessionModule } from "./types";
+import { API_BASE, handleApiRequest, loadIndex, type SessionDataOptions } from "./api";
+import { buildSession } from "./session";
+import type { EmbeddedData } from "./types";
 
 const ID = "virtual:session";
 const RESOLVED = "\0" + ID;
+/** Custom HMR event the page listens for to refetch. */
+export const DATA_CHANGED = "coach:data-changed";
 
-export interface SessionDataOptions {
-  store: TrainingStore;
-  /** Defaults to the store's default athlete. */
-  athlete?: string | undefined;
-  /** Build only this day (YYYY-MM-DD). */
-  date?: string | undefined;
-}
+export type { SessionDataOptions };
 
-export async function loadSessions({ store, athlete, date }: SessionDataOptions): Promise<SessionModule> {
-  const who = athlete || (await store.defaultAthlete());
-  const [logs, names] = await Promise.all([store.readLogs(who), store.readExerciseNames()]);
-  if (date) return { sessions: { [date]: buildSession(logs, names, date) }, initialDate: date, errors: {} };
-  // Dev: build every planned day; a broken day shows its error instead of stopping the server.
-  const sessions: Record<string, SessionData> = {};
-  const errors: Record<string, string> = {};
-  const dates = plannedDates(logs);
-  for (const d of dates) {
-    try {
-      sessions[d] = buildSession(logs, names, d);
-    } catch (e) {
-      errors[d] = e instanceof Error ? e.message : String(e);
-    }
-  }
-  return { sessions, initialDate: dates.at(-1) ?? null, errors };
+async function embed(options: SessionDataOptions, date: string): Promise<EmbeddedData> {
+  const { logs, names, index } = await loadIndex(options);
+  return { index: { ...index, dates: [date], initialDate: date }, sessions: { [date]: buildSession(logs, names, date) } };
 }
 
 export default function sessionData(options: SessionDataOptions): Plugin {
@@ -46,16 +30,18 @@ export default function sessionData(options: SessionDataOptions): Plugin {
     resolveId: (id) => (id === ID ? RESOLVED : null),
     async load(id) {
       if (id !== RESOLVED) return null;
-      return Object.entries(await loadSessions(options))
-        .map(([key, value]) => `export const ${key} = ${JSON.stringify(value)};`)
-        .join("\n");
+      const embedded = options.date ? await embed(options, options.date) : null;
+      return `export const embedded = ${JSON.stringify(embedded)};`;
     },
     configureServer(server) {
-      const stop = options.store.subscribe?.(() => {
-        const mod = server.moduleGraph.getModuleById(RESOLVED);
-        if (mod) server.moduleGraph.invalidateModule(mod);
-        server.ws.send({ type: "full-reload" });
+      server.middlewares.use(API_BASE, (req, res) => {
+        void handleApiRequest(options, req.url ?? "/").then(({ status, body }) => {
+          res.statusCode = status;
+          res.setHeader("Content-Type", "application/json");
+          res.end(JSON.stringify(body));
+        });
       });
+      const stop = options.store.subscribe?.(() => server.ws.send({ type: "custom", event: DATA_CHANGED }));
       if (stop) {
         const close = server.close.bind(server);
         server.close = async () => {
