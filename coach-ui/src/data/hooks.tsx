@@ -1,5 +1,5 @@
-// Data for components: wrap the app in <DataProvider>, then call useSessionIndex()
-// or useSession(date). Components never see where the data comes from.
+// Data for components: wrap the app in <DataProvider>, then call useSessionIndex(),
+// useSession(date) or useReview(id). Components never see where the data comes from.
 //
 // The hooks return the core of TanStack Query's useQuery result (data, error, status,
 // isPending/isError/isSuccess/isLoading/isFetching, refetch), so switching to TanStack
@@ -7,7 +7,7 @@
 import { createContext, useCallback, useContext, useEffect, useMemo, useState, type ReactNode } from "react";
 import { embedded } from "virtual:session";
 import { DATA_CHANGED } from "../../lib/api";
-import type { SessionData, SessionIndex } from "../../lib/types";
+import type { ReviewData, SessionData, SessionIndex } from "../../lib/types";
 import { embeddedSource, httpSource, type SessionSource } from "./source";
 
 interface DataContextValue {
@@ -102,3 +102,7 @@ export const useSessionIndex = (): QueryResult<SessionIndex> => useQuery("index"
 /** One day's session page data. Waits until a date is known. */
 export const useSession = (date: string | null): QueryResult<SessionData> =>
   useQuery(date, (s) => s.session(date ?? ""), date ? embedded?.sessions[date] : undefined);
+
+/** One review's page data. Waits until an id is known. */
+export const useReview = (id: string | null): QueryResult<ReviewData> =>
+  useQuery(id ? `review:${id}` : null, (s) => s.review(id ?? ""), id ? embedded?.reviews[id] : undefined);

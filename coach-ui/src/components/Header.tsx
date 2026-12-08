@@ -1,7 +1,7 @@
 import { makeStyles, tokens } from "@fluentui/react-components";
 import { displayFont } from "../theme";
 
-// The coloured band at the top: session name, date and the two reminders.
+// The coloured band at the top: page title, date line and reminder chips.
 // Its colour is the theme's brand colour, picked from the session name (theme.js).
 const useStyles = makeStyles({
   band: {
@@ -31,15 +31,17 @@ const useStyles = makeStyles({
   },
 });
 
-const CHIPS = ["5 easy warm-up reps first", "Every set to technical failure"];
+const SESSION_CHIPS = ["5 easy warm-up reps first", "Every set to technical failure"];
 
 export interface HeaderProps {
   title: string;
   /** "Tuesday 8 December" */
   date: string;
+  /** Defaults to the session reminders. */
+  chips?: string[];
 }
 
-export default function Header({ title, date }: HeaderProps) {
+export default function Header({ title, date, chips = SESSION_CHIPS }: HeaderProps) {
   const s = useStyles();
   return (
     <header className={s.band}>
@@ -49,7 +51,7 @@ export default function Header({ title, date }: HeaderProps) {
           <div className={s.date}>{date}</div>
         </div>
         <div className={s.chips}>
-          {CHIPS.map((c) => <span key={c} className={s.chip}>{c}</span>)}
+          {chips.map((c) => <span key={c} className={s.chip}>{c}</span>)}
         </div>
       </div>
     </header>

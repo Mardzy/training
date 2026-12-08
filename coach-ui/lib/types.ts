@@ -74,7 +74,7 @@ export interface SessionData {
   setCount: 2 | 3;
 }
 
-/** Which days can be shown. */
+/** Which days and reviews can be shown. */
 export interface SessionIndex {
   /** Every planned day that built, oldest first. */
   dates: string[];
@@ -82,10 +82,77 @@ export interface SessionIndex {
   initialDate: string | null;
   /** Planned days that failed to build, with the reason. */
   errors: Record<string, string>;
+  /** Review ids (file names without .md, e.g. "2026-W50"), oldest first. */
+  reviews: string[];
+}
+
+// --- Reviews (athletes/<id>/reviews/<id>.md, written by /coach:review) ---
+
+/** One proposed programme change and what the athlete decided. */
+export interface Proposal {
+  /** Point = load, reps, a swap or a deload. Structural = block, split, methodology. */
+  kind: "point" | "structural";
+  change: string;
+  why: string;
+  /** "applied 2026-12-08", "declined", "undecided", ...; "undecided" when missing. */
+  decision: string;
+}
+
+/** Everything the page reads from one review file. */
+export interface ParsedReview {
+  /** First and last day reviewed (YYYY-MM-DD). */
+  from: string;
+  to: string;
+  /** A dry run: nothing was asked or applied. */
+  mock: boolean;
+  /** The analysis, one entry per paragraph or bullet. */
+  analysis: { text: string; bullet: boolean }[];
+  proposals: Proposal[];
+  /** The stats report, verbatim. */
+  report: string;
+}
+
+/** Reviews of one athlete, keyed by id. */
+export type Reviews = Record<string, ParsedReview>;
+
+/** Set 1 latest vs first time in the period, by estimated 1RM. "once": only one session. */
+export type Trend = "up" | "flat" | "down" | "once";
+
+/** One exercise on the review page. */
+export interface ReviewLift {
+  id: string;
+  name: string;
+  kit: string;
+  side: ExerciseDisplay["side"];
+  /** The session it was last done in ("Push A"). */
+  session: string;
+  /** Sessions it was done in during the period. */
+  times: number;
+  /** Set 1 the first and the latest time, "85 × 8", with the short date. */
+  first: { set: string; date: string };
+  latest: { set: string; date: string };
+  trend: Trend;
+}
+
+/** One review page. */
+export interface ReviewData {
+  id: string;
+  title: string;
+  /** "10 Nov – 8 Dec 2026" */
+  period: string;
+  mock: boolean;
+  /** Finished sessions per ISO week in the period ("W47"). */
+  weeks: { week: string; sessions: number }[];
+  /** Every exercise done in the period, grouped by session in split order. */
+  lifts: ReviewLift[];
+  analysis: ParsedReview["analysis"];
+  proposals: Proposal[];
+  report: string;
 }
 
 /** Everything a built page needs, embedded in the HTML so it works offline. */
 export interface EmbeddedData {
   index: SessionIndex;
   sessions: Record<string, SessionData>;
+  reviews: Record<string, ReviewData>;
 }

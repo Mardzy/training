@@ -2,9 +2,12 @@
 // Pure functions: no file or network access. Data comes from a TrainingStore (lib/store/).
 import type { ExerciseLine, ExerciseNames, LogSet, Logs, SessionData, SessionRow, SetGoal } from "./types.ts";
 
-const fmt = ({ load, reps }: LogSet): string => `${load} × ${reps}`;
+/** The usual order of the split; reviews list exercises in it. */
+export const SPLIT_ORDER = ["push a", "pull a", "push b", "pull b", "legs"];
+
+export const fmt = ({ load, reps }: LogSet): string => `${load} × ${reps}`;
 const noon = (d: string): Date => new Date(`${d}T12:00:00`);
-const shortDate = (d: string): string => noon(d).toLocaleDateString("en-GB", { day: "numeric", month: "short" });
+export const shortDate = (d: string): string => noon(d).toLocaleDateString("en-GB", { day: "numeric", month: "short" });
 const longDate = (d: string): string => noon(d).toLocaleDateString("en-GB", { weekday: "long", day: "numeric", month: "long" });
 
 /** All sets of an exercise in one section, across every line it appears on. */
@@ -18,13 +21,17 @@ function goal({ load, reps }: LogSet, index: number): SetGoal {
   return index === 2 ? { load, reps: "max", note: "30 s rest" } : { load, reps: "max" };
 }
 
-/** The last earlier finished day (status done, or none given) with sets for this exercise. */
+/** A day's `## Actual` lines if it is finished (status done, or none given), otherwise none. */
+export function finishedSets(logs: Logs, date: string): ExerciseLine[] {
+  const log = logs[date];
+  return log && (log.status === null || log.status === "done") ? log.actual : [];
+}
+
+/** The last earlier finished day with sets for this exercise. */
 function previous(logs: Logs, date: string, exercise: string): { date: string; sets: LogSet[] } | null {
   const earlier = Object.keys(logs).filter((d) => d < date).sort().reverse();
   for (const d of earlier) {
-    const log = logs[d];
-    if (!log || (log.status !== null && log.status !== "done")) continue;
-    const sets = setsOf(log.actual, exercise);
+    const sets = setsOf(finishedSets(logs, d), exercise);
     if (sets.length) return { date: d, sets };
   }
   return null;

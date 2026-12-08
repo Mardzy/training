@@ -2,13 +2,15 @@
 //
 //   <root>/.coach.json                    default athlete
 //   <root>/athletes/<id>/log/<date>.md     one log per day (parsed by parse-log.ts)
+//   <root>/athletes/<id>/reviews/<id>.md   reviews from /coach:review (parsed by parse-review.ts)
 //   <root>/exercises.md                    exercise aliases (optional), so "squats" counts as "Back Squat"
 //   <exercises>                           exercises.json, display names
 import { existsSync, watch, type FSWatcher } from "node:fs";
 import { readFile, readdir } from "node:fs/promises";
 import { join, resolve } from "node:path";
 import { applyAliases, parseAliases, parseLog } from "../parse-log.ts";
-import type { ExerciseNames, Logs } from "../types.ts";
+import { parseReview } from "../parse-review.ts";
+import type { ExerciseNames, Logs, Reviews } from "../types.ts";
 import type { TrainingStore } from "./types.ts";
 
 const DATE = /^\d{4}-\d{2}-\d{2}$/;
@@ -43,6 +45,16 @@ export function createFileStore(options: FileStoreOptions): TrainingStore {
         if (DATE.test(date)) logs[date] = applyAliases(parseLog(await readFile(join(dir, file), "utf8")), aliases);
       }
       return logs;
+    },
+
+    async readReviews(athlete) {
+      const dir = join(athletesDir, athlete, "reviews");
+      const reviews: Reviews = {};
+      if (!existsSync(dir)) return reviews;
+      for (const file of (await readdir(dir)).sort()) {
+        if (file.endsWith(".md")) reviews[file.slice(0, -3)] = parseReview(await readFile(join(dir, file), "utf8"));
+      }
+      return reviews;
     },
 
     async readExerciseNames() {

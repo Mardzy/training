@@ -4,8 +4,10 @@ import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { describe, expect, test } from "vitest";
-import { handleApiRequest, readData, sessionIndex } from "../lib/api.ts";
+import { handleApiRequest, readData, reviewPage, sessionIndex } from "../lib/api.ts";
 import { applyAliases, parseAliases, parseLog, parseSets } from "../lib/parse-log.ts";
+import { parseReview } from "../lib/parse-review.ts";
+import { buildReview, isoWeek } from "../lib/review.ts";
 import { buildSession } from "../lib/session.ts";
 import { createFileStore } from "../lib/store/file-store.ts";
 import type { TrainingStore } from "../lib/store/types.ts";
@@ -90,6 +92,53 @@ describe("buildSession", () => {
   });
 });
 
+describe("reviews", () => {
+  const review = parseReview(
+    "---\nfrom: 2026-11-16\nto: 2026-12-06\n---\n## Analysis\nPulldown is **up**.\n\n- Grew: pulldown\n- Flat: curl\n\n" +
+      "## Proposals\n1. [point] Curl: set 2 at 10.2\n   - Why: under 6 reps\n   - Decision: applied 2026-12-06\n" +
+      "2. [structural] New block\n   - Why: stalled\n3. Keep rows\n\n## Report\n```text\nPaul, since 2026-11-16\n  PRs: none\n```\n",
+  );
+  const logs = {
+    "2026-11-17": log("Pull A", "## Actual\n- Underhand Lat Pulldown: 80x8, 70x9\n- Hand-Height Bayesian Curl: 12.5x9\n"),
+    "2026-11-28": log("Pull A", "## Actual\n- Underhand Lat Pulldown: 85x9\n- Hand-Height Bayesian Curl: 12.5x9\n"),
+    "2026-12-01": log("Push A", "## Actual\n- Mystery Press: 40x8\n"),
+    // Unfinished days and days outside the period don't count.
+    "2026-12-05": log("Pull A", "## Actual\n- Underhand Lat Pulldown: 50x3\n", "planned"),
+    "2026-12-08": log("Pull A", "## Actual\n- Underhand Lat Pulldown: 50x3\n"),
+  };
+
+  test("parse a review file", () => {
+    expect(review).toMatchObject({ from: "2026-11-16", to: "2026-12-06", mock: false, report: "Paul, since 2026-11-16\n  PRs: none" });
+    expect(review.analysis).toEqual([
+      { text: "Pulldown is up.", bullet: false },
+      { text: "Grew: pulldown", bullet: true },
+      { text: "Flat: curl", bullet: true },
+    ]);
+    expect(review.proposals).toEqual([
+      { kind: "point", change: "Curl: set 2 at 10.2", why: "under 6 reps", decision: "applied 2026-12-06" },
+      { kind: "structural", change: "New block", why: "stalled", decision: "undecided" },
+      { kind: "point", change: "Keep rows", why: "", decision: "undecided" },
+    ]);
+  });
+
+  test("lifts, trends and weeks come from the logs", () => {
+    const r = buildReview(logs, exercises, "2026-W49", review);
+    expect(r).toMatchObject({ title: "Review", period: "16 Nov – 6 Dec 2026" });
+    expect(r.weeks).toEqual([{ week: "W47", sessions: 1 }, { week: "W48", sessions: 1 }, { week: "W49", sessions: 1 }]);
+    // In split order (Push A before Pull A); a name missing from exercises.json shows as logged.
+    expect(r.lifts.map((l) => [l.name, l.session, l.times, l.first.set, l.latest.set, l.trend])).toEqual([
+      ["Mystery Press", "Push A", 1, "40 × 8", "40 × 8", "once"],
+      ["Underhand Lat Pulldown", "Pull A", 2, "80 × 8", "85 × 9", "up"],
+      ["Bayesian Curl", "Pull A", 2, "12.5 × 9", "12.5 × 9", "flat"],
+    ]);
+    expect(() => buildReview(logs, exercises, "x", { ...review, from: "" })).toThrow(/needs "from:" and "to:"/);
+  });
+
+  test("ISO weeks", () => {
+    expect(["2026-01-01", "2026-11-16", "2026-11-22", "2026-12-08", "2027-01-01"].map(isoWeek)).toEqual(["W1", "W47", "W47", "W50", "W53"]);
+  });
+});
+
 describe("API over any TrainingStore", () => {
   // An in-memory store: the template for a database- or API-backed one.
   const memory: TrainingStore = {
@@ -99,12 +148,18 @@ describe("API over any TrainingStore", () => {
       "2026-12-11": log("Push A", "## Plan\n- Mystery Press: 40 x 8\n", "planned"),
     }),
     readExerciseNames: async () => exercises,
+    readReviews: async () => ({ "2026-W50": parseReview("---\nfrom: 2026-12-01\nto: 2026-12-10\nmock: true\n---\n") }),
   };
 
   test("GET /sessions opens on the newest day that builds", async () => {
     expect(await handleApiRequest({ store: memory }, "/sessions")).toEqual({
       status: 200,
-      body: { dates: ["2026-12-10"], initialDate: "2026-12-10", errors: { "2026-12-11": '"Mystery Press" is not in coach-ui/exercises.json' } },
+      body: {
+        dates: ["2026-12-10"],
+        initialDate: "2026-12-10",
+        errors: { "2026-12-11": '"Mystery Press" is not in coach-ui/exercises.json' },
+        reviews: ["2026-W50"],
+      },
     });
   });
 
@@ -115,6 +170,12 @@ describe("API over any TrainingStore", () => {
       status: 404,
       body: { error: "no log file for 2026-12-12; plan the session first" },
     });
+  });
+
+  test("GET /reviews/:id returns the review page data, or 404", async () => {
+    const ok = await handleApiRequest({ store: memory }, "/reviews/2026-W50");
+    expect(ok.body).toMatchObject({ title: "Mock review", lifts: [], proposals: [] });
+    expect((await handleApiRequest({ store: memory }, "/reviews/2026-W01")).status).toBe(404);
   });
 });
 
@@ -134,6 +195,11 @@ describe("the real data", () => {
     expect(sessionIndex(logs, names).errors).toEqual({});
   });
 
+  test("every review builds", async () => {
+    const [logs, names, reviews] = await readData({ store });
+    for (const id of Object.keys(reviews)) expect(reviewPage(logs, names, reviews, id).lifts.length, id).toBeGreaterThan(0);
+  });
+
   test("render.mjs builds a self-contained page", { timeout: 120_000 }, async () => {
     const [logs, names] = await readData({ store });
     const date = sessionIndex(logs, names).initialDate;
@@ -146,6 +212,20 @@ describe("the real data", () => {
       expect(html).not.toMatch(/<script[^>]+src=/); // everything inlined
       expect(html).toContain(String(date));
       expect(html.length).toBeLessThan(600_000); // production build
+    } finally {
+      rmSync(dir, { recursive: true, force: true });
+    }
+  });
+
+  test("render.mjs builds a review page", { timeout: 120_000 }, async () => {
+    const [, , reviews] = await readData({ store });
+    const id = Object.keys(reviews).at(-1);
+    if (!id) return;
+    const dir = mkdtempSync(join(tmpdir(), "coach-ui-"));
+    try {
+      const out = join(dir, "review.html");
+      execFileSync(process.execPath, [here("../render.mjs"), "review", id, "", out], { stdio: "pipe" });
+      expect(readFileSync(out, "utf8")).toContain(id);
     } finally {
       rmSync(dir, { recursive: true, force: true });
     }
