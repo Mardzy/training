@@ -1,5 +1,5 @@
 import { makeStyles, tokens } from "@fluentui/react-components";
-import { displayFont } from "../theme.js";
+import { displayFont } from "../theme";
 
 // The coloured band at the top: session name, date and the two reminders.
 // Its colour is the theme's brand colour, picked from the session name (theme.js).
@@ -33,7 +33,13 @@ const useStyles = makeStyles({
 
 const CHIPS = ["5 easy warm-up reps first", "Every set to technical failure"];
 
-export default function Header({ title, date }) {
+export interface HeaderProps {
+  title: string;
+  /** "Tuesday 8 December" */
+  date: string;
+}
+
+export default function Header({ title, date }: HeaderProps) {
   const s = useStyles();
   return (
     <header className={s.band}>

@@ -1,8 +1,8 @@
 import { Card, makeStyles, tokens } from "@fluentui/react-components";
-import { displayFont } from "../theme.js";
+import { displayFont } from "../theme";
 
 // The rule cards under the sheet. Edit RULES to match your own programme.
-const RULES = [
+const RULES: [title: string, text: string][] = [
   ["Set 1", "Top set, max effort, 6–10 clean full-range reps."],
   ["Set 2", "Walk the gym first, then 6–10 clean reps to technical failure."],
   ["Set 3", "Presses and pulldowns only: 30 s rest, set 2 weight, beat last time's count."],

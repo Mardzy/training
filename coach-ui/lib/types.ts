@@ -1,0 +1,78 @@
+// The data model shared by the build side (lib/) and the page (src/).
+
+/** One logged or planned set: "85 x 9+" → { kg: 85, reps: "9+" }. */
+export interface LogSet {
+  kg: number;
+  /** A number, a number with "+" (beat it), or "AMRAP" / "max". */
+  reps: string;
+}
+
+/** One "- Exercise: sets — note" line. */
+export interface ExerciseLine {
+  exercise: string;
+  sets: LogSet[];
+}
+
+/** Everything the page reads from one log file. */
+export interface ParsedLog {
+  session: string;
+  plan: ExerciseLine[];
+  actual: ExerciseLine[];
+}
+
+/** Logs of one athlete, keyed by date (YYYY-MM-DD). */
+export type Logs = Record<string, ParsedLog>;
+
+/** How an exercise is shown on the page (one entry of exercises.json). */
+export interface ExerciseDisplay {
+  /** The movement, as said in the gym ("Iso Cable Hammer Curl"). */
+  name: string;
+  /** Equipment line: machine, attachment or grip; "" for none. */
+  kit: string;
+  /** "L/R" when each arm is reported separately, otherwise "". */
+  side: "" | "L/R";
+}
+
+/** exercises.json: display names keyed by the name used in the logs. */
+export type ExerciseNames = Record<string, ExerciseDisplay>;
+
+/** Today's goal for one set. */
+export interface SetGoal {
+  kg: number;
+  reps: string;
+  /** Small grey line under the set, e.g. "30 s rest". */
+  note?: string;
+}
+
+/** One exercise row on the page. */
+export interface SessionRow {
+  /** The log name; stable React key. */
+  id: string;
+  name: string;
+  kit: string;
+  side: string;
+  /** Last time's sets, formatted "85 × 8". Empty when never done before. */
+  previous: string[];
+  /** "21 Nov", or "" when never done before. */
+  previousDate: string;
+  /** Up to three set goals. */
+  goals: SetGoal[];
+  /** Sets reported today, formatted "85 × 9"; null until the exercise is reported. */
+  did: string[] | null;
+}
+
+/** One session page. */
+export interface SessionData {
+  date: string;
+  title: string;
+  longDate: string;
+  rows: SessionRow[];
+}
+
+/** What the Vite plugin hands to the page as `virtual:session`. */
+export interface SessionModule {
+  sessions: Record<string, SessionData>;
+  initialDate: string | null;
+  /** Dev server only: planned days that failed to build, with the reason. */
+  errors: Record<string, string>;
+}

@@ -8,6 +8,20 @@ laptop, desktop) and every change has a history in git.
 
 *Before each workout Claude builds a page like this from the logs ([how](coach-ui/README.md)).*
 
+## Quick start
+
+You need [Node 26 LTS](https://nodejs.org) (`nvm use` reads `.nvmrc`) and git.
+
+```sh
+git clone https://github.com/<you>/training.git && cd training   # your fork
+npm install
+npm run dev          # opens the session page for the newest planned day
+```
+
+That shows my data as an example. To build a shareable page for a day:
+`npm run session -- 2026-12-08` → `coach-ui/build/2026-12-08.html` (one self-contained file).
+[Make it yours](#make-it-yours) below swaps in your own training.
+
 ## How it works
 
 1. **Before the gym:** in a Claude chat, ask "Pull A today, what's the plan?" (or run
@@ -49,31 +63,50 @@ Much of how I train comes from **Tyler Path** on YouTube. He's really, really go
 | `athletes/paul/profile.md` | Background, goals, schedule, rules and why the programme looks the way it does |
 | `athletes/paul/program.md` | The five sessions, progression and deload rules, changelog |
 | `athletes/paul/log/YYYY-MM-DD.md` | One file per training day |
-| `coach-ui/` | The session page: a React 19 + Vite + Fluent UI app that builds one self-contained page per day straight from the log files (see `coach-ui/README.md`) |
+| `coach-ui/` | The session page: a React 19 + Vite + Fluent UI app in TypeScript that builds one self-contained page per day straight from the log files (see `coach-ui/README.md`) |
 | `docs/` | Images for this README |
+| `.github/workflows/` | CI for the session page: typecheck, tests, build |
+| `package.json`, `.nvmrc` | npm workspace root (scripts above) and the Node version |
 | `CLAUDE.md` | Instructions Claude follows when working in this repo |
 
-## Set it up yourself
+## Make it yours
 
-1. Use a paid Claude plan and add the **coach** plugin (Customize → Plugins).
-2. Create a private GitHub repo, connect GitHub to Claude via
-   [claude.ai/code](https://claude.ai/code), and install the Claude GitHub app on
-   that repo only.
-3. In a Claude chat, connect the repo and run `/coach:init`. It interviews you
-   (goal, experience, schedule, health screen, gym) and writes your programme. If
-   you already have a programme, say so and ask it to keep your exercises.
-4. Optional: put the chats in a Claude Project with instructions to connect the repo
-   and push after every change.
+1. **Fork** this repo (keep your fork private if your logs are personal) and run the
+   [Quick start](#quick-start).
+2. **Start your own data.** Either let Claude do it: add the **coach** plugin
+   (Customize → Plugins, paid Claude plan), connect your fork at
+   [claude.ai/code](https://claude.ai/code) and run `/coach:init`, which interviews you and
+   writes your profile, gym and programme. Or do it by hand:
+   - in `.coach.json`, set `default_athlete` to your id (e.g. `"sam"`) and add yourself under `athletes`;
+   - create `athletes/sam/log/2026-12-10.md`:
+     ```md
+     ---
+     date: 2026-12-10
+     session: Push A
+     status: planned
+     ---
+
+     ## Plan
+     - Incline Hammer Strength Press: 40 x 8, 30 x 10, 30 x AMRAP
+     ```
+   - delete `athletes/paul/` once you don't need the example.
+3. **Name your exercises** for the page in `coach-ui/exercises.json` (one entry per log
+   name). `npm run check` lists any planned exercise that is missing one.
+4. **Restyle** if you like: colours, fonts and session header colours are all in
+   `coach-ui/src/theme.ts`; rule cards in `coach-ui/src/components/Rules.tsx`.
+   See [coach-ui/README.md](coach-ui/README.md) for how the app fits together.
+5. Optional: put your Claude chats in a Claude Project with instructions to connect the
+   repo and push after every change, so phone and laptop stay in sync.
 
 Old logs from a notebook or another app can be imported with `/coach:import`.
 
-### Build a session page yourself
+## Commands
 
-With Node 20.19+:
+All from the repo root:
 
-```sh
-node coach-ui/render.mjs 2026-12-08    # → coach-ui/build/2026-12-08.html
-```
-
-To change how the page looks or add to it, `cd coach-ui && npm install && npm run dev`.
-Details in [coach-ui/README.md](coach-ui/README.md).
+| Command | What it does |
+|---|---|
+| `npm install` | Install dependencies (once). |
+| `npm run dev` | Session page with live reload; `?date=YYYY-MM-DD` picks a day. |
+| `npm run session -- <date>` | Build `coach-ui/build/<date>.html` (`node coach-ui/render.mjs <date>` does the same). |
+| `npm run check` | Typecheck and tests. CI runs this, plus a page build, on every pull request. |

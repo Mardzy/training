@@ -1,5 +1,8 @@
 import { makeStyles, shorthands, tokens } from "@fluentui/react-components";
-import { displayFont } from "../theme.js";
+import { displayFont } from "../theme";
+
+/** Column headings for the three sets. */
+export const SET_LABELS = ["Set 1", "Set 2", "Set 3"] as const;
 
 /** Under this width each exercise becomes its own card. */
 export const PHONE = "@media (max-width: 640px)";

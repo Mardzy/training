@@ -1,0 +1,27 @@
+name: coach-ui
+
+on:
+  pull_request:
+    paths: ["coach-ui/**", "athletes/**", "package*.json", ".nvmrc", ".github/workflows/coach-ui.yml"]
+  push:
+    branches: [main]
+    paths: ["coach-ui/**", "athletes/**", "package*.json", ".nvmrc", ".github/workflows/coach-ui.yml"]
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - run: npm ci
+      - run: npm run check
+      - name: Build the newest planned session page
+        run: |
+          date=$(grep -l '^## Plan' athletes/*/log/*.md | sort | tail -1 | xargs basename -s .md)
+          npm run session -- "$date"

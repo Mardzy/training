@@ -1,12 +1,11 @@
 import { Table, TableBody, TableHeader, TableHeaderCell, TableRow } from "@fluentui/react-components";
-import ExerciseRow from "./ExerciseRow.jsx";
-import { useSheetStyles } from "./sheetStyles.js";
-
-export const SET_LABELS = ["Set 1", "Set 2", "Set 3"];
+import ExerciseRow from "./ExerciseRow";
+import { SET_LABELS, useSheetStyles } from "./sheetStyles";
+import type { SessionRow } from "../../lib/types";
 const COLUMNS = ["Exercise", "Previous", ...SET_LABELS];
 
 // The white sheet: one row per exercise. On phones each row becomes a card.
-export default function SessionSheet({ rows }) {
+export default function SessionSheet({ rows }: { rows: SessionRow[] }) {
   const s = useSheetStyles();
   return (
     <section className={s.sheet}>

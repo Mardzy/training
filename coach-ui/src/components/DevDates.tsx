@@ -5,7 +5,12 @@ const useStyles = makeStyles({
   nav: { display: "flex", flexWrap: "wrap", gap: "12px", marginTop: "18px", fontSize: "13px", color: tokens.colorNeutralForeground3 },
 });
 
-export default function DevDates({ dates, current }) {
+export interface DevDatesProps {
+  dates: string[];
+  current: string | null;
+}
+
+export default function DevDates({ dates, current }: DevDatesProps) {
   const s = useStyles();
   if (!dates.length) return null;
   return (

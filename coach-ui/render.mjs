@@ -1,8 +1,9 @@
 #!/usr/bin/env node
+// @ts-check
 // Build the session page for one day, straight from the log files.
 //
 //   node coach-ui/render.mjs 2026-12-08 [athlete] [out.html]
-//   (or, inside coach-ui/:  npm run session -- 2026-12-08)
+//   (or, from the repo root:  npm run session -- 2026-12-08)
 //
 // Writes one self-contained HTML file (React app, styles and that day's data all
 // inlined) to coach-ui/build/<date>.html. Installs dependencies on first run.
@@ -19,9 +20,11 @@ if (!/^\d{4}-\d{2}-\d{2}$/.test(date || "")) {
   process.exit(1);
 }
 
-if (!existsSync(join(here, "node_modules", "vite"))) {
-  console.error("Installing coach-ui dependencies (first run only)...");
-  execSync("npm ci --no-audit --no-fund --loglevel=error", { cwd: here, stdio: "inherit" });
+// Dependencies live in the repo root's node_modules (npm workspace).
+const repo = join(here, "..");
+if (!existsSync(join(repo, "node_modules", "vite")) && !existsSync(join(here, "node_modules", "vite"))) {
+  console.error("Installing dependencies (first run only)...");
+  execSync("npm ci --no-audit --no-fund --loglevel=error", { cwd: repo, stdio: "inherit" });
 }
 
 process.env.COACH_DATE = date;
@@ -33,7 +36,7 @@ try {
   await build({ root: here, configFile: join(here, "vite.config.js"), logLevel: "error", build: { outDir: tmp } });
 } catch (e) {
   rmSync(tmp, { recursive: true, force: true });
-  console.error(e.message);
+  console.error(e instanceof Error ? e.message : e);
   process.exit(1);
 }
 

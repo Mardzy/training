@@ -5,13 +5,14 @@
   "description": "The session page: one workout, set by set, built from the coach log files.",
   "type": "module",
   "engines": {
-    "node": ">=20.19"
+    "node": ">=26"
   },
   "scripts": {
     "dev": "vite",
     "session": "node render.mjs",
-    "test": "node --test test/*.test.js",
-    "build": "node render.mjs"
+    "typecheck": "tsc -p .",
+    "test": "vitest run",
+    "check": "npm run typecheck && npm test"
   },
   "dependencies": {
     "@fluentui/react-components": "^9.75.3",
@@ -19,8 +20,13 @@
     "react-dom": "^19.3.1"
   },
   "devDependencies": {
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
     "@vitejs/plugin-react": "^6.3.1",
+    "typescript": "^7.0.2",
     "vite": "^8.4.2",
-    "vite-plugin-singlefile": "^2.3.4"
+    "vite-plugin-singlefile": "^2.3.4",
+    "vitest": "^5.1.2"
   }
 }

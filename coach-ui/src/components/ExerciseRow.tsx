@@ -1,15 +1,15 @@
 import { Badge, TableCell, TableRow, mergeClasses } from "@fluentui/react-components";
-import SetCell from "./SetCell.jsx";
-import { SET_LABELS } from "./SessionSheet.jsx";
-import { useSheetStyles } from "./sheetStyles.js";
+import SetCell from "./SetCell";
+import { SET_LABELS, useSheetStyles } from "./sheetStyles";
+import type { SessionRow } from "../../lib/types";
 
 // One exercise: name + equipment, last time's sets, then today's goal for each set.
 // Once sets are reported today ("did"), the row gets a green edge.
-export default function ExerciseRow({ row }) {
+export default function ExerciseRow({ row }: { row: SessionRow }) {
   const s = useSheetStyles();
   const { name, kit, side, previous, previousDate, goals, did } = row;
   return (
-    <TableRow className={mergeClasses(s.row, did && s.done)}>
+    <TableRow className={mergeClasses(s.row, did !== null && s.done)}>
       <TableCell className={mergeClasses(s.td, s.exerciseCell)}>
         <span className={s.name}>{name}</span>
         {(kit || side) && (

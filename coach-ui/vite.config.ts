@@ -1,10 +1,11 @@
+/// <reference types="vitest/config" />
 import { fileURLToPath } from "node:url";
 import { defineConfig } from "vite";
 import react from "@vitejs/plugin-react";
 import { viteSingleFile } from "vite-plugin-singlefile";
-import sessionData from "./lib/vite-plugin-session.js";
+import sessionData from "./lib/vite-plugin-session";
 
-const here = (p) => fileURLToPath(new URL(p, import.meta.url));
+const here = (p: string): string => fileURLToPath(new URL(p, import.meta.url));
 
 // render.mjs sets COACH_DATE (and optionally COACH_ATHLETE) to build one day's page.
 // Without COACH_DATE, `npm run dev` serves every planned day.
@@ -20,4 +21,5 @@ export default defineConfig({
     viteSingleFile(),
   ],
   build: { emptyOutDir: true, reportCompressedSize: false, chunkSizeWarningLimit: 2048 },
+  test: { include: ["test/**/*.test.ts"] },
 });

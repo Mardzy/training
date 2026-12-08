@@ -1,9 +1,18 @@
 import { TableCell, mergeClasses } from "@fluentui/react-components";
-import { useSheetStyles } from "./sheetStyles.js";
+import { useSheetStyles } from "./sheetStyles";
+import type { SetGoal } from "../../lib/types";
 
 // One set: today's weight and rep goal, an optional note, and what was actually
 // lifted once it is reported. No goal means a blank cell (never "none" or a dash).
-export default function SetCell({ label, goal, did }) {
+export interface SetCellProps {
+  /** "Set 1" etc.; shown before the value on phones. */
+  label: string;
+  goal: SetGoal | undefined;
+  /** What was lifted, "85 × 9", once reported. */
+  did: string | undefined;
+}
+
+export default function SetCell({ label, goal, did }: SetCellProps) {
   const s = useSheetStyles();
   if (!goal) return <TableCell className={s.td} />;
   return (

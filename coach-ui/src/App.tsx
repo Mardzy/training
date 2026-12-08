@@ -1,12 +1,13 @@
 import { useEffect, useMemo } from "react";
 import { FluentProvider, makeStaticStyles, makeStyles, tokens } from "@fluentui/react-components";
-import { sessionTheme } from "./theme.js";
-import useDarkMode from "./useDarkMode.js";
-import Header from "./components/Header.jsx";
-import SessionSheet from "./components/SessionSheet.jsx";
-import Rules from "./components/Rules.jsx";
-import Credit from "./components/Credit.jsx";
-import DevDates from "./components/DevDates.jsx";
+import { sessionTheme } from "./theme";
+import useDarkMode from "./useDarkMode";
+import Header from "./components/Header";
+import SessionSheet from "./components/SessionSheet";
+import Rules from "./components/Rules";
+import Credit from "./components/Credit";
+import DevDates from "./components/DevDates";
+import type { SessionData } from "../lib/types";
 
 const useGlobalStyles = makeStaticStyles({
   "*": { boxSizing: "border-box", minWidth: 0 },
@@ -30,16 +31,27 @@ const useStyles = makeStyles({
   empty: { padding: "48px max(5vw,16px)" },
 });
 
-export default function App({ session, error, date, dates }) {
+export interface AppProps {
+  /** The day to show; undefined when the day has no plan or failed to build. */
+  session: SessionData | undefined;
+  /** Dev server only: why the day failed to build. */
+  error: string | undefined;
+  date: string | null;
+  /** Every day available (just one in a built page). */
+  dates: string[];
+}
+
+export default function App({ session, error, date, dates }: AppProps) {
   useGlobalStyles();
   const s = useStyles();
   const dark = useDarkMode();
   const theme = useMemo(() => sessionTheme(session?.title, dark), [session?.title, dark]);
+  const background = theme.colorNeutralBackground3;
 
   useEffect(() => {
-    document.documentElement.style.background = theme.colorNeutralBackground3;
+    document.documentElement.style.background = background;
     if (session) document.title = `${session.title} session`;
-  }, [session, theme]);
+  }, [session, background]);
 
   return (
     <FluentProvider theme={theme} className={s.page}>
