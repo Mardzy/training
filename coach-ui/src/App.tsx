@@ -7,7 +7,7 @@ import SessionSheet from "./components/SessionSheet";
 import Rules from "./components/Rules";
 import Credit from "./components/Credit";
 import DevDates from "./components/DevDates";
-import { useSession, useSessionIndex } from "./data/queries";
+import { useSession, useSessionIndex } from "./data/hooks";
 
 const useGlobalStyles = makeStaticStyles({
   "*": { boxSizing: "border-box", minWidth: 0 },

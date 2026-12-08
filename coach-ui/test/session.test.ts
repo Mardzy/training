@@ -4,7 +4,7 @@ import { buildSession } from "../lib/session";
 import { fileURLToPath } from "node:url";
 import { createFileStore } from "../lib/store/file-store";
 import type { TrainingStore } from "../lib/store/types";
-import { handleApiRequest, loadIndex } from "../lib/api";
+import { handleApiRequest, readData, sessionIndex } from "../lib/api";
 import type { ExerciseNames, ParsedLog } from "../lib/types";
 
 const log = (session: string, body: string): ParsedLog => parseLog(`---\nsession: ${session}\n---\n\n${body}`);
@@ -101,7 +101,7 @@ describe("file store (the real data)", () => {
   });
 
   test("every planned day builds", async () => {
-    const { index } = await loadIndex({ store });
+    const index = sessionIndex(...(await readData({ store })));
     expect(index.errors).toEqual({});
     expect(index.dates.length).toBeGreaterThan(0);
   });

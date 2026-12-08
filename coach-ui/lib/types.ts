@@ -50,7 +50,7 @@ export interface SessionRow {
   id: string;
   name: string;
   kit: string;
-  side: string;
+  side: ExerciseDisplay["side"];
   /** Last time's sets, formatted "85 × 8". Empty when never done before. */
   previous: string[];
   /** "21 Nov", or "" when never done before. */

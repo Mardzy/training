@@ -1,5 +1,5 @@
 // Where the page gets its data from. Components never call these directly: they use
-// the hooks in ./queries.ts.
+// the hooks in ./hooks.tsx.
 import { API_BASE } from "../../lib/api";
 import type { EmbeddedData, SessionData, SessionIndex } from "../../lib/types";
 

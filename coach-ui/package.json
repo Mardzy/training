@@ -1,7 +1,6 @@
 {
   "name": "coach-ui",
   "private": true,
-  "version": "2.0.0",
   "description": "The session page: one workout, set by set, built from the coach log files.",
   "type": "module",
   "engines": {
@@ -9,7 +8,6 @@
   },
   "scripts": {
     "dev": "vite",
-    "session": "node render.mjs",
     "typecheck": "tsc -p .",
     "test": "vitest run",
     "check": "npm run typecheck && npm test"

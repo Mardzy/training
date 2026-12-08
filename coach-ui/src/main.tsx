@@ -1,6 +1,6 @@
 import { StrictMode } from "react";
 import { createRoot } from "react-dom/client";
-import DataProvider from "./data/DataProvider";
+import { DataProvider } from "./data/hooks";
 import App from "./App";
 
 const root = document.getElementById("root");
