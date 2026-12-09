@@ -1,6 +1,7 @@
 import type { ReactNode } from "react";
 import Header from "../components/Header";
 import SessionSheet from "../components/SessionSheet";
+import PhoneSession from "../components/PhoneSession";
 import Rules from "../components/Rules";
 import Credit from "../components/Credit";
 import { usePageStyles } from "./pageStyles";
@@ -15,6 +16,7 @@ export default function SessionPage({ session, children }: { session: SessionDat
       <main className={s.main}>
         <div className={s.wrap}>
           <SessionSheet rows={session.rows} setCount={session.setCount} />
+          <PhoneSession rows={session.rows} />
           <Rules setCount={session.setCount} />
           <p className={s.foot}>Weights in kg. Cables use the stack value; "Iso" means one arm at a time; an L/R pill means report each arm.</p>
           <Credit />

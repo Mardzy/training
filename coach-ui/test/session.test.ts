@@ -8,7 +8,7 @@ import { handleApiRequest, readData, reviewPage, sessionIndex } from "../lib/api
 import { applyAliases, parseAliases, parseLog, parseSets } from "../lib/parse-log.ts";
 import { parseReview } from "../lib/parse-review.ts";
 import { buildReview, isoWeek } from "../lib/review.ts";
-import { buildSession } from "../lib/session.ts";
+import { buildSession, currentIndex } from "../lib/session.ts";
 import { createFileStore } from "../lib/store/file-store.ts";
 import type { TrainingStore } from "../lib/store/types.ts";
 import type { ExerciseNames, ParsedLog } from "../lib/types.ts";
@@ -77,6 +77,12 @@ describe("buildSession", () => {
     });
     expect(pulldown?.goals[2]).toEqual({ load: "70", reps: "max", note: "30 s rest" });
     expect(curl).toMatchObject({ name: "Bayesian Curl", side: "L/R", previous: [], previousDate: "", did: null });
+  });
+
+  test("Now is the first exercise with nothing reported", () => {
+    const rows = buildSession(logs, exercises, "2026-12-08").rows;
+    expect(currentIndex(rows)).toBe(1);
+    expect(currentIndex(rows.slice(0, 1))).toBe(-1);
   });
 
   test("set 3 shows only when an exercise has one", () => {

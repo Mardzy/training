@@ -69,6 +69,11 @@ export function buildSession(logs: Logs, exercises: ExerciseNames, date: string)
   return { date, title: log.session, longDate: longDate(date), rows, setCount };
 }
 
+/** The exercise to do now (the phone page's "Now"): the first with nothing reported; -1 when all are. */
+export function currentIndex(rows: SessionRow[]): number {
+  return rows.findIndex((r) => r.did === null);
+}
+
 /** Every day that has a plan, oldest first. */
 export function plannedDates(logs: Logs): string[] {
   return Object.keys(logs).filter((d) => (logs[d]?.plan.length ?? 0) > 0).sort();

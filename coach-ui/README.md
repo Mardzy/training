@@ -60,9 +60,21 @@ Hammer Curl, Iso Cable Rear Delt Fly), so it never needs a "per side" label. A s
   Legs orange, anything else red. These are set in `src/theme.ts`.
 - Empty cells stay blank. Never write "none" or a dash.
 - Weights are in kg: cables as the stack value, Hammer Strength per side, leg press total.
-- On a phone (under 640px), each exercise becomes its own card.
+- **On a phone (under 640px)** the page is built to be read between sets, and a whole
+  session fits in about one and a half screens:
+  - The header shrinks to one line (session and date); it never sits behind the cards. Under
+    it: "5 easy warm-up reps · every set to failure" and a count such as "2/6 done".
+  - Each exercise is a small table, one line per set: **Set | Last | Today | Did**. "Last"
+    carries last time's date in its heading; "Today" is the big number (weight × reps, with
+    "30 s rest" under a set 3); "Did" fills in green as sets are reported.
+  - **Now:** the first exercise with nothing reported is outlined in the session colour,
+    tagged "Now", with larger numbers.
+  - **Done** exercises collapse to one line: a green tick, the name and what was lifted
+    (`85×10 · 70×9 · 70×5`). Tapping opens the full table.
+  - Exercises still to come stay open, in the plain style.
+  - The rule cards shrink to one compact line each.
 - Light and dark themes both work, following the device. The header keeps its session colour.
-- A reported exercise gets a green edge and "Did 85 × 9" under each set.
+- On a wider screen, a reported exercise gets a green edge and "Did 85 × 9" under each set.
 
 # Review page
 

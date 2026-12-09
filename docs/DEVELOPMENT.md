@@ -71,7 +71,7 @@ All of these are in `coach-ui/`:
 | `src/data/` | `source.ts` (embedded or HTTP) and `hooks.tsx`. |
 | `src/theme.ts` | The theme: Fluent's light/dark theme with Barlow fonts and a header colour per session. |
 | `src/pages/` | `SessionPage` and `ReviewPage`; `App.tsx` picks one. |
-| `src/components/` | `Header`, `SessionSheet` → `ExerciseRow` → `SetCell`, `Rules`, `Credit`; for reviews `Analysis`, `ReviewLifts`, `Proposals`. |
+| `src/components/` | `Header`, `SessionSheet` → `ExerciseRow` → `SetCell` (wide screens), `PhoneSession` (phones), `Rules`, `Credit`; for reviews `Analysis`, `ReviewLifts`, `Proposals`. |
 | `render.mjs` | Builds one day's page, or a review page. Plain JS because it runs before `npm install`. |
 
 ## Storage

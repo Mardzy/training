@@ -1,5 +1,6 @@
 import { Card, makeStyles, tokens } from "@fluentui/react-components";
 import { displayFont } from "../theme";
+import { PHONE } from "./sheetStyles";
 
 // The rule cards under the sheet. Edit RULES to match your own programme.
 // The "Set 3" card only shows when the session has a set 3.
@@ -16,6 +17,7 @@ const useStyles = makeStyles({
     gridTemplateColumns: "repeat(auto-fit,minmax(min(100%,13em),1fr))",
     gap: "12px",
     marginTop: "20px",
+    [PHONE]: { gap: "6px", marginTop: "16px" },
   },
   card: {
     display: "block",
@@ -25,9 +27,10 @@ const useStyles = makeStyles({
     border: `1px solid ${tokens.colorNeutralStroke2}`,
     boxShadow: "none",
     "::after": { display: "none" },
+    [PHONE]: { padding: "8px 12px", borderRadius: "10px", lineHeight: 1.35 },
   },
-  title: { display: "block", font: `700 18px/1.2 ${displayFont}`, marginBottom: "4px" },
-  text: { fontSize: "15px", color: tokens.colorNeutralForeground3 },
+  title: { display: "block", font: `700 18px/1.2 ${displayFont}`, marginBottom: "4px", [PHONE]: { display: "inline", fontSize: "15px", marginRight: "6px" } },
+  text: { fontSize: "15px", color: tokens.colorNeutralForeground3, [PHONE]: { fontSize: "13px" } },
 });
 
 export default function Rules({ setCount }: { setCount: number }) {

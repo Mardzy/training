@@ -4,7 +4,7 @@ import { displayFont } from "../theme";
 /** Column headings for the sets (set 3 only shows when the session has one). */
 export const SET_LABELS = ["Set 1", "Set 2", "Set 3"] as const;
 
-/** Under this width each exercise becomes its own card. */
+/** Under this width the table gives way to PhoneSession. */
 export const PHONE = "@media (max-width: 640px)";
 
 // Styles for the session table, shared by SessionSheet, ExerciseRow and SetCell.
@@ -15,6 +15,7 @@ export const useSheetStyles = makeStyles({
     borderRadius: "14px",
     boxShadow: "0 1px 2px rgba(0,0,0,.08),0 8px 24px rgba(0,0,0,.06)",
     overflow: "hidden",
+    [PHONE]: { display: "none" },
   },
   scroll: { overflowX: "auto" },
   table: {
