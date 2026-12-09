@@ -187,3 +187,7 @@
 | New-Grip Lat Pulldown | new-grip pulldown; new grip pulldown | cable | back-lats; back-upper; biceps | no |
 | Iso-Lateral Cable Pull | isolateral cable pull; iso-lateral cable row; isolateral cable row; unilateral cable row; single-arm cable pull; janicki pull | cable | back-lats; back-upper; biceps | no |
 | Supinated Cuff Pressdown | palm-up cuff pressdown; supinated single-arm cuff pressdown; reverse-grip cuff pressdown | cable | triceps | no |
+| Straight-Bar Pressdown | straight-bar pressdown; straight bar pressdown; straight-bar pushdown | cable | triceps | no |
+| Single-Arm Supinated D-Handle Pressdown | single-arm supinated d-handle pressdown; supinated d-handle pressdown | cable | triceps | no |
+| Diverging Lat Pulldown | diverging pulldown; regular/diverging pulldown | cable | back-lats; back-upper; biceps | no |
+| Chest Fly Machine (Unidentified) | chest fly machine | machine:pec-deck | chest; shoulders-front | no |
