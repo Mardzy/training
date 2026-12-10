@@ -8,3 +8,4 @@ This repo is the data folder for the **coach** plugin. Athlete: `paul` (default)
 - After `/coach:review`, save the review as `athletes/paul/reviews/<week>.md` in the shape in `coach-ui/README.md` (Review page), run `node coach-ui/render.mjs review <week>` and share `coach-ui/build/review-<week>.html`.
 - Log what he actually did, even if it differs from the plan; plan the next session from that.
 - **After every change (a logged session, a plan, a program change), commit and push to `main`** so his phone, laptop and other chats see it. Pull before starting work.
+- **Any UI change goes in a PR whose description embeds before and after screenshots** (phone size, plus a side-by-side). Commit them under `docs/screenshots/<change>/` on the PR branch and show them inline with `![](https://github.com/Mardzy/training/blob/<branch>/docs/screenshots/<change>/after.png?raw=true)`.
