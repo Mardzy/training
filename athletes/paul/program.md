@@ -23,6 +23,15 @@
 - **Units:** Hammer Strength presses are logged per side (40 = 40 kg each side); leg press is logged as total plate weight (200 = 10 x 20 kg); cables as the stack value.
 - **Same-day cardio:** if a spin class falls on a lifting day, lift first, or leave at least 3 h if spin must come first.
 
+### Biceps exercises (from 2026-12-11) — these override the set rules above
+Applies to Low-Pulley Bayesian Curl, Reverse-Grip Cable Preacher Curl and Single-Arm High-Cable Curl only. Always after the back work.
+- **Rep ranges, not top/back-off:** every working set uses the same weight, inside the exercise's range (10–12 or 12–15). No 20–25% back-off, no set 3 / 30 s AMRAP. Still 5 easy warm-up reps first, and clean full-ROM reps only.
+- **Double progression:** keep the weight until every set reaches the top of the range (12, or 15), then add the smallest step next session (the next cable stack value). Otherwise same weight, beat the reps.
+- **Weaker arm first** on every set; the other arm matches it. Record L/R.
+- **Volume:** about 11–12 direct biceps sets a week (Pull A 3 + 2–3, Pull B 3 + 3).
+- **Duration:** keep these exercises for 8–12 weeks from 2026-12-11 (review between 2027-02-05 and 2027-03-05) before swapping any of them.
+- No hammer curls or other biceps exercises for now.
+
 ## Deload rules
 - Reactive, never scheduled. Trigger either of:
   - back-off (set 2) reps fall on several exercises across two consecutive sessions while top sets stall; or
@@ -49,9 +58,8 @@
 | Underhand Lat Pulldown | 3 sets: top x 6–10; back-off (20–25% lighter) x 6–10; set 3 x AMRAP (30 s rest, back-off weight) | 10 (technical failure) | Technogym pulldown. Last (2026-11-21): 85x8, 70x9; no set 3 logged yet — first one is the baseline. |
 | Cable Rear Delt Fly | 2 sets: top x 6–10; back-off x 6–10 | 10 (technical failure) | "Rear-delt cable cross". Per side. Last logged 2026-10-09 with 3 sets (10.2x10, 10.2x8, 10.2x6); now 2 sets — re-baseline at 10.2. |
 | Wide Horseshoe-Bar Cable Row | 2 sets: top x 6–10; back-off x 6–10 (no set 3) | 10 (technical failure) | Last (2026-11-21): 75x8, 65x9. |
-| Hand-Height Bayesian Curl | 2 sets: top x 6–10; back-off x 6–10 | 10 (technical failure) | Per arm, record L/R. Last (2026-11-21): 14.7x6, 12.5x8 (L/R not recorded). |
-| Rope Cable Hammer Curl | 2 sets: top x 6–10; back-off x 6–10 | 10 (technical failure) | Per side. Shared history with Pull B. Older reference 10.2x9; latest logged (Pull B, 2026-11-28): 12.5x8, 10.2x9. Ball-Handle Cable Hammer Curl is a separate exercise if the rope isn't available. |
-| Cable Curl | 2 sets: top x 6–10; back-off x 6–10 | 10 (technical failure) | "Flat-bar cable curl". Reference: latest known 23.8x6, 19.3x7 (19.3 = the 19.2 stack step; date unconfirmed, not in logs). |
+| Low-Pulley Bayesian Curl | 3 sets x 10–12, same weight every set (biceps double progression) | technical failure, clean reps | Single arm, facing away from the LOW pulley, arm slightly behind the body, palm up (stretched position). Weaker arm first; record L/R. Shared history with Pull B. New 2026-12-11: no history yet, first session sets the baseline (separate exercise from the old Hand-Height Bayesian Curl). |
+| Reverse-Grip Cable Preacher Curl | 2–3 sets x 12–15, same weight every set (biceps double progression) | technical failure, clean reps | Single arm, palm DOWN, cable low and in front so the bottom of the rep is hardest (brachialis bias). Weaker arm first; record L/R. 2–3 sets: 3 brings the week to 12 direct sets, 2 to 11. New 2026-12-11: no history yet, first session sets the baseline. |
 
 ### Push B
 | Exercise | Sets x Reps | Target RPE | Notes |
@@ -69,8 +77,8 @@
 | New-Grip Lat Pulldown | 3 sets: top x 6–10; back-off (20–25% lighter) x 6–10; set 3 x AMRAP (30 s rest, back-off weight) | 10 (technical failure) | Last (2026-11-28): 75x8, 65x8, 65x4. Verify full ROM at 75. |
 | Single-Arm Cable Y-Raise | 2 sets: top x 6–10; back-off x 6–10 | 10 (technical failure) | Per arm, record L/R. Last (2026-11-28): 7.9x10 (L10/R12), 5.6x7. Next top set 10.2 (both arms hit 10 at 7.9); if under 6, back to 7.9. Unilateral only. |
 | Iso-Lateral Cable Pull | 2 sets: top x 6–10; back-off x 6–10 (no set 3) | 10 (technical failure) | Per side. Last (2026-11-28): 35.2x10, 30.6x10 (back-off L10/R12). |
-| High-to-Low Bayesian Curl | 2 sets: top x 6–10; back-off x 6–10 | 10 (technical failure) | Per arm, record L/R. Last (2026-11-28): 14.7x8 (L9/R8), 12.5x9 (L10/R9). |
-| Rope Cable Hammer Curl | 2 sets: top x 6–10; back-off x 6–10 | 10 (technical failure) | Per side. Shared history with Pull A. Last (2026-11-28): 12.5x8, 10.2x9. |
+| Low-Pulley Bayesian Curl | 3 sets x 10–12, same weight every set (biceps double progression) | technical failure, clean reps | Same exercise as Pull A (shared history): single arm, facing away from the low pulley, arm slightly behind the body, palm up. Weaker arm first; record L/R. |
+| Single-Arm High-Cable Curl | 3 sets x 12–15, same weight every set (biceps double progression) | technical failure, clean reps | Pulley at shoulder height, upper arm out to the side parallel to the floor, palm up, curl toward the ear, 1 s squeeze at the top (contracted position). Weaker arm first; record L/R. New 2026-12-11: no history yet, first session sets the baseline. |
 
 ### Legs
 | Exercise | Sets x Reps | Target RPE | Notes |
@@ -85,3 +93,4 @@
 - 2026-12-07 renamed Single-Arm Cable Row → Iso-Lateral Cable Pull (Eric Janicki's version: horizontal cable pull, wrist wrap/straps if grip fails first, full lat stretch, slow eccentric). Same exercise, history kept.
 - 2026-12-07 V-Bar Pressdown: V-bar attachment is permanent (wrist comfort); straight bar not used.
 - 2026-12-07 Push A: Supinated Cable Pressdown is a single-arm cuff pressdown with the palm up → renamed Supinated Cuff Pressdown. Kept separate from Push B's Unilateral Cuff Pressdown: Paul deliberately trains triceps with different hand positions.
+- 2026-12-11 biceps rework (Paul's request): Pull A biceps now Low-Pulley Bayesian Curl 3 x 10–12 and Reverse-Grip Cable Preacher Curl 2–3 x 12–15; Pull B biceps now Low-Pulley Bayesian Curl 3 x 10–12 and Single-Arm High-Cable Curl 3 x 12–15. Removed Hand-Height Bayesian Curl, Rope Cable Hammer Curl, Cable Curl and High-to-Low Bayesian Curl (histories kept). Back work unchanged; biceps always after back. Why: stretched (Bayesian), brachialis (reverse-grip preacher) and contracted (high-cable) positions. Double progression in rep ranges, weaker arm first, kept 8–12 weeks.

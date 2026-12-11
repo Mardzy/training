@@ -64,10 +64,20 @@
     "kit": "45° · total plate weight",
     "side": ""
   },
+  "Low-Pulley Bayesian Curl": {
+    "name": "Bayesian Curl",
+    "kit": "Low pulley",
+    "side": "L/R"
+  },
   "New-Grip Lat Pulldown": {
     "name": "New-Grip Lat Pulldown",
     "kit": "Technogym",
     "side": ""
+  },
+  "Reverse-Grip Cable Preacher Curl": {
+    "name": "Iso Reverse Preacher Curl",
+    "kit": "Cable, palm down",
+    "side": "L/R"
   },
   "Rope Cable Hammer Curl": {
     "name": "Iso Cable Hammer Curl",
@@ -92,6 +102,11 @@
   "Single-Arm Cable Y-Raise": {
     "name": "Iso Cable Y‑Raise",
     "kit": "D handle",
+    "side": "L/R"
+  },
+  "Single-Arm High-Cable Curl": {
+    "name": "Iso High-Cable Curl",
+    "kit": "Shoulder-height pulley",
     "side": "L/R"
   },
   "Supinated Cable Pressdown": {

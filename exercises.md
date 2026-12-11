@@ -191,3 +191,6 @@
 | Single-Arm Supinated D-Handle Pressdown | single-arm supinated d-handle pressdown; supinated d-handle pressdown | cable | triceps | no |
 | Diverging Lat Pulldown | diverging pulldown; regular/diverging pulldown | cable | back-lats; back-upper; biceps | no |
 | Chest Fly Machine (Unidentified) | chest fly machine | machine:pec-deck | chest; shoulders-front | no |
+| Low-Pulley Bayesian Curl | Bayesian Cable Curl; low pulley bayesian; low-pulley bayesian | cable | biceps | no |
+| Reverse-Grip Cable Preacher Curl | reverse preacher curl; reverse-grip preacher curl; reverse grip cable preacher curl | cable; bench | biceps; forearms | no |
+| Single-Arm High-Cable Curl | High-Cable Curl; high cable curl; single arm high cable curl | cable | biceps | no |
