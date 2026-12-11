@@ -114,9 +114,19 @@
     "kit": "Shoulder-height pulley",
     "side": "L/R"
   },
+  "Single-Arm Overhand D-Handle Pressdown": {
+    "name": "Iso Overhand Pressdown",
+    "kit": "D handle",
+    "side": "L/R"
+  },
   "Single-Arm Reverse Cable Fly": {
     "name": "Iso Reverse Cable Fly",
     "kit": "Shoulder-height pulley",
+    "side": "L/R"
+  },
+  "Single-Arm Supinated D-Handle Pressdown": {
+    "name": "Iso Supinated Cable Pressdown",
+    "kit": "D handle, palm up",
     "side": "L/R"
   },
   "Supinated Cable Pressdown": {
@@ -148,10 +158,5 @@
     "name": "Seated Cable Row",
     "kit": "Wide horseshoe grip",
     "side": ""
-  },
-  "Single-Arm Supinated D-Handle Pressdown": {
-    "name": "Iso Supinated Cable Pressdown",
-    "kit": "D handle, palm up",
-    "side": "L/R"
   }
 }

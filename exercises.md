@@ -195,3 +195,4 @@
 | Reverse-Grip Cable Preacher Curl | reverse preacher curl; reverse-grip preacher curl; reverse grip cable preacher curl | cable; bench | biceps; forearms | no |
 | Single-Arm High-Cable Curl | High-Cable Curl; high cable curl; single arm high cable curl | cable | biceps | no |
 | Single-Arm Reverse Cable Fly | single arm reverse cable fly; single-arm reverse fly; reverse fly | cable | shoulders-rear; back-upper | no |
+| Single-Arm Overhand D-Handle Pressdown | overhand d-handle pressdown; single-arm d-handle pressdown; pronated d-handle pressdown | cable | triceps | no |
