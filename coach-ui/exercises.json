@@ -114,6 +114,11 @@
     "kit": "Shoulder-height pulley",
     "side": "L/R"
   },
+  "Single-Arm Reverse Cable Fly": {
+    "name": "Iso Reverse Cable Fly",
+    "kit": "Shoulder-height pulley",
+    "side": "L/R"
+  },
   "Supinated Cable Pressdown": {
     "name": "Iso Supinated Cable Pressdown",
     "kit": "Wrist cuff",
