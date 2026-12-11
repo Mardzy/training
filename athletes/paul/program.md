@@ -50,7 +50,7 @@ Applies to Single-Arm Reverse Cable Fly (3 x 12–20) and the biceps exercises: 
 | High-to-Low Cable Fly | 2 sets: top x 6–10; back-off x 6–10 | 10 (technical failure) | Per side. Last (2026-12-06): 19.2x8, 17x10. |
 | Katana Overhead Triceps Extension | 2 sets: top x 6–10; back-off x 6–10 | 10 (technical failure) | Per arm, record L/R. Shared history across Push A and B. Last (2026-12-06): 10.2x8 (L8/R9), 7.9x9 (L10/R9); ROM improved, cable brought further down towards the neck. |
 | Single-Arm Overhand D-Handle Pressdown | 2 sets: top x 6–10; back-off x 6–10 | 10 (technical failure) | One arm at a time, D handle, palm DOWN. Weaker arm first; record L/R. Shared history across Push A and B. New 2026-12-11: no history yet, first session sets the baseline. |
-| Single-Arm Supinated D-Handle Pressdown | 2 sets: top x 6–10; back-off x 6–10 | 10 (technical failure) | One arm at a time, D handle, palm UP (reverse grip). Weaker arm first; record L/R. Shared history across Push A and B. Last (2026-11-20): 10.2x11 (L11/R11), 10.2x8 (L11/R8). |
+| Single-Arm Supinated D-Handle Pressdown | 2 sets: top x 6–10; back-off x 6–10 | 10 (technical failure) | One arm at a time, D handle, palm UP (reverse grip). Weaker arm first; record L/R. Shared history across Push A and B. Last (2026-12-11): 12.5x6, 10.3x8 — at 12.5 abductors/lats helped; Paul's call: top set back to 10.3 next time (back-off 7.9), strict isolation over load. |
 
 ### Pull A
 | Exercise | Sets x Reps | Target RPE | Notes |
@@ -69,7 +69,7 @@ Applies to Single-Arm Reverse Cable Fly (3 x 12–20) and the biceps exercises: 
 | Technogym Chest Fly | 2 sets: top x 6–10; back-off x 6–10 | 10 (technical failure) | Last (2026-12-01): 35x8, 30x9. Matrix Pec Deck is a separate, easier exercise if substituted. |
 | Katana Overhead Triceps Extension | 2 sets: top x 6–10; back-off x 6–10 | 10 (technical failure) | Per arm, record L/R. Shared history across Push A and B. Last (2026-12-06): 10.2x8 (L8/R9), 7.9x9 (L10/R9); ROM improved, cable brought further down towards the neck. |
 | Single-Arm Overhand D-Handle Pressdown | 2 sets: top x 6–10; back-off x 6–10 | 10 (technical failure) | One arm at a time, D handle, palm DOWN. Weaker arm first; record L/R. Shared history across Push A and B. New 2026-12-11: no history yet, first session sets the baseline. |
-| Single-Arm Supinated D-Handle Pressdown | 2 sets: top x 6–10; back-off x 6–10 | 10 (technical failure) | One arm at a time, D handle, palm UP (reverse grip). Weaker arm first; record L/R. Shared history across Push A and B. Last (2026-11-20): 10.2x11 (L11/R11), 10.2x8 (L11/R8). |
+| Single-Arm Supinated D-Handle Pressdown | 2 sets: top x 6–10; back-off x 6–10 | 10 (technical failure) | One arm at a time, D handle, palm UP (reverse grip). Weaker arm first; record L/R. Shared history across Push A and B. Last (2026-12-11): 12.5x6, 10.3x8 — at 12.5 abductors/lats helped; Paul's call: top set back to 10.3 next time (back-off 7.9), strict isolation over load. |
 
 ### Pull B
 | Exercise | Sets x Reps | Target RPE | Notes |
@@ -97,3 +97,4 @@ Applies to Single-Arm Reverse Cable Fly (3 x 12–20) and the biceps exercises: 
 - 2026-12-11 Push A order (Paul's request): chest press → lateral raise → chest fly → triceps, triceps as Katana Overhead Triceps Extension → V-Bar Pressdown (overhand) → Supinated Cuff Pressdown (reverse grip). Only the two pressdowns swapped places; exercises, sets and rules unchanged.
 - 2026-12-11 rear delts (Paul's request): Single-Arm Reverse Cable Fly 3 x 12–20 added to Pull A and Pull B after the back work, before biceps, with rep-range double progression. Removed Single-Arm Cable Y-Raise (Pull B) and Cable Rear Delt Fly (Pull A, replaced by the reverse fly as a new exercise; pending Paul's confirmation it isn't the same movement). Histories kept.
 - 2026-12-11 triceps rework (Paul's request): both push days now do triceps as Katana Overhead Triceps Extension → Single-Arm Overhand D-Handle Pressdown → Single-Arm Supinated D-Handle Pressdown, all unilateral. Removed V-Bar Pressdown, Supinated Cuff Pressdown (Push A), Face-Away Cross-Body Triceps Extension, Leaning Cable Kickback and Unilateral Cuff Pressdown (Push B); histories kept. Katana now shared across Push A and B. Overhand D-handle pressdown is new (baseline next session).
+- 2026-12-11 Single-Arm Supinated D-Handle Pressdown (Paul's call): top set back to 10.3 (back-off 7.9) — at 12.5 other muscles (abductors, lats) were helping; isolation matters more than load on this one.
