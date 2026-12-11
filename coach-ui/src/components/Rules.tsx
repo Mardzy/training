@@ -10,7 +10,7 @@ const RULES: [title: string, text: string][] = [
   ["Set 2", "Walk the gym first, then 6–10 clean reps to technical failure."],
   ["Set 3", "Presses and pulldowns only: 30 s rest, set 2 weight, beat last time's count."],
   ["Progress", "10 clean reps on a set moves that set up next time. Under 6 goes back down."],
-  ["Ranges", "Rep-range exercises: same weight every set, weaker arm first. When every set hits the top of the range, go up a step."],
+  ["Ranges", "Rep-range exercises: same weight every set (biceps: weaker arm first). When every set hits the top of the range, go up a step."],
 ];
 
 const useStyles = makeStyles({
