@@ -44,6 +44,11 @@
     "kit": "kg per side",
     "side": ""
   },
+  "Iso-Lateral Cable Pull": {
+    "name": "Iso-Lateral Cable Pull",
+    "kit": "",
+    "side": ""
+  },
   "Katana Overhead Triceps Extension": {
     "name": "Iso Katana Overhead Triceps Extension",
     "kit": "",
