@@ -194,3 +194,4 @@
 | Low-Pulley Bayesian Curl | Bayesian Cable Curl; low pulley bayesian; low-pulley bayesian | cable | biceps | no |
 | Reverse-Grip Cable Preacher Curl | reverse preacher curl; reverse-grip preacher curl; reverse grip cable preacher curl | cable; bench | biceps; forearms | no |
 | Single-Arm High-Cable Curl | High-Cable Curl; high cable curl; single arm high cable curl | cable | biceps | no |
+| Single-Arm Reverse Cable Fly | single arm reverse cable fly; single-arm reverse fly; reverse fly | cable | shoulders-rear; back-upper | no |
