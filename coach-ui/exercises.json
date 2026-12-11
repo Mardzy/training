@@ -148,5 +148,10 @@
     "name": "Seated Cable Row",
     "kit": "Wide horseshoe grip",
     "side": ""
+  },
+  "Single-Arm Supinated D-Handle Pressdown": {
+    "name": "Iso Supinated Cable Pressdown",
+    "kit": "D handle, palm up",
+    "side": "L/R"
   }
 }
