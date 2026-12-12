@@ -24,7 +24,7 @@
 - **Same-day cardio:** if a spin class falls on a lifting day, lift first, or leave at least 3 h if spin must come first.
 
 ### Rep-range exercises (from 2026-12-11) — these override the set rules above
-Applies to Single-Arm Reverse Cable Fly (3 x 12–20) and the biceps exercises: Low-Pulley Bayesian Curl, Reverse-Grip Cable Preacher Curl and Single-Arm High-Cable Curl. Pull-day order: back → Single-Arm Reverse Cable Fly → biceps.
+Applies to Single-Arm Reverse Cable Fly (3 x 12–20) and the biceps exercises: Low-Pulley Bayesian Curl (Pull A), High-to-Low Bayesian Curl (Pull B), Reverse-Grip Cable Preacher Curl and Single-Arm High-Cable Curl. Pull-day order: back → Single-Arm Reverse Cable Fly → biceps.
 - **Rep ranges, not top/back-off:** every working set uses the same weight, inside the exercise's range (10–12, 12–15 or 12–20). No 20–25% back-off, no set 3 / 30 s AMRAP. Still 5 easy warm-up reps first, and clean full-ROM reps only.
 - **Double progression:** keep the weight until every set reaches the top of the range (12, 15 or 20), then add the smallest step next session (the next cable stack value). Otherwise same weight, beat the reps.
 - **Biceps: weaker arm first** on every set; the other arm matches it. Record L/R on all of these.
@@ -77,7 +77,7 @@ Applies to Single-Arm Reverse Cable Fly (3 x 12–20) and the biceps exercises: 
 | New-Grip Lat Pulldown | 3 sets: top x 6–10; back-off (20–25% lighter) x 6–10; set 3 x AMRAP (30 s rest, back-off weight) | 10 (technical failure) | Last (2026-11-28): 75x8, 65x8, 65x4. Verify full ROM at 75. |
 | Iso-Lateral Cable Pull | 2 sets: top x 6–10; back-off x 6–10 (no set 3) | 10 (technical failure) | Per side. Last (2026-11-28): 35.2x10, 30.6x10 (back-off L10/R12). |
 | Single-Arm Reverse Cable Fly | 3 sets x 12–20, same weight every set (rep-range double progression) | technical failure, clean reps | Rear delts. Pulley at shoulder height, arm nearly straight, lead with the elbow, minimal shoulder-blade squeeze. Record L/R. After the back work, before biceps. New 2026-12-11: no history yet, first session sets the baseline. |
-| Low-Pulley Bayesian Curl | 3 sets x 10–12, same weight every set (biceps double progression) | technical failure, clean reps | Same exercise as Pull A (shared history): single arm, facing away from the low pulley, arm slightly behind the body, palm up. Weaker arm first; record L/R. |
+| High-to-Low Bayesian Curl | 3 sets x 10–12, same weight every set (biceps double progression) | technical failure, clean reps | Pull B's Bayesian (Paul, 2026-12-12): separate exercise from Pull A's Bayesian, own history. Weaker arm first; record L/R. Last (2026-11-28): 14.7x8 (L9/R8), 12.5x9 (L10/R9). |
 | Single-Arm High-Cable Curl | 3 sets x 12–15, same weight every set (biceps double progression) | technical failure, clean reps | Pulley at shoulder height, upper arm out to the side parallel to the floor, palm up, curl toward the ear, 1 s squeeze at the top (contracted position). Weaker arm first; record L/R. New 2026-12-11: no history yet, first session sets the baseline. |
 
 ### Legs
@@ -98,3 +98,4 @@ Applies to Single-Arm Reverse Cable Fly (3 x 12–20) and the biceps exercises: 
 - 2026-12-11 rear delts (Paul's request): Single-Arm Reverse Cable Fly 3 x 12–20 added to Pull A and Pull B after the back work, before biceps, with rep-range double progression. Removed Single-Arm Cable Y-Raise (Pull B) and Cable Rear Delt Fly (Pull A, replaced by the reverse fly as a new exercise; pending Paul's confirmation it isn't the same movement). Histories kept.
 - 2026-12-11 triceps rework (Paul's request): both push days now do triceps as Katana Overhead Triceps Extension → Single-Arm Overhand D-Handle Pressdown → Single-Arm Supinated D-Handle Pressdown, all unilateral. Removed V-Bar Pressdown, Supinated Cuff Pressdown (Push A), Face-Away Cross-Body Triceps Extension, Leaning Cable Kickback and Unilateral Cuff Pressdown (Push B); histories kept. Katana now shared across Push A and B. Overhand D-handle pressdown is new (baseline next session).
 - 2026-12-11 Single-Arm Supinated D-Handle Pressdown (Paul's call): 10.3 on both sets (Paul's exception to the set-2-lighter rule) — at 12.5 other muscles (abductors, lats) were helping; isolation matters more than load on this one.
+- 2026-12-12 Pull B Bayesian (Paul's correction): Pull B uses the High-to-Low Bayesian Curl, kept separate from Pull A's Bayesian; history continues from 2026-11-28.
