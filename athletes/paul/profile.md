@@ -35,6 +35,7 @@ See the imported logs (9 Oct – 6 Dec 2026, from the ChatGPT handover). Latest 
 - Hockey: two men's league clubs, roughly 3–4 games a month; "Sometimes I have 2 games a week so it's tough to put in 400kg leg press into a week like that."
 - Spin: "maybe 2 spin classes a month" (60 or 90 min).
 - Legs rule agreed at setup: keep Legs at least 48 h before a game and at least a day after one; in a two-game week, skip Legs (hockey counts as the leg work). No short substitute leg session.
+- 2026-12-12: hockey paused until his son is born; next game likely in the new year (Paul). No game constraints on Legs until then, so Legs can go in weekly.
 
 ## Preferences
 - Machines and cables; avoid introducing barbell movements.
