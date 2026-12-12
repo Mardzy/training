@@ -2,9 +2,9 @@
 
 /** One logged or planned set: "85 x 9+" → { load: "85", reps: "9+" }. */
 export interface LogSet {
-  /** Weight in kg ("85", "12.5") or bodyweight ("BW", "BW+10"). */
+  /** Weight in kg ("85", "12.5") or bodyweight ("BW", "BW+10"); "" when found on the day ("? x 12–15"). */
   load: string;
-  /** A number, a number with "+" (beat it), or "AMRAP" / "max". */
+  /** A number, a number with "+" (beat it), a range ("10–12"), or "AMRAP" / "max". */
   reps: string;
 }
 
@@ -72,6 +72,8 @@ export interface SessionData {
   rows: SessionRow[];
   /** 3 when any exercise has a set 3 (presses and pulldowns), otherwise 2. */
   setCount: 2 | 3;
+  /** Any exercise works in a rep range ("10–12") with double progression (the biceps work). */
+  hasRanges: boolean;
 }
 
 /** Which days and reviews can be shown. */

@@ -3,12 +3,14 @@ import { displayFont } from "../theme";
 import { PHONE } from "./sheetStyles";
 
 // The rule cards under the sheet. Edit RULES to match your own programme.
-// The "Set 3" card only shows when the session has a set 3.
+// The "Set 3" card only shows when the session has a set 3; the "Ranges" card only when an
+// exercise is planned in a rep range (the biceps work, with its own double progression).
 const RULES: [title: string, text: string][] = [
   ["Set 1", "Top set, max effort, 6–10 clean full-range reps."],
   ["Set 2", "Walk the gym first, then 6–10 clean reps to technical failure."],
   ["Set 3", "Presses and pulldowns only: 30 s rest, set 2 weight, beat last time's count."],
   ["Progress", "10 clean reps on a set moves that set up next time. Under 6 goes back down."],
+  ["Ranges", "Rep-range exercises: same weight every set (biceps: weaker arm first). When every set hits the top of the range, go up a step."],
 ];
 
 const useStyles = makeStyles({
@@ -33,11 +35,11 @@ const useStyles = makeStyles({
   text: { fontSize: "15px", color: tokens.colorNeutralForeground3, [PHONE]: { fontSize: "13px" } },
 });
 
-export default function Rules({ setCount }: { setCount: number }) {
+export default function Rules({ setCount, hasRanges }: { setCount: number; hasRanges: boolean }) {
   const s = useStyles();
   return (
     <div className={s.grid}>
-      {RULES.filter(([title]) => setCount > 2 || title !== "Set 3").map(([title, text]) => (
+      {RULES.filter(([title]) => (setCount > 2 || title !== "Set 3") && (hasRanges || title !== "Ranges")).map(([title, text]) => (
         <Card key={title} className={s.card} appearance="outline">
           <b className={s.title}>{title}</b>
           <span className={s.text}>{text}</span>

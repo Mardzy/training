@@ -5,6 +5,9 @@ import type { ExerciseLine, ExerciseNames, LogSet, Logs, SessionData, SessionRow
 /** The usual order of the split; reviews list exercises in it. */
 export const SPLIT_ORDER = ["push a", "pull a", "push b", "pull b", "legs"];
 
+/** "10–12": a rep range, worked with double progression. */
+export const isRange = (reps: string): boolean => /^\d+–\d+$/.test(reps);
+
 export const fmt = ({ load, reps }: LogSet): string => `${load} × ${reps}`;
 const noon = (d: string): Date => new Date(`${d}T12:00:00`);
 export const shortDate = (d: string): string => noon(d).toLocaleDateString("en-GB", { day: "numeric", month: "short" });
@@ -17,6 +20,7 @@ function setsOf(lines: ExerciseLine[], exercise: string): LogSet[] {
 
 /** A planned set as the page shows it. AMRAP sets read "max"; set 3 also gets its rest note. */
 function goal({ load, reps }: LogSet, index: number): SetGoal {
+  if (!load) return { load, reps, note: "find the weight" };
   if (!/amrap|max/i.test(reps)) return { load, reps };
   return index === 2 ? { load, reps: "max", note: "30 s rest" } : { load, reps: "max" };
 }
@@ -66,7 +70,8 @@ export function buildSession(logs: Logs, exercises: ExerciseNames, date: string)
   });
 
   const setCount = rows.some((r) => r.goals.length > 2) ? 3 : 2;
-  return { date, title: log.session, longDate: longDate(date), rows, setCount };
+  const hasRanges = log.plan.some((l) => l.sets.some((x) => isRange(x.reps)));
+  return { date, title: log.session, longDate: longDate(date), rows, setCount, hasRanges };
 }
 
 /** The exercise to do now (the phone page's "Now"): the first with nothing reported; -1 when all are. */

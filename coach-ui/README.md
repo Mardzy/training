@@ -29,6 +29,9 @@ was lifted.
 - "Previous" is the last earlier day with `status: done` (or no status) that has that exercise
   in `## Actual`. Names are matched through the aliases in the repo's `exercises.md`.
 - An AMRAP set shows as "max". As set 3, it also gets "30 s rest".
+- A rep range (`10.2 x 10–12`) is for the rep-range work (reverse fly and biceps, double progression). Write
+  `? x 12–15` when the weight is found on the day (a new exercise's first session): the page
+  shows "× 12–15" with "find the weight" under it.
 
 ## exercises.json
 
@@ -58,6 +61,8 @@ Hammer Curl, Iso Cable Rear Delt Fly), so it never needs a "per side" label. A s
   log keeps its own exercise name, so history still links.
 - **Header colour by session:** Push A blue, Pull A red, Push B green, Pull B yellow (dark text),
   Legs orange, anything else red. These are set in `src/theme.ts`.
+- A **Ranges** rule card shows only when the session has a rep-range exercise: same weight
+  every set (biceps: weaker arm first), up a step when every set hits the top of the range.
 - Empty cells stay blank. Never write "none" or a dash.
 - Weights are in kg: cables as the stack value, Hammer Strength per side, leg press total.
 - **On a phone (under 640px)** the page is built to be read between sets, and a whole
