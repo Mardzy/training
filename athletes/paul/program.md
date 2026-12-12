@@ -4,7 +4,7 @@
 - methodology: Athlete's own hypertrophy split (machines and cables), double progression per set, 6–10 clean reps — load/reps-first; sets and exercises are fixed and are never added as a progression lever
 - started: 2026-12-07
 - block: open-ended (no fixed week range), current week: 1
-- rotation: Push A → Pull A → Push B → Pull B, with Legs fitted in flexibly: once every 1–2 weeks, at least 48 h before a hockey game and at least a day after one; skipped in two-game weeks (hockey counts as the leg work; no substitute session). Last session done: Pull A on 2026-12-08, so next is **Push B**.
+- rotation: Push A → Pull A → Push B → Pull B, with Legs fitted in flexibly: once every 1–2 weeks, at least 48 h before a hockey game and at least a day after one; skipped in two-game weeks (hockey counts as the leg work; no substitute session). Last session done: Push B on 2026-12-11, so next is **Pull B**.
 - test week: none
 
 ## Progression rules
