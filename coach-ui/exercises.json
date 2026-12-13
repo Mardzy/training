@@ -24,6 +24,11 @@
     "kit": "Wrist cuff",
     "side": "L/R"
   },
+  "Hack Squat": {
+    "name": "Hack Squat",
+    "kit": "Machine",
+    "side": ""
+  },
   "Hand-Height Bayesian Curl": {
     "name": "Bayesian Curl",
     "kit": "D handle",
