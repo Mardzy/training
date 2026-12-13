@@ -83,7 +83,7 @@ Applies to Single-Arm Reverse Cable Fly (3 x 12–20) and the biceps exercises: 
 ### Legs
 | Exercise | Sets x Reps | Target RPE | Notes |
 |---|---|---|---|
-| Leg Press | 2 sets: top x 6–10; back-off x 6–10 (no set 3) | technical failure | TOTAL plate weight (200 = 10 x 20 kg); step +5 total. Stop at technical failure — depth/control — never grind. Last (2026-11-29): 200x8, 160x9. |
+| Leg Press | 2 sets: top x 6–10; back-off x 6–10 (no set 3) | technical failure | TOTAL plate weight (200 = 10 x 20 kg); step +5 total. Stop at technical failure — depth/control — never grind. Last (2026-12-13): 200x10, 160x10. Paul's call (2026-12-13): keep 200/160 and add reps past 10 with excellent form rather than adding load. |
 | Seated Leg Curl | 2 sets: top x 6–10; back-off x 6–10 | 10 (technical failure) | Last (2026-11-29): 52x8, 45x8. |
 | Leg Extension | 2 sets: top x 6–10; back-off x 6–10 | 10 (technical failure) | Technogym and Matrix are interchangeable here (same exercise). Last (2026-11-29): 70x10, 65x10. |
 | Seated Calf Raise | 2 sets: top x 6–10; back-off x 6–10 | 10 (technical failure) | Last (2026-11-29): 100x8, 90x9. |
@@ -100,3 +100,4 @@ Applies to Single-Arm Reverse Cable Fly (3 x 12–20) and the biceps exercises: 
 - 2026-12-11 Single-Arm Supinated D-Handle Pressdown (Paul's call): 10.3 on both sets (Paul's exception to the set-2-lighter rule) — at 12.5 other muscles (abductors, lats) were helping; isolation matters more than load on this one.
 - 2026-12-12 Pull B Bayesian (Paul's correction): Pull B uses the High-to-Low Bayesian Curl, kept separate from Pull A's Bayesian; history continues from 2026-11-28.
 - 2026-12-12 Single-Arm High-Cable Curl (Paul's call): 2 sets instead of 3 (10.2 then 7.9), weights held while he masters the form. Pull B direct biceps sets now 3 + 2.
+- 2026-12-13 Leg Press (Paul's call): after 200x10, 160x10, weights stay at 200/160 and reps go above 10 with excellent form instead of the +5 kg step; this very heavy lift progresses by reps.
