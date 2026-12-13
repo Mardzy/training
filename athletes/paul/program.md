@@ -86,7 +86,7 @@ Applies to Single-Arm Reverse Cable Fly (3 x 12–20) and the biceps exercises: 
 | Leg Press | 2 sets: top x 6–10; back-off x 6–10 (no set 3) | technical failure | TOTAL plate weight (200 = 10 x 20 kg); step +5 total. Stop at technical failure — depth/control — never grind. Last (2026-12-13): 200x10, 160x10. Paul's call (2026-12-13): keep 200/160 and add reps past 10 with excellent form rather than adding load. |
 | Seated Leg Curl | 2 sets: top x 6–10; back-off x 6–10 | 10 (technical failure) | Last (2026-12-13): 59x8, 48x8 (up from 52/45 on the day). |
 | Leg Extension | 2 sets: top x 6–10; back-off x 6–10 | 10 (technical failure) | Technogym and Matrix are interchangeable here (same exercise). Last (2026-11-29): 70x10, 65x10. |
-| Seated Calf Raise | 2 sets: top x 6–10; back-off x 6–10 | 10 (technical failure) | Last (2026-11-29): 100x8, 90x9. |
+| Seated Calf Raise | 2 sets: top x 6–10; back-off x 6–10 | 10 (technical failure) | Last (2026-12-13): 100x10, 90x10 — both sets go up a step next time. |
 
 ## Changelog
 - 2026-12-07 init: program created from Paul's existing split (ChatGPT handover); exercises kept exactly; progression rules agreed at setup. Progression philosophy: load/reps-first (double progression per set), no set additions. Modifiers applied: age 40+ (conservative reactive deload; his 5-rep warm-up kept), cardio in schedule (Legs placement around hockey, lift before same-day spin), caloric deficit (volume held flat, top-set stall treated as a signal, bodyweight-trend check before deloading) — none of them changed exercises or set counts.
