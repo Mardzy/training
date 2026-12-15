@@ -45,7 +45,7 @@ Applies to Single-Arm Reverse Cable Fly (3 x 12–20) and the biceps exercises: 
 ### Push A
 | Exercise | Sets x Reps | Target RPE | Notes |
 |---|---|---|---|
-| Incline Hammer Strength Press | 3 sets: top x 6–10; back-off (20–25% lighter) x 6–10; set 3 x AMRAP (30 s rest, back-off weight) | 10 (technical failure) | Per side. Last (2026-12-06): 40x5, 35x6, 30x4 (set 3 was rest-pause). 40x5 was under the 6 floor → next top set 35/side. Set 3 needs a clean re-baseline. |
+| Incline Hammer Strength Press | 3 sets: top x 6–10; back-off (20–25% lighter) x 6–10; set 3 x AMRAP (30 s rest, back-off weight) | 10 (technical failure) | Per side. Last (2026-12-15): 40x5, 30x9, 30x3 (set 3 clean, after 30 s). Paul's call: next top set 37.5/side. |
 | Cable Lateral Raise | 2 sets: top x 6–10; back-off x 6–10 | 10 (technical failure) | Per side. Shared history with Push B. Last (2026-12-06): 10.2x8, 7.9x13. |
 | High-to-Low Cable Fly | 2 sets: top x 6–10; back-off x 6–10 | 10 (technical failure) | Per side. Last (2026-12-06): 19.2x8, 17x10. |
 | Katana Overhead Triceps Extension | 2 sets: top x 6–10; back-off x 6–10 | 10 (technical failure) | Per arm, record L/R. Shared history across Push A and B. Last (2026-12-06): 10.2x8 (L8/R9), 7.9x9 (L10/R9); ROM improved, cable brought further down towards the neck. |
@@ -102,3 +102,4 @@ Applies to Single-Arm Reverse Cable Fly (3 x 12–20) and the biceps exercises: 
 - 2026-12-12 Single-Arm High-Cable Curl (Paul's call): 2 sets instead of 3 (10.2 then 7.9), weights held while he masters the form. Pull B direct biceps sets now 3 + 2.
 - 2026-12-13 Leg Press (Paul's call): after 200x10, 160x10, weights stay at 200/160 and reps go above 10 with excellent form instead of the +5 kg step; this very heavy lift progresses by reps.
 - 2026-12-15 week 2: full rotation (Push A 6 Dec → Pull B 12 Dec) completed, current week 1 → 2.
+- 2026-12-15 Incline Hammer Strength Press (Paul's call): after 40x5, 30x9, 30x3, next top set is 37.5/side.
