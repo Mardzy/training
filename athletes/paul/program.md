@@ -3,8 +3,8 @@
 ## Meta
 - methodology: Athlete's own hypertrophy split (machines and cables), double progression per set, 6–10 clean reps — load/reps-first; sets and exercises are fixed and are never added as a progression lever
 - started: 2026-12-07
-- block: open-ended (no fixed week range), current week: 1
-- rotation: Push A → Pull A → Push B → Pull B, with Legs fitted in flexibly: once every 1–2 weeks, at least 48 h before a hockey game and at least a day after one; skipped in two-game weeks (hockey counts as the leg work; no substitute session). Last session done: Push B on 2026-12-11, so next is **Pull B**.
+- block: open-ended (no fixed week range), current week: 2
+- rotation: Push A → Pull A → Push B → Pull B, with Legs fitted in flexibly: once every 1–2 weeks, at least 48 h before a hockey game and at least a day after one; skipped in two-game weeks (hockey counts as the leg work; no substitute session). Last session done: Legs on 2026-12-13 (Pull B on 2026-12-12), so next is **Push A**.
 - test week: none
 
 ## Progression rules
@@ -101,3 +101,4 @@ Applies to Single-Arm Reverse Cable Fly (3 x 12–20) and the biceps exercises: 
 - 2026-12-12 Pull B Bayesian (Paul's correction): Pull B uses the High-to-Low Bayesian Curl, kept separate from Pull A's Bayesian; history continues from 2026-11-28.
 - 2026-12-12 Single-Arm High-Cable Curl (Paul's call): 2 sets instead of 3 (10.2 then 7.9), weights held while he masters the form. Pull B direct biceps sets now 3 + 2.
 - 2026-12-13 Leg Press (Paul's call): after 200x10, 160x10, weights stay at 200/160 and reps go above 10 with excellent form instead of the +5 kg step; this very heavy lift progresses by reps.
+- 2026-12-15 week 2: full rotation (Push A 6 Dec → Pull B 12 Dec) completed, current week 1 → 2.
