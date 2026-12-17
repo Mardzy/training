@@ -56,11 +56,11 @@ Applies to Single-Arm Reverse Cable Fly (2 x 12–20) and the biceps exercises: 
 ### Pull A
 | Exercise | Sets x Reps | Target RPE | Notes |
 |---|---|---|---|
-| Underhand Lat Pulldown | 3 sets: top x 6–10; back-off (20–25% lighter) x 6–10; set 3 x AMRAP (30 s rest, back-off weight) | 10 (technical failure) | Technogym pulldown. Last (2026-11-21): 85x8, 70x9; no set 3 logged yet — first one is the baseline. |
+| Underhand Lat Pulldown | 3 sets: top x 6–10; back-off (20–25% lighter) x 6–10; set 3 x AMRAP (30 s rest, back-off weight) | 10 (technical failure) | Technogym pulldown. Last (2026-12-17): 90x8, 75x8, 75x5. |
 | Single-Arm Reverse Cable Fly | 2 sets x 12–20, same weight every set (rep-range double progression) | technical failure, clean reps | Rear delts. Pulley at shoulder height, arm nearly straight, lead with the elbow, minimal shoulder-blade squeeze. Record L/R. Between the pulldown and the row/pull (shoulders always between back exercises). Last (2026-12-17): 12.5x16, 12.5x11. |
-| Wide Horseshoe-Bar Cable Row | 2 sets: top x 6–10; back-off x 6–10 (no set 3) | 10 (technical failure) | Last (2026-11-21): 75x8, 65x9. |
-| Low-Pulley Bayesian Curl | 2 sets x 10–12, same weight every set (biceps double progression) | technical failure, clean reps | Single arm, facing away from the LOW pulley, arm slightly behind the body, palm up (stretched position). Weaker arm first; record L/R. Shared history with Pull B. New 2026-12-11: no history yet, first session sets the baseline (separate exercise from the old Hand-Height Bayesian Curl). |
-| Reverse-Grip Cable Preacher Curl | 2 sets x 12–15, same weight every set (biceps double progression) | technical failure, clean reps | Single arm, palm DOWN, cable low and in front so the bottom of the rep is hardest (brachialis bias). Weaker arm first; record L/R. New 2026-12-11: no history yet, first session sets the baseline. |
+| Wide Horseshoe-Bar Cable Row | 2 sets: top x 6–10; back-off x 6–10 (no set 3) | 10 (technical failure) | Last (2026-12-17): 80x9, 70x9. |
+| Low-Pulley Bayesian Curl | 2 sets x 10–12, same weight every set (biceps double progression) | technical failure, clean reps | Single arm, facing away from the LOW pulley, arm slightly behind the body, palm up (stretched position). Weaker arm first; record L/R. Last (2026-12-17, first session): 12.5x11, 10.3x11 (both arms 11). Separate exercise from the old Hand-Height Bayesian Curl. |
+| Reverse-Grip Cable Preacher Curl | 2 sets x 12–15, same weight every set (biceps double progression) | technical failure, clean reps | Single arm, palm DOWN, cable low and in front so the bottom of the rep is hardest (brachialis bias). Weaker arm first; record L/R. Last (2026-12-17, first ever): 7.9x10, 5.7x15. Paul's call: same weights next time, push reps substantially. |
 
 ### Push B
 | Exercise | Sets x Reps | Target RPE | Notes |
@@ -108,3 +108,4 @@ Applies to Single-Arm Reverse Cable Fly (2 x 12–20) and the biceps exercises: 
 - 2026-12-15 Single-Arm Supinated D-Handle Pressdown (Paul's call): after 10.2x11, 10.2x10, both sets stay at 10.2 and reps go up.
 - 2026-12-17 pull-day order and rear delts (Paul's call): shoulders always go between the back exercises, so Single-Arm Reverse Cable Fly now sits after the pulldown and before the row (Pull A) or Iso-Lateral Cable Pull (Pull B); 2 sets instead of 3 (same weight both sets). Biceps set counts unchanged.
 - 2026-12-17 set count (Paul's call): 2 working sets on every accessory exercise; a 3rd set only when he feels like it on the day. Bayesian curls 3 → 2, reverse-grip preacher 2–3 → 2; weekly direct biceps sets ~11–12 → 8. Set 3 (30 s) on presses and pulldowns unchanged pending his answer.
+- 2026-12-17 Reverse-Grip Cable Preacher Curl (Paul's call): after 7.9x10, 5.7x15 (first session), weights stay at 7.9/5.7 and reps go up substantially.
