@@ -24,7 +24,7 @@
 - **Same-day cardio:** if a spin class falls on a lifting day, lift first, or leave at least 3 h if spin must come first.
 
 ### Rep-range exercises (from 2026-12-11) — these override the set rules above
-Applies to Single-Arm Reverse Cable Fly (3 x 12–20) and the biceps exercises: Low-Pulley Bayesian Curl (Pull A), High-to-Low Bayesian Curl (Pull B), Reverse-Grip Cable Preacher Curl and Single-Arm High-Cable Curl. Pull-day order: back → Single-Arm Reverse Cable Fly → biceps.
+Applies to Single-Arm Reverse Cable Fly (2 x 12–20) and the biceps exercises: Low-Pulley Bayesian Curl (Pull A), High-to-Low Bayesian Curl (Pull B), Reverse-Grip Cable Preacher Curl and Single-Arm High-Cable Curl. Pull-day order (Paul, 2026-12-17): pulldown → Single-Arm Reverse Cable Fly → row/pull → biceps. Shoulders always go between the back exercises.
 - **Rep ranges, not top/back-off:** every working set uses the same weight, inside the exercise's range (10–12, 12–15 or 12–20). No 20–25% back-off, no set 3 / 30 s AMRAP. Still 5 easy warm-up reps first, and clean full-ROM reps only.
 - **Double progression:** keep the weight until every set reaches the top of the range (12, 15 or 20), then add the smallest step next session (the next cable stack value). Otherwise same weight, beat the reps.
 - **Biceps: weaker arm first** on every set; the other arm matches it. Record L/R on all of these.
@@ -56,8 +56,8 @@ Applies to Single-Arm Reverse Cable Fly (3 x 12–20) and the biceps exercises: 
 | Exercise | Sets x Reps | Target RPE | Notes |
 |---|---|---|---|
 | Underhand Lat Pulldown | 3 sets: top x 6–10; back-off (20–25% lighter) x 6–10; set 3 x AMRAP (30 s rest, back-off weight) | 10 (technical failure) | Technogym pulldown. Last (2026-11-21): 85x8, 70x9; no set 3 logged yet — first one is the baseline. |
+| Single-Arm Reverse Cable Fly | 2 sets x 12–20, same weight every set (rep-range double progression) | technical failure, clean reps | Rear delts. Pulley at shoulder height, arm nearly straight, lead with the elbow, minimal shoulder-blade squeeze. Record L/R. Between the pulldown and the row/pull (shoulders always between back exercises). Last (2026-12-17): 12.5x16, 12.5x11. |
 | Wide Horseshoe-Bar Cable Row | 2 sets: top x 6–10; back-off x 6–10 (no set 3) | 10 (technical failure) | Last (2026-11-21): 75x8, 65x9. |
-| Single-Arm Reverse Cable Fly | 3 sets x 12–20, same weight every set (rep-range double progression) | technical failure, clean reps | Rear delts. Pulley at shoulder height, arm nearly straight, lead with the elbow, minimal shoulder-blade squeeze. Record L/R. After the back work, before biceps. New 2026-12-11: no history yet, first session sets the baseline. |
 | Low-Pulley Bayesian Curl | 3 sets x 10–12, same weight every set (biceps double progression) | technical failure, clean reps | Single arm, facing away from the LOW pulley, arm slightly behind the body, palm up (stretched position). Weaker arm first; record L/R. Shared history with Pull B. New 2026-12-11: no history yet, first session sets the baseline (separate exercise from the old Hand-Height Bayesian Curl). |
 | Reverse-Grip Cable Preacher Curl | 2–3 sets x 12–15, same weight every set (biceps double progression) | technical failure, clean reps | Single arm, palm DOWN, cable low and in front so the bottom of the rep is hardest (brachialis bias). Weaker arm first; record L/R. 2–3 sets: 3 brings the week to 12 direct sets, 2 to 11. New 2026-12-11: no history yet, first session sets the baseline. |
 
@@ -75,8 +75,8 @@ Applies to Single-Arm Reverse Cable Fly (3 x 12–20) and the biceps exercises: 
 | Exercise | Sets x Reps | Target RPE | Notes |
 |---|---|---|---|
 | New-Grip Lat Pulldown | 3 sets: top x 6–10; back-off (20–25% lighter) x 6–10; set 3 x AMRAP (30 s rest, back-off weight) | 10 (technical failure) | Last (2026-11-28): 75x8, 65x8, 65x4. Verify full ROM at 75. |
+| Single-Arm Reverse Cable Fly | 2 sets x 12–20, same weight every set (rep-range double progression) | technical failure, clean reps | Rear delts. Pulley at shoulder height, arm nearly straight, lead with the elbow, minimal shoulder-blade squeeze. Record L/R. Between the pulldown and the row/pull (shoulders always between back exercises). Last (2026-12-17): 12.5x16, 12.5x11. |
 | Iso-Lateral Cable Pull | 2 sets: top x 6–10; back-off x 6–10 (no set 3) | 10 (technical failure) | Per side. Last (2026-11-28): 35.2x10, 30.6x10 (back-off L10/R12). |
-| Single-Arm Reverse Cable Fly | 3 sets x 12–20, same weight every set (rep-range double progression) | technical failure, clean reps | Rear delts. Pulley at shoulder height, arm nearly straight, lead with the elbow, minimal shoulder-blade squeeze. Record L/R. After the back work, before biceps. New 2026-12-11: no history yet, first session sets the baseline. |
 | High-to-Low Bayesian Curl | 3 sets x 10–12, same weight every set (biceps double progression) | technical failure, clean reps | Pull B's Bayesian (Paul, 2026-12-12): separate exercise from Pull A's Bayesian, own history. Weaker arm first; record L/R. Last (2026-12-12): 14.7x9 (R9/L11), 12.5x11 (R11/L13). Paul's call: same weights next time, focus on ROM and speed. |
 | Single-Arm High-Cable Curl | 2 sets: 10.2 then 7.9 (Paul, 2026-12-12) | technical failure, clean reps | Pulley at shoulder height, upper arm out to the side parallel to the floor, palm up, curl toward the ear, 1 s squeeze at the top (contracted position). Weaker arm first; record L/R. Last (2026-12-12, first session): 10.2x10, 7.9x12. Paul's call: same weights next time to master the form and build stabilisers; 2 sets from now on. |
 
@@ -105,3 +105,4 @@ Applies to Single-Arm Reverse Cable Fly (3 x 12–20) and the biceps exercises: 
 - 2026-12-15 Incline Hammer Strength Press (Paul's call): after 40x5, 30x9, 30x3, next top set is 37.5/side.
 - 2026-12-15 Katana Overhead Triceps Extension (Paul's call): after 10.2x12, 7.9x12, weights stay at 10.2/7.9 and reps go up instead of the stack step.
 - 2026-12-15 Single-Arm Supinated D-Handle Pressdown (Paul's call): after 10.2x11, 10.2x10, both sets stay at 10.2 and reps go up.
+- 2026-12-17 pull-day order and rear delts (Paul's call): shoulders always go between the back exercises, so Single-Arm Reverse Cable Fly now sits after the pulldown and before the row (Pull A) or Iso-Lateral Cable Pull (Pull B); 2 sets instead of 3 (same weight both sets). Biceps set counts unchanged.
