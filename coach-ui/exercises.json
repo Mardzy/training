@@ -79,6 +79,11 @@
     "kit": "Low pulley",
     "side": "L/R"
   },
+  "Low-to-High Cable Fly": {
+    "name": "Low-to-High Cable Fly",
+    "kit": "D handle",
+    "side": ""
+  },
   "New-Grip Lat Pulldown": {
     "name": "New-Grip Lat Pulldown",
     "kit": "Technogym",
