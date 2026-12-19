@@ -15,9 +15,10 @@ import type { ExerciseLine, LogSet, ParsedLog } from "./types.ts";
 /**
  * One set group inside a line. The "x" can be x, ×, Cyrillic х or *.
  *   "85 x 9+"  "70×AMRAP"  "80x10x3" (3 sets)  "BW+10x8"  "BW x 12"
+ *   "10.2 x 10–12" (a rep range)  "? x 12–15" (weight found on the day)
  */
 const SET =
-  /(BW(?:\s*[+-]\s*\d+(?:\.\d+)?)?|\d+(?:\.\d+)?)\s*[x×х*]\s*(\d+\+?|amrap|max)(?:\s*[x×х*]\s*(\d+)(?!\s*[x×х*]))?/gi;
+  /(BW(?:\s*[+-]\s*\d+(?:\.\d+)?)?|\d+(?:\.\d+)?|\?)\s*[x×х*]\s*(\d+[–-]\d+|\d+\+?|amrap|max)(?:\s*[x×х*]\s*(\d+)(?!\s*[x×х*]))?/gi;
 
 /** A note starts at " — ", " – ", " -- " or " - " and never holds sets. */
 const NOTE = /\s+(?:—|–|--?)\s+/;
@@ -37,7 +38,7 @@ export function section(markdown: string, name: string): string {
 export function parseSets(text: string): LogSet[] {
   const sets: LogSet[] = [];
   for (const [, load = "", reps = "", times] of (text.split(NOTE)[0] ?? "").matchAll(SET)) {
-    const set = { load: load.replace(/\s+/g, "").replace(/^bw/i, "BW"), reps };
+    const set = { load: load.replace(/\s+/g, "").replace(/^bw/i, "BW").replace("?", ""), reps: reps.replace("-", "–") };
     for (let i = 0; i < Number(times ?? 1); i++) sets.push({ ...set });
   }
   return sets;

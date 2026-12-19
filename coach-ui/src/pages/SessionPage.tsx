@@ -17,7 +17,7 @@ export default function SessionPage({ session, children }: { session: SessionDat
         <div className={s.wrap}>
           <SessionSheet rows={session.rows} setCount={session.setCount} />
           <PhoneSession rows={session.rows} />
-          <Rules setCount={session.setCount} />
+          <Rules setCount={session.setCount} hasRanges={session.hasRanges} />
           <p className={s.foot}>Weights in kg. Cables use the stack value; "Iso" means one arm at a time; an L/R pill means report each arm.</p>
           <Credit />
           {children}

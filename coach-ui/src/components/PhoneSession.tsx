@@ -145,7 +145,7 @@ function SetTable({ row, current }: { row: SessionRow; current: boolean }) {
               <td className={mergeClasses(s.td, s.setNo)}>{i + 1}</td>
               <td className={mergeClasses(s.td, s.last)}>{row.previous[i] ?? ""}</td>
               <td className={mergeClasses(s.td, s.target, current && s.targetCurrent)}>
-                {goal && `${goal.load} × ${goal.reps}`}
+                {goal && (goal.load ? `${goal.load} × ${goal.reps}` : `× ${goal.reps}`)}
                 {goal?.note && <span className={s.note}>{goal.note}</span>}
               </td>
               <td className={mergeClasses(s.td, s.did)}>{row.did?.[i] ?? ""}</td>

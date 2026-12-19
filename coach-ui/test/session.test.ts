@@ -44,6 +44,8 @@ describe("parsing", () => {
     ["80x8 - was 90x5", ["80x8"]],
     ["80x8 — per side, 10 x 20 kg", ["80x8"]],
     ["12.5x9, 10.2x12", ["12.5x9", "10.2x12"]],
+    ["10.2 x 10–12, 10.2 x 10-12", ["10.2x10–12", "10.2x10–12"]],
+    ["? x 12–15, ? x 12–15", ["x12–15", "x12–15"]],
   ])("sets in %s", (text, expected) => {
     expect(sets(text)).toEqual(expected);
   });
@@ -56,6 +58,13 @@ describe("parsing", () => {
 });
 
 describe("buildSession", () => {
+  test("rep ranges: the Ranges card flag, and a weight found on the day", () => {
+    const l = { "2026-12-30": log("Pull B", "## Plan\n- Hand-Height Bayesian Curl: ? x 10–12, ? x 10–12\n", "planned") };
+    const s = buildSession(l, exercises, "2026-12-30");
+    expect(s.hasRanges).toBe(true);
+    expect(s.rows[0]?.goals[0]).toEqual({ load: "", reps: "10–12", note: "find the weight" });
+  });
+
   const plan = "## Plan\n- Underhand Lat Pulldown: 85 x 9+, 70 x 10, 70 x AMRAP\n- Hand-Height Bayesian Curl: 14.7 x 7+, 12.5 x 9\n";
   const logs = {
     "2026-11-01": log("Pull A", "## Actual\n- Underhand Lat Pulldown: 80x8\n"),
