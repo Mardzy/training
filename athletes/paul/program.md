@@ -4,7 +4,7 @@
 - methodology: Athlete's own hypertrophy split (machines and cables), double progression per set, 6–10 clean reps — load/reps-first; sets and exercises are fixed and are never added as a progression lever
 - started: 2026-12-07
 - block: open-ended (no fixed week range), current week: 2
-- rotation: Push A → Pull A → Push B → Pull B, with Legs fitted in flexibly: once every 1–2 weeks, at least 48 h before a hockey game and at least a day after one; skipped in two-game weeks (hockey counts as the leg work; no substitute session). Last session done: Legs on 2026-12-13 (Pull B on 2026-12-12), so next is **Push A**.
+- rotation: Push A → Pull A → Push B → Pull B, with Legs fitted in flexibly: once every 1–2 weeks, at least 48 h before a hockey game and at least a day after one; skipped in two-game weeks (hockey counts as the leg work; no substitute session). Last session done: Push B on 2026-12-18, so next is **Pull B**.
 - test week: none
 
 ## Progression rules
@@ -47,11 +47,11 @@ Applies to Single-Arm Reverse Cable Fly (2 x 12–20) and the biceps exercises: 
 | Exercise | Sets x Reps | Target RPE | Notes |
 |---|---|---|---|
 | Incline Hammer Strength Press | 3 sets: top x 6–10; back-off (20–25% lighter) x 6–10; set 3 x AMRAP (30 s rest, back-off weight) | 10 (technical failure) | Per side. Last (2026-12-15): 40x5, 30x9, 30x3 (set 3 clean, after 30 s). Paul's call: next top set 37.5/side. |
-| Cable Lateral Raise | 2 sets: top x 6–10; back-off x 6–10 | 10 (technical failure) | Per side. Shared history with Push B. Last (2026-12-06): 10.2x8, 7.9x13. |
+| Cable Lateral Raise | 2 sets: top x 6–10; back-off x 6–10 | 10 (technical failure) | Per side. Shared history with Push B. Last (2026-12-18): 10.2x10, 10.2x9 (+ drop 7.9x4, not counted). Paul: consolidate 10.2 with strict ROM. |
 | High-to-Low Cable Fly | 2 sets: top x 6–10; back-off x 6–10 | 10 (technical failure) | Per side. Last (2026-12-06): 19.2x8, 17x10. |
-| Katana Overhead Triceps Extension | 2 sets: top x 6–10; back-off x 6–10 | 10 (technical failure) | Per arm, record L/R. Shared history across Push A and B. Last (2026-12-15): 10.2x12, 7.9x12. Paul's call: keep 10.2/7.9 and add reps rather than load. |
-| Single-Arm Overhand D-Handle Pressdown | 2 sets: top x 6–10; back-off x 6–10 | 10 (technical failure) | One arm at a time, D handle, palm DOWN. Weaker arm first; record L/R. Shared history across Push A and B. New 2026-12-11: no history yet, first session sets the baseline. |
-| Single-Arm Supinated D-Handle Pressdown | 2 sets: top x 6–10; back-off x 6–10 | 10 (technical failure) | One arm at a time, D handle, palm UP (reverse grip). Weaker arm first; record L/R. Shared history across Push A and B. Last (2026-12-15): 10.2x11, 10.2x10. Paul's call: 10.2 on BOTH sets again (his exception to the set-2-lighter rule), add reps; strict isolation over load. |
+| Katana Overhead Triceps Extension | 2 sets: top x 6–10; back-off x 6–10 | 10 (technical failure) | Per arm, record L/R. Shared history across Push A and B. Last (2026-12-18): 10.2x15, 10.2x10. Paul: beyond 15, or a small load increase if form stays excellent. |
+| Single-Arm Overhand D-Handle Pressdown | 2 sets: top x 6–10; back-off x 6–10 | 10 (technical failure) | One arm at a time, D handle, palm DOWN. Weaker arm first; record L/R. Shared history across Push A and B. Last (2026-12-18): 14.7x9, 12.5x8. Paul: build beyond 9. |
+| Single-Arm Supinated D-Handle Pressdown | 2 sets: top x 6–10; back-off x 6–10 | 10 (technical failure) | One arm at a time, D handle, palm UP (reverse grip). Weaker arm first; record L/R. Shared history across Push A and B. Last (2026-12-18): 10.2x13, 7.9x9. Paul: build beyond 13. |
 
 ### Pull A
 | Exercise | Sets x Reps | Target RPE | Notes |
@@ -65,12 +65,12 @@ Applies to Single-Arm Reverse Cable Fly (2 x 12–20) and the biceps exercises: 
 ### Push B
 | Exercise | Sets x Reps | Target RPE | Notes |
 |---|---|---|---|
-| Decline Hammer Strength Press | 3 sets: top x 6–10; back-off (20–25% lighter) x 6–10; set 3 x AMRAP (30 s rest, back-off weight) | 10 (technical failure) | Per side. Last (2026-12-01): 40x6, 35x8 (+2 rest-pause reps, not counted). No clean set 3 logged yet — first one is the baseline. |
+| Decline Hammer Strength Press | 3 sets: top x 6–10; back-off (20–25% lighter) x 6–10; set 3 x AMRAP (30 s rest, back-off weight) | 10 (technical failure) | Per side. Last (2026-12-18): 40x7, 30x10, 30x3 (done pre-fatigued, after flies and laterals). Paul: 40 x 8–10 next, press first. |
 | Cable Lateral Raise | 2 sets: top x 6–10; back-off x 6–10 | 10 (technical failure) | Per side. Shared history with Push A — plan from the latest session of either. |
-| Low-to-High Cable Fly | 2 sets: top x 6–10; back-off x 6–10 | 10 (technical failure) | Per side. Pulleys low, hands sweep up and together to upper-chest height (upper-chest bias). New 2026-12-18 (replaces Technogym Chest Fly on Push B): no history, first session sets the baseline. |
-| Katana Overhead Triceps Extension | 2 sets: top x 6–10; back-off x 6–10 | 10 (technical failure) | Per arm, record L/R. Shared history across Push A and B. Last (2026-12-15): 10.2x12, 7.9x12. Paul's call: keep 10.2/7.9 and add reps rather than load. |
-| Single-Arm Overhand D-Handle Pressdown | 2 sets: top x 6–10; back-off x 6–10 | 10 (technical failure) | One arm at a time, D handle, palm DOWN. Weaker arm first; record L/R. Shared history across Push A and B. New 2026-12-11: no history yet, first session sets the baseline. |
-| Single-Arm Supinated D-Handle Pressdown | 2 sets: top x 6–10; back-off x 6–10 | 10 (technical failure) | One arm at a time, D handle, palm UP (reverse grip). Weaker arm first; record L/R. Shared history across Push A and B. Last (2026-12-15): 10.2x11, 10.2x10. Paul's call: 10.2 on BOTH sets again (his exception to the set-2-lighter rule), add reps; strict isolation over load. |
+| Low-to-High Cable Fly | 2 sets: top x 6–10; back-off x 6–10 | 10 (technical failure) | Per side. Pulleys low, hands sweep up and together to upper-chest height (upper-chest bias). New 2026-12-18 (replaces Technogym Chest Fly on Push B). Last (2026-12-18, baseline): 7.9x8, 5.7x12. Paul: build to 10–12 clean reps at 7.9. |
+| Katana Overhead Triceps Extension | 2 sets: top x 6–10; back-off x 6–10 | 10 (technical failure) | Per arm, record L/R. Shared history across Push A and B. Last (2026-12-18): 10.2x15, 10.2x10. Paul: beyond 15, or a small load increase if form stays excellent. |
+| Single-Arm Overhand D-Handle Pressdown | 2 sets: top x 6–10; back-off x 6–10 | 10 (technical failure) | One arm at a time, D handle, palm DOWN. Weaker arm first; record L/R. Shared history across Push A and B. Last (2026-12-18): 14.7x9, 12.5x8. Paul: build beyond 9. |
+| Single-Arm Supinated D-Handle Pressdown | 2 sets: top x 6–10; back-off x 6–10 | 10 (technical failure) | One arm at a time, D handle, palm UP (reverse grip). Weaker arm first; record L/R. Shared history across Push A and B. Last (2026-12-18): 10.2x13, 7.9x9. Paul: build beyond 13. |
 
 ### Pull B
 | Exercise | Sets x Reps | Target RPE | Notes |
