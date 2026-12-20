@@ -97,7 +97,7 @@
   "Rope Cable Hammer Curl": {
     "name": "Iso Cable Hammer Curl",
     "kit": "Rope",
-    "side": ""
+    "side": "L/R"
   },
   "Seated Calf Raise": {
     "name": "Seated Calf Raise",
@@ -108,6 +108,11 @@
     "name": "Seated Leg Curl",
     "kit": "",
     "side": ""
+  },
+  "Single-Arm Cable Preacher Curl": {
+    "name": "Iso Preacher Curl",
+    "kit": "Cable, palm up",
+    "side": "L/R"
   },
   "Single-Arm Cable Row": {
     "name": "Iso Cable Row",
