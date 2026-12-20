@@ -114,3 +114,4 @@ Applies to Single-Arm Reverse Cable Fly (2 x 12–20) and the biceps exercises: 
 - 2026-12-17 Reverse-Grip Cable Preacher Curl (Paul's call): after 7.9x10, 5.7x15 (first session), weights stay at 7.9/5.7 and reps go up substantially.
 - 2026-12-18 Push B chest fly (Paul's call): Technogym Chest Fly replaced by Low-to-High Cable Fly (new exercise, own history; first session is the baseline). Technogym Chest Fly history kept. Push A keeps its High-to-Low Cable Fly.
 - 2026-12-20 biceps coverage (Paul's call): every pull day trains long head, short head and brachialis, each day with its own slightly different exercise. Pull A adds Single-Arm Cable Preacher Curl (short head, new); Pull B adds Rope Cable Hammer Curl (brachialis, history from 2026-12-08). Weekly direct biceps sets 8 → 12.
+- 2026-12-20 light isolation work (Paul's call): where the weights are low, he prioritises higher reps and great form over the 6–10 range.
