@@ -3,8 +3,8 @@
 ## Meta
 - methodology: Athlete's own hypertrophy split (machines and cables), double progression per set, 6–10 clean reps — load/reps-first; sets and exercises are fixed and are never added as a progression lever
 - started: 2026-12-07
-- block: open-ended (no fixed week range), current week: 2
-- rotation: Push A → Pull A → Push B → Pull B, with Legs fitted in flexibly: once every 1–2 weeks, at least 48 h before a hockey game and at least a day after one; skipped in two-game weeks (hockey counts as the leg work; no substitute session). Last session done: Push B on 2026-12-18, so next is **Pull B**.
+- block: open-ended (no fixed week range), current week: 3
+- rotation: Push A → Pull A → Push B → Pull B, with Legs fitted in flexibly: once every 1–2 weeks, at least 48 h before a hockey game and at least a day after one; skipped in two-game weeks (hockey counts as the leg work; no substitute session). Last session done: Pull B on 2026-12-20, so next is **Push A**.
 - test week: none
 
 ## Progression rules
@@ -115,3 +115,4 @@ Applies to Single-Arm Reverse Cable Fly (2 x 12–20) and the biceps exercises: 
 - 2026-12-18 Push B chest fly (Paul's call): Technogym Chest Fly replaced by Low-to-High Cable Fly (new exercise, own history; first session is the baseline). Technogym Chest Fly history kept. Push A keeps its High-to-Low Cable Fly.
 - 2026-12-20 biceps coverage (Paul's call): every pull day trains long head, short head and brachialis, each day with its own slightly different exercise. Pull A adds Single-Arm Cable Preacher Curl (short head, new); Pull B adds Rope Cable Hammer Curl (brachialis, history from 2026-12-08). Weekly direct biceps sets 8 → 12.
 - 2026-12-20 light isolation work (Paul's call): where the weights are low, he prioritises higher reps and great form over the 6–10 range.
+- 2026-12-21 week 3: full rotation (Push A 15 Dec → Pull B 20 Dec) completed, current week 2 → 3.
