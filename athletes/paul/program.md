@@ -117,3 +117,4 @@ Applies to Single-Arm Reverse Cable Fly (2 x 12–20) and the biceps exercises: 
 - 2026-12-20 light isolation work (Paul's call): where the weights are low, he prioritises higher reps and great form over the 6–10 range.
 - 2026-12-21 week 3: full rotation (Push A 15 Dec → Pull B 20 Dec) completed, current week 2 → 3.
 - 2026-12-22 High-to-Low Cable Fly (Paul's call): after 21.6x8, 19.2x10, both sets stay at 21.6/19.2 and reps go up instead of the stack step on set 2.
+- 2026-12-22 Katana Overhead Triceps Extension (Paul's call): after 10.2x10 (R13/L10), 7.9x13 (R15/L13), weights stay at 10.2/7.9; ROM and form over weight.
