@@ -116,3 +116,4 @@ Applies to Single-Arm Reverse Cable Fly (2 x 12–20) and the biceps exercises: 
 - 2026-12-20 biceps coverage (Paul's call): every pull day trains long head, short head and brachialis, each day with its own slightly different exercise. Pull A adds Single-Arm Cable Preacher Curl (short head, new); Pull B adds Rope Cable Hammer Curl (brachialis, history from 2026-12-08). Weekly direct biceps sets 8 → 12.
 - 2026-12-20 light isolation work (Paul's call): where the weights are low, he prioritises higher reps and great form over the 6–10 range.
 - 2026-12-21 week 3: full rotation (Push A 15 Dec → Pull B 20 Dec) completed, current week 2 → 3.
+- 2026-12-22 High-to-Low Cable Fly (Paul's call): after 21.6x8, 19.2x10, both sets stay at 21.6/19.2 and reps go up instead of the stack step on set 2.
