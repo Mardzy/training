@@ -4,7 +4,7 @@
 - methodology: Athlete's own hypertrophy split (machines and cables), double progression per set, 6–10 clean reps — load/reps-first; sets and exercises are fixed and are never added as a progression lever
 - started: 2026-12-07
 - block: open-ended (no fixed week range), current week: 3
-- rotation: Push A → Pull A → Push B → Pull B, with Legs fitted in flexibly: once every 1–2 weeks, at least 48 h before a hockey game and at least a day after one; skipped in two-game weeks (hockey counts as the leg work; no substitute session). Last session done: Push A on 2026-12-22, so next is **Pull A**.
+- rotation: Push A → Pull A → Push B → Pull B, with Legs fitted in flexibly: once every 1–2 weeks, at least 48 h before a hockey game and at least a day after one; skipped in two-game weeks (hockey counts as the leg work; no substitute session). Last session done: Pull A on 2026-12-23, so next is **Push B**.
 - test week: none
 
 ## Progression rules
@@ -57,12 +57,12 @@ Applies to Single-Arm Reverse Cable Fly (2 x 12–20) and the biceps exercises: 
 ### Pull A
 | Exercise | Sets x Reps | Target RPE | Notes |
 |---|---|---|---|
-| Underhand Lat Pulldown | 3 sets: top x 6–10; back-off (20–25% lighter) x 6–10; set 3 x AMRAP (30 s rest, back-off weight) | 10 (technical failure) | Technogym pulldown. Last (2026-12-17): 90x8, 75x8, 75x5. |
-| Single-Arm Reverse Cable Fly | 2 sets x 12–20, same weight every set (rep-range double progression) | technical failure, clean reps | Rear delts. Pulley at shoulder height, arm nearly straight, lead with the elbow, minimal shoulder-blade squeeze. Record L/R. Between the pulldown and the row/pull (shoulders always between back exercises). Last (2026-12-17): 12.5x16, 12.5x11. |
-| Wide Horseshoe-Bar Cable Row | 2 sets: top x 6–10; back-off x 6–10 (no set 3) | 10 (technical failure) | Last (2026-12-17): 80x9, 70x9. |
-| Low-Pulley Bayesian Curl | 2 sets x 10–12, same weight every set (biceps double progression) | technical failure, clean reps | Single arm, facing away from the LOW pulley, arm slightly behind the body, palm up (stretched position). Weaker arm first; record L/R. Last (2026-12-17, first session): 12.5x11, 10.3x11 (both arms 11). Separate exercise from the old Hand-Height Bayesian Curl. |
+| Underhand Lat Pulldown | 3 sets: top x 6–10; back-off (20–25% lighter) x 6–10; set 3 x AMRAP (30 s rest, back-off weight) | 10 (technical failure) | Technogym pulldown. Last (2026-12-23): 90x8, 75x10, 75x5. Set 2 hit 10, so it goes up a step next time. |
+| Single-Arm Reverse Cable Fly | 2 sets x 12–20, same weight every set (rep-range double progression) | technical failure, clean reps | Rear delts. Pulley at shoulder height, arm nearly straight, lead with the elbow, minimal shoulder-blade squeeze. Record L/R. Between the pulldown and the row/pull (shoulders always between back exercises). Last (2026-12-23): 12.5x14, 12.5x14. |
+| Wide Horseshoe-Bar Cable Row | 2 sets: top x 6–10; back-off x 6–10 (no set 3) | 10 (technical failure) | Last (2026-12-23): 80x9, 70x9 (+ unplanned 70x5 after 30 s, grip failed first). |
+| Low-Pulley Bayesian Curl | 2 sets x 10–12, same weight every set (biceps double progression) | technical failure, clean reps | Single arm, facing away from the LOW pulley, arm slightly behind the body, palm up (stretched position). Weaker arm first; record L/R. Last (2026-12-23): 12.5x11, 10.2x9, squeezing at the top of each rep. Separate exercise from the old Hand-Height Bayesian Curl. |
 | Reverse-Grip Cable Preacher Curl | 2 sets x 12–15, same weight every set (biceps double progression) | technical failure, clean reps | Brachialis. Single arm, palm DOWN, cable low and in front so the bottom of the rep is hardest (brachialis bias). Weaker arm first; record L/R. Last (2026-12-23): 5.7x15, 5.7x13. Paul's call: move up next time (next stack step 7.9). |
-| Single-Arm Cable Preacher Curl | 2 sets x 12–15, same weight every set (biceps double progression) | technical failure, clean reps | Short head. Single arm, palm UP, upper arm on the preacher pad in front of the body. Weaker arm first; record L/R. New 2026-12-20 (Pull A's short-head exercise); first session is the baseline. |
+| Single-Arm Cable Preacher Curl | 2 sets x 12–15, same weight every set (biceps double progression) | technical failure, clean reps | Short head. Single arm, palm UP, upper arm on the preacher pad in front of the body. Weaker arm first; record L/R. New 2026-12-20 (Pull A's short-head exercise); skipped 2026-12-23 (out of time), so the first session is still the baseline. |
 
 ### Push B
 | Exercise | Sets x Reps | Target RPE | Notes |
@@ -78,7 +78,7 @@ Applies to Single-Arm Reverse Cable Fly (2 x 12–20) and the biceps exercises: 
 | Exercise | Sets x Reps | Target RPE | Notes |
 |---|---|---|---|
 | New-Grip Lat Pulldown | 3 sets: top x 6–10; back-off (20–25% lighter) x 6–10; set 3 x AMRAP (30 s rest, back-off weight) | 10 (technical failure) | Last (2026-11-28): 75x8, 65x8, 65x4. Verify full ROM at 75. |
-| Single-Arm Reverse Cable Fly | 2 sets x 12–20, same weight every set (rep-range double progression) | technical failure, clean reps | Rear delts. Pulley at shoulder height, arm nearly straight, lead with the elbow, minimal shoulder-blade squeeze. Record L/R. Between the pulldown and the row/pull (shoulders always between back exercises). Last (2026-12-17): 12.5x16, 12.5x11. |
+| Single-Arm Reverse Cable Fly | 2 sets x 12–20, same weight every set (rep-range double progression) | technical failure, clean reps | Rear delts. Pulley at shoulder height, arm nearly straight, lead with the elbow, minimal shoulder-blade squeeze. Record L/R. Between the pulldown and the row/pull (shoulders always between back exercises). Last (2026-12-23): 12.5x14, 12.5x14. |
 | Iso-Lateral Cable Pull | 2 sets: top x 6–10; back-off x 6–10 (no set 3) | 10 (technical failure) | Per side. Last (2026-11-28): 35.2x10, 30.6x10 (back-off L10/R12). |
 | High-to-Low Bayesian Curl | 2 sets x 10–12, same weight every set (biceps double progression) | technical failure, clean reps | Pull B's Bayesian (Paul, 2026-12-12): separate exercise from Pull A's Bayesian, own history. Weaker arm first; record L/R. Last (2026-12-12): 14.7x9 (R9/L11), 12.5x11 (R11/L13). Paul's call: same weights next time, focus on ROM and speed. |
 | Single-Arm High-Cable Curl | 2 sets: 10.2 then 7.9 (Paul, 2026-12-12) | technical failure, clean reps | Pulley at shoulder height, upper arm out to the side parallel to the floor, palm up, curl toward the ear, 1 s squeeze at the top (contracted position). Weaker arm first; record L/R. Last (2026-12-12, first session): 10.2x10, 7.9x12. Paul's call: same weights next time to master the form and build stabilisers; 2 sets from now on. Short head. |
